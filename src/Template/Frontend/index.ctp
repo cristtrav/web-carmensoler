@@ -32,32 +32,31 @@
 
 <section class="sitios">
     <div class="container">        
-        <h1>Sitios Históricos</h1>
+        <h1>Sitios de Memoria</h1>
     </div>
     <div class="slick">
         <div class="item">
             <figure>                        
-                <img src="/img/1.jpg" alt="" class="imgsize">
+                <img src="/img/sitios-carmen-soler-1.jpg" alt="Río Paraguay" class="imgsize">
+                <figcaption>
+                    Río<br>Paraguay
+                </figcaption>
             </figure>
         </div>
         <div class="item">
             <figure>                        
-                <img src="/img/2.jpg" alt="" class="imgsize">
+                <img src="/img/sitios-carmen-soler-3.jpg" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
+                <figcaption>
+                    Colegio<br>Asunción Escalada (Nacional de Niñas)
+                </figcaption>
             </figure>
         </div>
         <div class="item">
             <figure>                        
-                <img src="/img/3.jpg" alt="" class="imgsize">
-            </figure>
-        </div>
-        <div class="item">
-            <figure>                        
-                <img src="/img/4.jpg" alt="" class="imgsize">
-            </figure>
-        </div>
-        <div class="item">
-            <figure>                        
-                <img src="/img/5.jpg" alt="" class="imgsize">
+                <img src="/img/sitios-carmen-soler-2.jpg" alt="Cárcel Buen Pastor" class="imgsize">
+                <figcaption>
+                    Cárcel<br>Buen Pastor
+                </figcaption>
             </figure>
         </div>
     </div>
@@ -69,8 +68,8 @@
             <div class="col-md-6 texto">
                 <article>                    
                     <h1>
-                        ¿Quién fue Carmen Soler?
-                        <small>Cronología biográfica</small>
+                        Carmen Soler
+                        <small>Cronología de su vida</small>
                     </h1>
                     <p>
                         4 de agosto. Nace Carmen Gladys Soler en Asunción. Hija de Carmen Canale y Miguel Ángel Soler, abogado, periodista y político del Partido Revolucionario Febrerista.
