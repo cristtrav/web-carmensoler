@@ -1,0 +1,142 @@
+@media screen and (max-width: 991px) {
+	main{
+		section.quienfue{
+			padding: 50px 0
+		}
+	}
+}
+@media screen and (max-width: 767px) {
+	body{
+		margin: 0;
+	}
+	header{
+		max-height: 0;
+		height: 100%;
+		overflow: hidden;
+		@include transition(.5s ease);
+		&.active{
+			max-height: 450px;
+		}
+		nav.menu{
+			display: block;			
+			a{
+				display: block;
+				text-align-last: left;
+			}
+		}
+	}
+	main{
+		section.portada{
+			div.texto_portada{				
+				h1{
+					font-size: 40px;
+				}
+			}
+		}
+		section.sitios{
+			div.slick{
+				div.item{
+					figure{
+						figcaption{
+							opacity: 1 !important;
+							height: auto;
+							background: transparentize($rojo,0.2);
+							top: unset;
+							bottom: 0;
+							display: block;
+							padding: 20px;
+							font-size: 18px;
+						}
+					}
+				}
+			}
+		}
+		section.quienfue{
+			div.texto{
+				margin-bottom: 50px;
+			}
+		}
+		section.team div.item h2{
+			text-align: center;
+			line-height: 1.5;
+		}
+	}
+}
+@media screen and (max-width: 575px) {
+	main{
+		h1{
+			text-align: center;
+		}
+		section.portada{
+			min-height: 0;
+			padding: 0px 0;
+			div.texto_portada{
+				background: rgba(0,0,0,0.5);
+				padding: 60px 15px;
+				width: 100%;
+				h1{
+					font-size: 36px;
+				}
+			}
+		}
+		section.intro{
+			font-size: 14px;
+			div.container{
+				div.row{
+					padding: 15px 0 !important;
+					margin: 15px 0 !important;
+				}
+			}
+		}
+		section.poemas{
+			min-height: 0;
+			padding: 150px 0;
+		}
+		section.sitios{
+			min-height: 0;
+			padding: 50px 0;
+		}
+		section.quienfue{
+			max-width: 100vw;
+			div.container{
+				max-width: calc(100vw - 30px);
+				div.texto{
+					article{
+						text-align: center;
+						p{
+							width: 100%;
+							margin: 15px 0;
+							text-align: center;
+							line-height: 1.5;
+							font-size: 14px;
+						}
+					}
+				}
+			}
+		}
+		section.team{
+			margin: 0;
+			padding: 50px 0;
+			h1{
+				margin-bottom: 30px;
+			}
+			div.slick{
+				div.item{
+					margin: 0;
+					padding: 0;
+				}
+			}
+			div.extra{
+				margin-top: 100px;
+				p{
+					font-size: 14px;
+				}
+			}
+		}
+	}
+	ul.slick-dots{
+		li{
+			margin: 15px 7px;
+		}
+	}
+}

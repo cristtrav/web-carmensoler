@@ -32,30 +32,66 @@
 
 <section class="sitios">
     <div class="container">        
-        <h1>Sitios de Memoria</h1>
+        <h1>Sitios de Memoria Poética</h1>
     </div>
     <div class="slick">
         <div class="item">
             <figure>                        
-                <img src="/img/sitios-carmen-soler-1.jpg" alt="Río Paraguay" class="imgsize">
+                <img src="/img/sitios/investigaciones.gif" alt="Río Paraguay" class="imgsize">
                 <figcaption>
-                    Río<br>Paraguay
+                    Río
+                    <br class="d-md-block d-sm-none d-none">
+                    Paraguay
                 </figcaption>
             </figure>
         </div>
         <div class="item">
             <figure>                        
-                <img src="/img/sitios-carmen-soler-3.jpg" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
+                <img src="/img/sitios/nacional-ninas.gif" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
                 <figcaption>
-                    Colegio<br>Asunción Escalada (Nacional de Niñas)
+                    Colegio
+                    <br class="d-md-block d-sm-none d-none">
+                    Asunción Escalada (Nacional de Niñas)
                 </figcaption>
             </figure>
         </div>
         <div class="item">
             <figure>                        
-                <img src="/img/sitios-carmen-soler-2.jpg" alt="Cárcel Buen Pastor" class="imgsize">
+                <img src="/img/sitios/investigaciones.gif" alt="Cárcel Buen Pastor" class="imgsize">
                 <figcaption>
-                    Cárcel<br>Buen Pastor
+                    Cárcel                   
+                    <br class="d-md-block d-sm-none d-none">
+                    Buen Pastor
+                </figcaption>
+            </figure>
+        </div>
+        <div class="item">
+            <figure>                        
+                <img src="/img/sitios/investigaciones.gif" alt="Río Paraguay" class="imgsize">
+                <figcaption>
+                    Río
+                    <br class="d-md-block d-sm-none d-none">
+                    Paraguay
+                </figcaption>
+            </figure>
+        </div>
+        <div class="item">
+            <figure>                        
+                <img src="/img/sitios/nacional-ninas.gif" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
+                <figcaption>
+                    Colegio
+                    <br class="d-md-block d-sm-none d-none">
+                    Asunción Escalada (Nacional de Niñas)
+                </figcaption>
+            </figure>
+        </div>
+        <div class="item">
+            <figure>                        
+                <img src="/img/sitios/investigaciones.gif" alt="Cárcel Buen Pastor" class="imgsize">
+                <figcaption>
+                    Cárcel
+                    <br class="d-md-block d-sm-none d-none">
+                    Buen Pastor
                 </figcaption>
             </figure>
         </div>
@@ -72,18 +108,27 @@
                         <small>Cronología de su vida</small>
                     </h1>
                     <p>
-                        4 de agosto. Nace Carmen Gladys Soler en Asunción. Hija de Carmen Canale y Miguel Ángel Soler, abogado, periodista y político del Partido Revolucionario Febrerista.
+                        Carmen Soler fue una poeta y revolucionaria paraguaya, nacida en 1924 en Asunción y fallecida en 1985 en el exilio, en Buenos Aires. Madre, maestra rural bilingüe, periodista...
                     </p>
                     <a href="">Leer más</a>
                 </article>
             </div>
             <div class="col-md-6 imagen">
-                <figure>                    
-                    <img src="/img/437x460-carmen-soler.png">
-                    <figcaption>                        
-                        <a href="galeria/index.php" class="btn btn-block btn-secondary">VER GALERÍA</a>
-                    </figcaption>
-                </figure>
+                <div class="slick">
+                    <div class="item">                        
+                        <figure>                    
+                            <img src="/img/1-carmen-soler.jpg">
+                        </figure>
+                    </div>
+                    <div class="item">                        
+                        <figure>                    
+                            <img src="/img/2-carmen-soler.jpg">
+                        </figure>
+                    </div>
+                </div>
+                <div class="action">                    
+                    <a href="galeria/index.php" class="btn btn-block btn-secondary">VER GALERÍA</a>
+                </div>
             </div>
         </div>
     </div>

@@ -7,6 +7,7 @@
 @import "../vendor/fontawesome/scss/v4-shims";
 @import "../vendor/slick/slick.scss";
 @import "../vendor/slick/slick-theme.scss";
+@import "_mixins";
 
 $rojo:#A61317;
 $gray:#9C9B9B;
@@ -16,30 +17,48 @@ body{
     background: #fff;
     color: #000;
     font-family: 'Montserrat', sans-serif;
-    margin: 0;
+    margin: 85px 0 0 0;
 }
 header{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background: #fff;
+    z-index: 2;
     nav.menu{
         display: flex;
         justify-content: space-between;
         a{
             display: block;            
             color: #000;
-            font-weight: 600;
+            font-weight: 400;
             text-align: center;
             margin: 15px;
             padding: 15px 0;
-            transition: .3s ease;
-            -moz-transition: .3s ease;
-            -webkit-transition: .3s ease;
-            -o-transition: .3s ease;
-            -ms-transition: .3s ease;
+            @include transition(.3s ease);
             &:hover{
                 color: $gray;
                 text-decoration: none;
             }
         }
     }
+}
+button#toggleMenu{
+    width: 50px;
+    height: 45px;
+    background: $rojo;
+    border:solid thin #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    position: fixed;
+    top: 0;
+    padding: 0;
+    right: 0;
+    margin: 5px;
+    z-index: 3;
 }
 h1{
     font-size: 30px;
@@ -270,6 +289,12 @@ main{
                     width: 100%;
                 }
             }
+            div.action{
+                .btn{
+                    width: 80%;
+                    margin: 0 auto;
+                }
+            }
         }
 
 
@@ -425,158 +450,4 @@ footer{
         }
     }
 }
-
-@media screen and (max-width:1130px){
-    main .cabecera{
-        grid-column:2/8;
-    }
-    main .menu{
-        grid-column:8/-2;
-    }
-}
-
-@media screen and (max-width:980px){
-    main .cabecera{
-        grid-column:2/6;
-    }
-    main .menu{
-        grid-column:6/-2;
-    }
-}
-
-@media screen and (max-width:900px){
-    main .cabecera{
-        grid-column:2/10;
-    }
-
-    main .cabecera p{
-        font-size: 14px;
-    }
-
-    main .menu2{
-        display: flex;
-        position: absolute;
-        flex-direction:column;
-        align-items:flex-start;
-        background: #fff;
-        grid-gap:7px;
-        width: 280px;
-        right: -300px;
-        top:110px;
-    }
-
-    main .menu2 > a{
-        margin: 1px;
-        padding: 5px;
-        margin-left: 5px;
-        color: $rojo;
-    }
-
-    main .menu2 > a:hover{
-        cursor:pointer;
-        background: rgba(0,0,0,0.1);
-        width: 100%;
-        height: 100%;
-    }
- 
-    main .menures{
-        display: grid;
-        background: #fff;
-        grid-column:15/21;
-        grid-row:span 6;
-        margin-top: 30px;
-        margin-right: 50px;
-        display: flex;
-        justify-content:right;
-    }
-
-    main .menures > label:hover{
-        cursor:pointer;
-        background: rgba(0,0,0,0.1);
-        height: 40px;
-        /*padding: 4px;*/
-    }
-
-    main .menures > input{
-        display: none;
-    }
-
-    main .menu{
-        display:none;
-    }
-
-    main .menu2{
-    margin-top: -20px;
-    }
-
-    main .menu2 a{
-    text-decoration: none;
-    color: $rojo;
-    font-size: 19px;
-    }
-
-    #menu-res:checked ~ .menu2{
-        right: 12px;
-    }
-
-    main .sitios p{
-        margin-top: 5px;
-    }
-
-    main .quienfue {
-        grid-column:1/-1;
-        text-align: center;
-    }
-
-    main .quienfue2 {
-        grid-column:1/-1;
-        text-align: center;
-    }
-
-    main .legado {
-        grid-column:1/-1;
-        text-align: center;
-        margin-left: 0;
-    }
-    
-    main .legado2 {
-        grid-column:1/-1;
-        text-align: center;
-    }
-
-    .legado2 h2 {
-        font-size: 32px;
-        font-weight: bolder;
-        margin-left: 0;
-    }
-
-    .legado2 p1 {
-        font-size: 24px;
-        font-weight: bold;
-        margin-left: 0;
-    }
-
-    .legado2 p2 {
-        font-size: 18px;
-        margin-left: 0;
-    }
-
-    .legado2 a {
-        font-size: 18px;
-        font-weight: bold;
-        margin-left: 0;
-    }
-
-    main .inves{
-        text-align: center;
-        grid-column:1/-1;
-    }
-
-    main .inves2{
-        grid-column:1/-1;
-    }
-
-    main .inves3{
-        grid-column:1/-1;
-    }
-}
+@import "_responsive";
