@@ -12,6 +12,7 @@
 $rojo:#A61317;
 $gray:#9C9B9B;
 $gray2:darken($gray,10%);
+$gray3:lighten($gray,20%);
 
 body{
     background: #fff;
@@ -135,6 +136,9 @@ main{
         font-size: 18px;
         line-height: 1.8;
         font-weight: 500;
+        h1{
+            color: $rojo;
+        }
     }
 
     /*Poemas--------------------------------------*/
@@ -389,7 +393,87 @@ main{
 
 }
 
+section.timeline{
+    nav#decades{
+        margin-bottom: 30px;
+        position: relative;
+        ul{
+            padding: 0;
+            display: flex;
+            align-items: center;
+            margin-bottom: 40px;
+            justify-content: space-around;
+            li{
+                display: block;
+                a.decade{
+                    color:$gray3;
+                    font-size: 32px;
+                    font-weight: 900;
+                    padding: 5px 20px;
+                    @include transition(.3s ease);
+                    &.active,&:hover{
+                        color: $rojo;
+                        text-decoration: none;
+                    }
+                    &.active{
 
+                    }
+                }
+            }        
+        }
+        div.follow{
+            position: absolute;
+            left: 0;
+            bottom: -40px;
+            min-width: 110px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            @include transition(.3s ease);
+            &:before{
+                position: absolute;
+                top: 0;
+                left: 0;
+                content: "";
+                width: 100%;
+                height: 15px;
+                border-bottom: solid thin $rojo;
+                z-index: 0;
+            }
+            &:after{
+                display: block;
+                content:"";
+                background: $rojo;
+                box-shadow: 0 0 0 7px $gray3;
+                width: 20px;
+                height: 20px;
+                border-radius: 100%;
+                position: relative;
+                z-index: 1;
+
+            }
+        }
+    }
+    article.slide{
+        div.milestone{
+            margin: 50px 0;            
+            em.year{
+                font-style:normal;
+                color: #000;
+                font-weight: 900;
+                font-size: 40px;
+                display: block;
+                margin: 0 0 40px;
+            }
+            p{
+                font-size: 18px;
+                line-height: 1.8;
+                text-align: justify;
+            }        
+        }
+    }
+}
 
 
 

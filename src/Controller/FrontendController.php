@@ -45,5 +45,14 @@ class FrontendController extends AppController
     }
 
     public function index(){
+        return $this->pages("index");
+    }
+    
+    public function pages($page = false){
+        try {
+            $this->render($page);
+        } catch (Exception $e) {
+            exit("Not Found");
+        }
     }
 }

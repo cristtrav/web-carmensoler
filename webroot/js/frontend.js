@@ -66,3 +66,22 @@ $("button#toggleMenu").click(function(event) {
 		icon.removeClass('fa-times').addClass('fa-bars');
 	}
 });
+
+$(document).ready(function($) {
+	const followDot = $("nav#decades div.follow");
+	const decades = $("nav#decades ul li a.decade");
+	if(followDot.length < 1) return false;
+	decades.click(function(event) {
+		event.preventDefault();
+		decades.removeClass('active');
+		$(this).addClass('active');
+		let width = $(this)[0].offsetWidth;
+		let pos = ($(this)[0].offsetLeft);
+		console.log($(this));
+		console.log($(this).offset());
+		followDot.css({
+			"width"	: width,
+			"left"	: pos
+		});
+	});
+});
