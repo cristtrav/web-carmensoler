@@ -77,11 +77,38 @@ $(document).ready(function($) {
 		$(this).addClass('active');
 		let width = $(this)[0].offsetWidth;
 		let pos = ($(this)[0].offsetLeft);
-		console.log($(this));
-		console.log($(this).offset());
 		followDot.css({
 			"width"	: width,
 			"left"	: pos
 		});
+
+		let target = $(this).attr("href");
+		const anchor = $(target);
+		let offset = anchor.offset().top - 90;
+		console.log(target,anchor,offset,window.scrollY);
+		$("html,body").animate({
+			"scrollTop" : offset
+		});
+	});
+});
+
+$(document).ready(function($) {
+	$(document).scroll(function(e){
+		e.preventDefault();
+		const breaker = $("div#timeline-break");
+		const nav = $("section.timeline-menu");
+		const offs = breaker.offset();
+		let top = window.scrollY + (window.innerHeight - nav[0].offsetHeight);
+		let bottom = $("footer").offset().top - (window.innerHeight + 140);
+		console.log(window.scrollY,bottom);
+		if(window.scrollY >= bottom){
+			if(nav.hasClass('stick')) nav.removeClass('stick');			
+		}else if(top >= offs.top){
+			if(!nav.hasClass('stick')) nav.addClass('stick');
+		}else{
+			if(nav.hasClass('stick')) nav.removeClass('stick');			
+		}
+	});
+	$(document).scroll(function(e){
 	});
 });

@@ -123,6 +123,15 @@ main{
             line-height: 1.3;
             margin-bottom: 30px;
         }
+        p{
+            max-width: 80%;
+            font-size: 30px;
+            font-weight: 300;
+            margin: 20px auto;
+        }
+        &.vida{
+            background-image: url(/img/carmen-vida-largereal.jpg);
+        }
     }
 
 
@@ -393,7 +402,7 @@ main{
 
 }
 
-section.timeline{
+section.timeline-menu{
     nav#decades{
         margin-bottom: 30px;
         position: relative;
@@ -455,9 +464,40 @@ section.timeline{
             }
         }
     }
+    &.stick{
+        position: fixed;
+        // top: 80px;
+        padding: 10px 0 0;
+        bottom: 0;
+        background: $rojo;
+        z-index: 5;
+        width: 100%;
+        nav#decades{
+            ul{
+                li{
+                    a.decade{
+                        color: #fff;
+                        opacity: .5;
+                        &.active,&:hover{
+                            opacity: 1;
+                        }
+                    }
+                }
+            }
+        }
+        div.follow{
+            @include transform(scale(0.7) translateY(-20px));
+            &:before{
+                border-color: #fff !important;
+            }
+        }
+    }
+}
+section.timeline{
     article.slide{
         div.milestone{
             margin: 50px 0;            
+            font-size: 18px;
             em.year{
                 font-style:normal;
                 color: #000;
@@ -467,10 +507,12 @@ section.timeline{
                 margin: 0 0 40px;
             }
             p{
-                font-size: 18px;
                 line-height: 1.8;
                 text-align: justify;
-            }        
+            }
+            div.clear{
+                height: 4em;
+            }
         }
     }
 }
