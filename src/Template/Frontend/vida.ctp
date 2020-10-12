@@ -21,14 +21,14 @@
 <section class="timeline-menu">
     <div class="container">
         <nav id="decades">
-            <ul>                
-                <li><a class="decade active" href="#anchor1">1924</a></li>
-                <li><a class="decade" href="#anchor2">1930</a></li>
-                <li><a class="decade" href="#anchor3">1940</a></li>
-                <li><a class="decade" href="#anchor4">1950</a></li>
-                <li><a class="decade" href="#anchor5">1960</a></li>
-                <li><a class="decade" href="#anchor6">1970</a></li>
-                <li><a class="decade" href="#anchor7">1980</a></li>
+            <ul id="decanavbar" class="list-group">                
+                <li><a class="list-group-item decade active" href="#anchor1">1924</a></li>
+                <li><a class="list-group-item decade" href="#anchor2">1930</a></li>
+                <li><a class="list-group-item decade" href="#anchor3">1940</a></li>
+                <li><a class="list-group-item decade" href="#anchor4">1950</a></li>
+                <li><a class="list-group-item decade" href="#anchor5">1960</a></li>
+                <li><a class="list-group-item decade" href="#anchor6">1970</a></li>
+                <li><a class="list-group-item decade" href="#anchor7">1980</a></li>
             </ul>
             <div class="follow"></div>
         </nav>
@@ -38,7 +38,11 @@
     <div class="container">
         <div class="row justify-content-center">            
             <article class="slide col-lg-10 col-md-10 col-12" id="slide1">
+                
+
                 <div class="decade-anchor" id="anchor1"></div>
+
+
                 <div class="milestone row align-items-center justify-content-between">
                     <div class="col-5">
                         <em class="year">1924</em>
@@ -60,7 +64,11 @@
                         </figure>
                     </div>      
                 </div>
+                
+
                 <div class="decade-anchor" id="anchor2"></div>
+
+
                 <div class="milestone row align-items-center justify-content-between">
                     <div class="col-5">
                         <em class="year">1936</em>
@@ -89,7 +97,11 @@
                         <p>Durante su adolescencia, Carmen no tardaría en afiliarse al febrerismo, y al igual que sus hermanos Dalila y Miguel Ángel, integrar el ala radical marxista conocida como “Bloque Liberación”, cercana al Partido Comunista Paraguayo. </p>
                     </div>      
                 </div>
+                
+
                 <div class="decade-anchor" id="anchor3"></div>
+
+
                 <div class="milestone row align-items-center justify-content-between">
                     <div class="col-5">
                         <em class="year">1943</em>
@@ -124,7 +136,11 @@
                         </figure>
                     </div>      
                 </div>
+                
+
                 <div class="decade-anchor" id="anchor4"></div>
+
+
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
                     <div class="col-5">
                         <em class="year">1951</em>
@@ -232,7 +248,11 @@
                         <p>Triunfo de la revolución cubana. Carmen había vuelto una vez más de la Argentina, ingresando clandestinamente al Paraguay por la muerte de su padre. Hacia mayo y junio, participa junto con Luis en el movimiento estudiantil organizado contra el stronismo. Con sus camaradas Alex Rafael Barrett, el teniente de Navío Federico Tatter, el estudiante de Medicina Joel Filártiga, y comandados por Wilfrido Álvarez Jara, entonces Srio. Gral. del PCP; Mamacha y Lubi integran un núcleo que trabaja en la estructuración del comando central del Frente Unido de Liberación Nacional (FULNA), movimiento que se levantó en armas contra la tiranía stronista, dirigido por el Partido Comunista Paraguayo (PCP).</p>
                     </div>      
                 </div>
+                
+
                 <div class="decade-anchor" id="anchor5"></div>
+
+
                 <div class="milestone row align-items-center justify-content-between">
                     <div class="col-5">
                         <em class="year">1960</em>
@@ -391,7 +411,11 @@
                         </figure>
                     </div>   
                 </div>
+                
+
                 <div class="decade-anchor" id="anchor6"></div>
+
+
                 <div class="milestone row align-items-center justify-content-between">
                     <div class="col-12">
                         <em class="year">1970</em>
@@ -471,7 +495,113 @@
                         </figure>
                     </div>   
                 </div>
+                <div class="milestone row align-items-center justify-content-between">
+                    <div class="col-5">
+                        <em class="year">1975</em>
+                        <p>Noviembre 30. Durante la noche, Soler fue secuestrado de su casa en el barrio Herrera, trasladado al despacho del jefe de identificaciones -el genocida Pastor Coronel- torturado bestialmente hasta morir y desaparecido.</p>
+                        <p>En ese momento, junto con otros camaradas del equipo editorial del periódico clandestino del PCP, Soler preparaba una publicación.</p>
+                    </div>      
+                    <div class="col-6">
+                        <figure>
+                            <img src="/img/chrono/1975-estocolmo-carmen-soler.jpg" alt="Carmen Soler">
+                        </figure>
+                    </div>   
+                    <div class="col-12">
+                        <div class="clear"></div>
+                        <p>Dicha publicación se basaba en el testimonio de Malena Ashwell –también presa, torturada y luego exiliada- esposa de un oficial de la Armada paraguaya, quien había presenciado casualmente una escena horrible ocurrida en la residencia del teniente coronel Leopoldo Popol Perrier –también pederasta- en el barrio Sajonia: tres niñas de 8 y 9 años yacían tiradas en la arena del patio trasero, inertes y desnudas, sangrando en las áreas genitales. Los documentos que denunciaban estos crímenes fueron desaparecidos por la policía, al igual que el director del único periódico que se atrevería a publicarlos, Miguel Ángel.  </p>
+                    </div>      
+                </div>
+                <div class="milestone row align-items-center justify-content-between flex-row-reverse">
+                    <div class="col-5">
+                        <p>Carmen se ve profundamente afectada, realiza innumerables gestiones para lograr su aparición con vida, incluyendo un viaje a la Unión Soviética . Pinta un retrato de su hermano y otros cuadros que re flejan su enorme angustia. Su impresionante poema Calabozo de Castigo está dedicado "A mi hermano. A todos mis hermanos y hermanas del mundo aún oprimido".</p>
+                    </div>      
+                    <div class="col-6">
+                        <figure>
+                            <img src="/img/chrono/rusia-carmen-soler-casabianca-1976.jpg" alt="Carmen Soler">
+                        </figure>
+                    </div>
+                </div>
+                <div class="milestone row align-items-center justify-content-between">
+                    <div class="col-5">
+                        <p>Los restos de Miguel Ángel serían hallados el 23 de diciembre de 2009 en una fosa individual en la Agrupación Especializada de la Policía Nacional e identificados después de 41 años, en agosto del 2016, constituyéndose como el primer desaparecido identificado en Paraguay.</p>
+
+                        <p>Días después son secuestrados, brutalmente torturados y asesinados Octavio Rubén González y Derlis Villagra, destacados cuadros comunistas, el primero dirigente obrero y el segundo, Secretario Gral. de la Juventud Comunista Paraguaya. Hasta hoy desaparecidos.</p>
+                    </div>      
+                    <div class="col-6">
+                        <figure>
+                            <img src="/img/chrono/la-incertidumbre.jpg" alt="Carmen Soler">
+                        </figure>
+                    </div>
+                </div>
+                <div class="milestone row align-items-center justify-content-between">
+                    <div class="col-5">
+                        <em class="year">1979</em>
+                        <p>Abril. En Estocolmo la revista Suplemento publica su poema Río Paraguay dedicado "A Antonio Maidana, resumen de lo que es pueblo y patria”, quien un año más tarde sería secuestrado y desaparecido por la tiranía argentina en el marco del Plan Cóndor. </p>
+                    </div>      
+                    <div class="col-6">
+                        <figure>
+                            <img src="/img/chrono/carmen-soler-exilio-estocolmo-1976-77.jpg" alt="Carmen Soler">
+                        </figure>
+                    </div>   
+                </div>
+                <div class="milestone row align-items-center justify-content-between flex-row-reverse">
+                    <div class="col-5">
+                        <p>Carmen y Luis regresan a Buenos Aires. Mamacha se reencuentra con su hija, con familiares y amigos, conoce a sus nietos. Esto la ayuda a recuperar su salud deteriorada. </p>
+                    </div>      
+                    <div class="col-6">
+                        <figure>
+                            <img src="/img/chrono/luis-casabianca-1976-77-exilio-estocolmo.jpg" alt="Carmen Soler">
+                        </figure>
+                    </div>   
+                </div>
+                
+
                 <div class="decade-anchor" id="anchor7"></div>
+
+
+                <div class="milestone row align-items-center justify-content-between">
+                    <div class="col-12">
+                        <em class="year">1980</em>
+                        <p>27 de agosto. En Buenos Aires, son secuestrados y desaparecidos sus camaradas Antonio Maidana, emblemático dirigente del PCP, y Emilio Roa.</p>
+                        <p>A la poeta le detectan cáncer. Desde ese momento emprende una nueva lucha, esta vez contra la enfermedad. Durante los próximos años se someterá a intervenciones quirúrgicas y tratamientos que enfrenta con mucha entereza, tal como se refleja en cartas escritas a su entrañable amiga, la traductora y escritora sueca Lena Melín. Sabiendo que tiene poco tiempo,Mamacha comienza a ordenar sus poemas, escribe, corrige y selecciona, prepara su libro En la Tempestad, que sería publicado póstumamente en 1986. Posteriormente serían publicadas dos compilaciones seleccionadas por su hija Matena: La alondra herida, en 1995 y Antología poética, en el 2015. Además de Poesías reunidas, una selección trabajada por Miguel Ángel Fernández y publicada por la editorial Servilibro, en el 2011.</p>
+                    </div>
+                </div>
+                <div class="milestone row align-items-center justify-content-between">
+                    <div class="col-12">
+                        <em class="year">1981</em>
+                        <p>Octubre. Recién recuperada de una operación, invitada al Congreso Mundial de Mujeres, Carmen viaja a Praga, capital de la República Checa.</p>
+                    </div>
+                </div>
+                <div class="milestone row align-items-center justify-content-between">
+                    <div class="col-5">
+                        <em class="year">1985</em>
+                        <p>Noviembre 19. Carmen Soler fallece en el exilio en Buenos Aires, rodeada del amor de su familia, de camaradas y amigos.</p>
+                    </div>      
+                    <div class="col-6">
+                        <figure>
+                            <img src="/img/chrono/carmen-en-roma.jpg" alt="Carmen Soler">
+                        </figure>
+                    </div>    
+                    <div class="col-12">
+                        <div class="clear"></div>
+                        <figure>
+                            <img src="/img/chrono/carmen-gato.jpg" alt="Carmen Soler">
+                        </figure>
+                        <div class="clear"></div>
+                    </div>   
+                </div>
+                <div class="milestone row align-items-center justify-content-between">
+                    <div class="col-12">
+                        <em class="year">FUENTES</em>
+                        <p>Los datos biográficos fueron extraídos especialmente de los trabajos de recuperación de la vida y obra de Carmen Soler realizados por su hija María Eugenia Aponte Soler, Matena, incluidos enlos poemarios y antologías publicadas,y en medios digitales; así como del libro autobiográfico “Clandestino y Bajo Agua. Crónicas del Pueblo Insurrecto”, escrito por Luis Casabianca, así como de entrevistas, reuniones, y de cartas encontradas en su archivo personal. Las fotografías incluidas en este apartado fueron extraídas del archivo personal de Casabianca y del perfil de Facebook Carmen Soler, publicado por Matena.</p>
+                    </div>
+                </div>
+                <div class="milestone row align-items-center justify-content-between">
+                    <div class="col-12">
+                        <em class="year">BIBLIOGRAFÍA</em>
+                        <p>Los datos biográficos fueron extraídos especialmente de los trabajos de recuperación de la vida y obra de Carmen Soler realizados por su hija María Eugenia Aponte Soler, Matena, incluidos enlos poemarios y antologías publicadas,y en medios digitales; así como del libro autobiográfico “Clandestino y Bajo Agua. Crónicas del Pueblo Insurrecto”, escrito por Luis Casabianca, así como de entrevistas, reuniones, y de cartas encontradas en su archivo personal. Las fotografías incluidas en este apartado fueron extraídas del archivo personal de Casabianca y del perfil de Facebook Carmen Soler, publicado por Matena.</p>
+                    </div>
+                </div>
             </article>   
         </div>
     </div>

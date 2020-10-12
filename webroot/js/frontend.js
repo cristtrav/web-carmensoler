@@ -1,3 +1,5 @@
+const anchors = $("div.decade-anchor");
+
 $(document).ready(function() {
 	$("section.sitios div.slick").slick({
 		autoplay : true,
@@ -73,14 +75,17 @@ $(document).ready(function($) {
 	if(followDot.length < 1) return false;
 	decades.click(function(event) {
 		event.preventDefault();
-		decades.removeClass('active');
-		$(this).addClass('active');
 		let width = $(this)[0].offsetWidth;
 		let pos = ($(this)[0].offsetLeft);
 		followDot.css({
 			"width"	: width,
 			"left"	: pos
 		});
+		
+		if($(this).hasClass('active')) return;
+
+		decades.removeClass('active');
+		$(this).addClass('active');
 
 		let target = $(this).attr("href");
 		const anchor = $(target);
@@ -100,7 +105,7 @@ $(document).ready(function($) {
 		const offs = breaker.offset();
 		let top = window.scrollY + (window.innerHeight - nav[0].offsetHeight);
 		let bottom = $("footer").offset().top - (window.innerHeight + 140);
-		console.log(window.scrollY,bottom);
+		// console.log(window.scrollY,bottom);
 		if(window.scrollY >= bottom){
 			if(nav.hasClass('stick')) nav.removeClass('stick');			
 		}else if(top >= offs.top){
@@ -109,6 +114,17 @@ $(document).ready(function($) {
 			if(nav.hasClass('stick')) nav.removeClass('stick');			
 		}
 	});
-	$(document).scroll(function(e){
+
+	$('body').scrollspy({
+		target: '#decanavbar',
+		offset: 100
 	});
+
+	$(document).scroll();
+
+	$(window).on('activate.bs.scrollspy', function (e,obj) {
+	  $("nav#decades ul li a.decade.active").click();
+	});
+
+    $("nav#decades ul li a.decade.active").click();
 });

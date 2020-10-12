@@ -412,6 +412,7 @@ section.timeline-menu{
             align-items: center;
             margin-bottom: 40px;
             justify-content: space-around;
+            flex-direction: row;
             li{
                 display: block;
                 a.decade{
@@ -419,8 +420,11 @@ section.timeline-menu{
                     font-size: 32px;
                     font-weight: 900;
                     padding: 5px 20px;
+                    background: none;
+                    border: none !important;
                     @include transition(.3s ease);
                     &.active,&:hover{
+                        background: none;
                         color: $rojo;
                         text-decoration: none;
                     }
