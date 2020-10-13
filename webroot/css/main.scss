@@ -129,8 +129,31 @@ main{
             font-weight: 300;
             margin: 20px auto;
         }
-        &.vida{
-            background-image: url(/img/carmen-vida-largereal.jpg);
+        &.slide{
+            background: #fff;
+            position: relative;
+            padding: 0;
+            div.slider{
+                width: 100% !important;
+                margin: 0;
+                div.item{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+            }
+            div.texto_portada{
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+            // background-image: url(/img/carmen-vida-largereal.jpg);
         }
     }
 
@@ -516,6 +539,9 @@ section.timeline{
             }
             div.clear{
                 height: 4em;
+            }
+            figure{
+                text-align: center;
             }
         }
     }

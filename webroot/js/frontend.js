@@ -26,6 +26,13 @@ $(document).ready(function() {
 			}
 	    ]
 	});
+	$("section.portada.slide div.slider").slick({
+		fade : true,
+		autoplay : true,
+		autoplaySpeed : 3000,
+		dots : false,
+		arrows : false,
+	});
 	$("section.quienfue div.slick").slick({
 		fade : true,
 		autoplay : true,

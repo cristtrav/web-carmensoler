@@ -37,7 +37,7 @@
     <div class="slick">
         <div class="item">
             <figure>                        
-                <img src="/img/sitios/investigaciones.gif" alt="Río Paraguay" class="imgsize">
+                <img src="/img/sitios/rio-py.gif" alt="Río Paraguay" class="imgsize">
                 <figcaption>
                     Río
                     <br class="d-md-block d-sm-none d-none">
@@ -57,7 +57,7 @@
         </div>
         <div class="item">
             <figure>                        
-                <img src="/img/sitios/investigaciones.gif" alt="Cárcel Buen Pastor" class="imgsize">
+                <img src="/img/sitios/buen-pastor.gif" alt="Cárcel Buen Pastor" class="imgsize">
                 <figcaption>
                     Cárcel                   
                     <br class="d-md-block d-sm-none d-none">
@@ -67,31 +67,21 @@
         </div>
         <div class="item">
             <figure>                        
-                <img src="/img/sitios/investigaciones.gif" alt="Río Paraguay" class="imgsize">
+                <img src="/img/sitios/hospital.gif" alt="Río Paraguay" class="imgsize">
                 <figcaption>
-                    Río
+                    Hospital
                     <br class="d-md-block d-sm-none d-none">
-                    Paraguay
+                    Rigoberto Caballero
                 </figcaption>
             </figure>
         </div>
         <div class="item">
             <figure>                        
-                <img src="/img/sitios/nacional-ninas.gif" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
+                <img src="/img/sitios/investigaciones.gif" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
                 <figcaption>
-                    Colegio
+                    Departamento
                     <br class="d-md-block d-sm-none d-none">
-                    Asunción Escalada (Nacional de Niñas)
-                </figcaption>
-            </figure>
-        </div>
-        <div class="item">
-            <figure>                        
-                <img src="/img/sitios/investigaciones.gif" alt="Cárcel Buen Pastor" class="imgsize">
-                <figcaption>
-                    Cárcel
-                    <br class="d-md-block d-sm-none d-none">
-                    Buen Pastor
+                    de Investigaciones
                 </figcaption>
             </figure>
         </div>

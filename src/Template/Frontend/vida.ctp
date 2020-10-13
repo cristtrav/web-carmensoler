@@ -1,14 +1,24 @@
-<section class="portada vida">
+<section class="portada slide">
+    <div class="slider">
+        <div class="item">
+            <img src="/img/carmen-vida-largereal.jpg" alt=""/>
+        </div>
+        <div class="item">
+            <img src="/img/1920-slide-vida.jpg" alt=""/>
+        </div>
+    </div>
     <div class="texto_portada">
-        <h1>La Vida de Carmen</h1>
-        <p>Nulla viverra nulla elit, eu laoreet nibh dignissim quis. Maecenas convallis, risus sed bibendum vulputate</p>
+        <div>            
+            <h1>La Vida de Carmen</h1>
+            <p>Nulla viverra nulla elit, eu laoreet nibh dignissim quis. Maecenas convallis, risus sed bibendum vulputate</p>
+        </div>
     </div>
 </section>
 
 <section class="intro">
     <div class="container">        
         <div class="row justify-content-center py-5 my-5">
-            <div class="col-lg-8 col-md-10 col-12">
+            <div class="col-lg-8 col-md-10 col-lg-12">
                 <h1>Carmen Soler</h1>
                 <p>
                     Carmen Soler fue una poeta y revolucionaria paraguaya, nacida en 1924 en Asunción y fallecida en 1985 en el exilio, en Buenos Aires. Madre, maestra rural bilingüe, periodista, editora, artista plástica, enfermera voluntaria e integrante del movimiento de resistencia armada FULNA. Luchó toda su vida, primero en las filas del Partido Febrerista, y desde el 54 en adelante en el Partido Comunista Paraguayo, por una sociedad libre de explotación, en donde todas las personas vivan a plenitud el desarrollo de sus capacidades de producir, crear y relacionarse. Por ello fue perseguida, encarcelada, torturada y desterrada. Jamás renunció a sus convicciones. 
@@ -18,7 +28,7 @@
     </div>
 </section>
 <div id="timeline-break"></div>
-<section class="timeline-menu">
+<section class="timeline-menu d-none d-lg-block">
     <div class="container">
         <nav id="decades">
             <ul id="decanavbar" class="list-group">                
@@ -37,28 +47,28 @@
 <section class="timeline">
     <div class="container">
         <div class="row justify-content-center">            
-            <article class="slide col-lg-10 col-md-10 col-12" id="slide1">
+            <article class="slide col-lg-10 col-md-10 col-lg-12" id="slide1">
                 
 
                 <div class="decade-anchor" id="anchor1"></div>
 
 
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1924</em>
                         <p>4 de agosto. Nace Carmen Gladys Soler en Asunción. Hija de Carmen Canale y Miguel Ángel Soler, abogado, periodista y político del Partido Revolucionario Febrerista.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1924-carmen-soler.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <p>Es la menor de cuatro hermanos: Dalila (Laly), Yolanda (Yoyi) y Miguel Ángel (Papucho), quienes la apodaron Mamacha. Creció en el seno de una familia librepensadora y de activo compromiso social.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/madre-carmen-soler.jpg" alt="Carmen Soler">
                         </figure>
@@ -70,28 +80,28 @@
 
 
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1936</em>
                         <p>En Paraguay se inicia “la revolución nacionalista militar” encabezada por el Cnel. Rafael Franco. Don Miguel Ángel Soler es embajador en la Argentina. Carmen había iniciado la escuela primaria en el Colegio Dante Alighieri en Asunción y la completa en Buenos Aires, en el Inmaculado Corazón de María "Adoratrices".</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/padre-carmen-soler.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <p>Y junto con su hermano concurren al Colegio Word, en Ramos Mejía , en donde ella preside el Centro de Estudiantes. De regreso al Paraguay, ambos finalizan sus estudios secundarios en el Colegio Internacional de Asunción.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1936-compas-carmen-soler.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <p>Los primeros escritos que se conocen de Mamacha se remontan a ese tiempo. En una amarillenta hoja de su cuaderno de Castellano, se lee una composición titulada Mis propósitos: "... y ya me veo, bandera de la verdad en mano, ir contra las leyes y contra el mundo, ya me veo en otras, silenciosa, rara, escribiendo y pensando cosas que nadie ha de leer o escuchar...", acorde a la biografía realizada por su hija Matena.</p>
 
                         <p>Durante su adolescencia, Carmen no tardaría en afiliarse al febrerismo, y al igual que sus hermanos Dalila y Miguel Ángel, integrar el ala radical marxista conocida como “Bloque Liberación”, cercana al Partido Comunista Paraguayo. </p>
@@ -103,34 +113,34 @@
 
 
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1943</em>
                         <p>A los 18 años, Mamacha se casa con Marco Aurelio Aponte, Quiná (1917-1973), entonces estudiante de ingeniería de la Universidad Nacional de Asunción. Y al poco tiempo se trasladan al Chaco en donde ella se desempeña como maestra rural bilingüe, incluso antes de que el sistema educativo lo estableciera.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1943-carmen-soler.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <p>Trabaja con obreros de los establecimientos tanineros, mujeres campesinas e indígenas. Este sería su primer enfrentamiento directo con la realidad de explotación, opresión y marginación del pueblo, experiencia que sería decisiva en su vocación de poeta revolucionaria.</p>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <em class="year">1946</em>
                         <p>Nace su única hija, María Eugenia Aponte Soler, Matena. Durante este tiempo, Carmen participa en la fundación de la Unión Democrática de Mujeres (UDM), junto con otras referentes de la lucha antidictatorial como Lilia Freis y Esther Ballestrino (quien 30 años después sería una de las fundadoras de Madres de Plaza de Mayo, luego secuestrada y desaparecida por la tiranía argentina comandada por Videla).</p>
                         <p>También durante este año, su padre, Don Miguel Ángel, asume como Ministro de Relaciones Exteriores durante la llamada “Primavera Democrática”, un breve intervalo de la dictadura de Morínigo en donde se formó un gobierno de coalición entre colorados y febreristas.</p>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1947</em>
                         <p>En marzo estalla el golpe contra la tiranía de Morínigo y tras la derrota del levantamiento armado se desata una feroz persecución. Entre los sublevados se encuentran cientos de comunistas y febreristas, y entre estos su padre, su marido y su hermano Miguel Ángel, quien es detenido. </p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1947-carmen-soler.jpg" alt="Carmen Soler">
                         </figure>
@@ -142,108 +152,108 @@
 
 
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1951</em>
                         <p>Carmen trabaja arduamente por su libertad y la de los demás presos políticos. Los visita en la cárcel transportando cartas que esconde entre los pañales de Matena. Miles de opositores buscan refugio en Argentina. Quiná Aponte se asila en Bs. As. a fines del 47 y consigue trabajo como técnico en los Yacimientos Petrolíferos Fiscales. Junto con Mamacha y Matena se trasladan al sur. Viven tres años en Río Gallegos y otros tres en Comodoro Rivadavia. Entre los cerros esteparios y el mar patagónico , Carmen escribe poemas y notas periodísticas. También da conferencias sobre literatura y cultura paraguaya.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1951-comodoro-rivadavia-carmen-soler.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1953</em>
                         <p>En marzo estalla el golpe contra la tiranía de Morínigo y tras la derrota del levantamiento armado se desata una feroz persecución. Entre los sublevados se encuentran cientos de comunistas y febreristas, y entre estos su padre, su marido y su hermano Miguel Ángel, quien es detenido.</p>
                         
                         <p>Laly Soler, su hermana mayor, participa del Congreso de la Federación Democrática Internacional de Mujeres en Dinamarca, luego viaja a la Unión Soviética. Por esto sería presa en la cárcel de mujeres Buen Pastor, en Asunción.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1953-periodico-poema-carmen-soler.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1954</em>
                         <p>Carmen regresa a Paraguay ya durante el Gobierno de Stroessner (1954-1989) y se afilia al Partido Comunista Paraguayo (PCP) al cual ya se habían adherido sus hermanos Laly y Miguel Ángel. Se incorpora a la Cruzada Paraguaya Contra la Bomba Atómica y de Hidrógeno, presidida por su padre. Y como aporte a la campaña internacional de firmas, junto con el poeta Leopoldo Franco, traduce al castellano y al guaraní un desgarrador poema del turcocomunista Nazim Hikmet titulado La niña muerta, en guaraní Mitaangue . El nombre del co-autor de la traducción fue publicado varios años después para evitar la represión.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1954-la-ninha-muerta-carmen-soler.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1955</em>
-                        <p>En julio la policía stronista allana su casa y secuestra libros de Marx y emblemáticos poemas mecanografiados que había seleccionado para su primer libro: <em>La alondra herida, Más palabras mías, La canción del Progreso, La obrerita, Pólvora y espiga, Guatemala!, Alguien gritó, ¡Fuerte! </em></p>
+                        <p>En julio la policía stronista allana su casa y secuestra libros de Marx y emblemáticos poemas mecanografiados que había seleccionado para su primer libro: La alondra herida, Más palabras mías, La canción del Progreso, La obrerita, Pólvora y espiga, Guatemala!, Alguien gritó, ¡Fuerte! </p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1955-archivo-terror-carmen-soler.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <p>Carmen sufre su primer arresto por haber participado de la junta de firmas por la paz y por escribir “poesía de fondo comunista”, tal como figura en su ficha policial.
                         </p>
                         <p>Su poema Alas y cadenas fue escrito en ese momento, está fechado "Cárcel de mujeres, julio 1955". Luego de ser liberada es deportada a Clorinda. En su poema Ilusos denuncia a Hellman "el jefe del cuarteto pistolero" que fue a apresarla; y firma "en el destierro, 1955".</p>
                     </div>       
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1956</em>
                         <p>Carmen y Marco Aurelio Aponte, concretan su divorcio y ella va a vivir a Concepción, en donde trabaja administrando la estancia Coba Cue, de su madre. Su hermano Miguel Ángel cae preso en Asunción, es torturado y confinado a la prisión de Mcal. Estigarribia, en el Chaco paraguayo. Desde allí, junto con otros 5 presos, protagoniza una increíble fuga atravesando durante la madrugada kilómetros de monte a pie hasta llegar a territorio argentino.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1956-carmen-soler.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1957</em>
                         <p>En el exilio en la Argentina, Carmen se une en matrimonio con su camarada Carlos Luis Casabianca, Lubi, quien sería su compañero de vida y lucha por el resto de sus días. Activan en la Liga Argentina por los Derechos del Hombre, en cuyo local hacen de caseros, gracias al apoyo solidario de sus camaradas argentinos. Militan activamente haciendo gestiones y campañas por la libertad de los presos políticos del Paraguay. Ambos trabajan también en la venta de libros.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1957-carmen-soler-luis-casabianca-exilio.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <p>Por esos años, organizan y frecuentan jornadas culturales junto con sus camaradas Asunción Flores, Elvio Romero, y otros referentes culturales como Herminio Giménez, Carlos Lara Bareiro, Roa Bastos. Durante sus varios exilios, Carmen se dedicará también a la artesanía creando estatuillas de personajes típicos del Paraguay. Además, oficiará de periodista en diversos medios argentinos.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1957-carmen-soler-argentina.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1958</em>
                         <p>El 18 de marzo, en una carta a la artista plástica paraguaya Olga Blinder, con quien durante años mantuvo intercambios sobre arte, estética y compromiso, Carmen comparte sus consideraciones sobre la función y relación de la forma y el contenido en la obra estética, y parafraseando a Antonio Machado, define al arte como “el diálogo del hombre con su tiempo” agregando: “Y nuestro tiempo no es el tiempo de la puntilla y el rococó, sino el del alambre de púa. </p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1958-59-carmen-soler-mate-bs-as.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <p>Y yo quiero arte para este tiempo nuestro. Forzosamente tiene que ser un arte erizado. Nuestra obra tiene que sacudir, movilizar, obligar a pensar, hacer sentir…” La carta está fechada “Concepción, Marzo 18 de 1958”. Poco tiempo después regresa a Buenos Aires , en el marco de la militancia revolucionaria. No se tiene precisión de la cantidad de veces que Mamacha entró y salió de Asunción durante casi 30 años en clandestinidad. En relatos de sus camaradas resalta su gran capacidad de mimetización y disfraz.</p>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <em class="year">1959</em>
                         <p>Triunfo de la revolución cubana. Carmen había vuelto una vez más de la Argentina, ingresando clandestinamente al Paraguay por la muerte de su padre. Hacia mayo y junio, participa junto con Luis en el movimiento estudiantil organizado contra el stronismo. Con sus camaradas Alex Rafael Barrett, el teniente de Navío Federico Tatter, el estudiante de Medicina Joel Filártiga, y comandados por Wilfrido Álvarez Jara, entonces Srio. Gral. del PCP; Mamacha y Lubi integran un núcleo que trabaja en la estructuración del comando central del Frente Unido de Liberación Nacional (FULNA), movimiento que se levantó en armas contra la tiranía stronista, dirigido por el Partido Comunista Paraguayo (PCP).</p>
                     </div>      
@@ -254,18 +264,18 @@
 
 
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1960</em>
                         <p>En enero, Carmen y Luis militan clandestinamente en Asunción, viven en un barrio cercano al centro en donde Carmen ejerce de enfermera voluntaria haciendo curaciones y aplicando inyecciones. Este oficio le salvará en varias ocasiones, defendida por los vecinos que daban buenas referencias suyas, interrogados por pyragues (informantes) del régimen. En este tiempo ambos son apresados y torturados. Primero Casabianca, es secuestrado el 16 de enero y brutalmente torturado en la Comisaría Quinta en donde permanece durante 10 días. Es trasladado a la Tercera en donde es torturado por tres meses, y luego a la cárcel común de Tacumbú.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1960-carmen-soler-tortura.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <p>Finalmente a la Comisaría Cuarta, en donde se encuentra con sus camaradas: los hermanos Alberto y Rafael Barrett, estudiantes de 26 y 17 años, y el zapatero Atilano Morínigo, de 33 años. En Clandestino y Bajo Agua. Crónicas del Pueblo Insurrecto (2012), Luis Casabianca publica el manuscrito de una heroica carta escrita para anunciar su huelga de hambre en aquella ocasión, fechada el 21 de agosto de 1960 en Asunción.</p>
                         
                         <div class="clear"></div>
@@ -278,14 +288,14 @@
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <figure class="text-center">
                             <img src="/img/chrono/1961-62-luis-carmen-soler-montevideo.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <p>En Uruguay, Carmen escribe varios artículos y sus poemas se publican en El Plata, Tribuna Popular, La Mañana, Gaceta de Cultura, Punta del Este, El Iris y en Cultura. Valora el entusiasmo de la escritora uruguaya Reyna Miers que posibilitó sus publicaciones en Montevideo, junto con las de El Comercio, de Ecuador, y en la revista literaria Portada, de Cuba. El apoyo de poetas como José Murillo y Nicandro Pereyra en Argentina; Reyna Miers en Uruguay y Walter Braun en Europa, así como la aprobación pública del gran escritor paraguayo Augusto Roa Bastos, constituyen para Carmen un gran aliento en medio de críticas a veces mordaces del ámbito literario paraguayo. Durante estos años, también prepara cuentos para niños, cuatro de los cuales serían traducidos al ruso años después.</p>
 
                         <div class="clear"></div>
@@ -294,34 +304,34 @@
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <em class="year">1963</em>
                         <p>Abril, Carmen es delegada al Congreso de la Federación Democrática Internacional de Mujeres, realizada en Moscú, Rusia. Allí denuncia el régimen opresivo y los abusos cometidos contra las mujeres, niños y niñas de las clases oprimidas en Paraguay. Al finalizar, delegaciones de la Unión Soviética, países de Europa del Este, China y Cuba la invitan a conocer sus países. En la República Popular de China , junto con las otras delegaciones, recibe el saludo del Presidente Mao.</p>
                         <div class="clear"></div>
                     </div>      
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <figure class="text-center">
                             <img src="/img/chrono/carmen-soler-congreso.jpg" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <p>El 8 de junio, su camarada Wilfrido Álvarez, responsable del PCP dentro del país, fue asesinado por agentes stronistas cuando su refugio fue allanado por un escuadrón de la muerte comandado por el sanguinario comisario Mustafá Abdala, que fue ajusticiado de un balazo por Wilfrido, cuando se defendía a tiros permitiendo la escapada de otros militantes comunistas que estaban con él reunidos.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1963-carmen-soler-china.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <div class="clear"></div>
 
                         <p>Según testimonios de sus camaradas, moribundo, el dirigente comunista fue ultimado en torturas. Según los registros oficiales, hasta hoy se encuentra desaparecido. Carmen y Luis habían regresado al Paraguay y activan clandestinamente en Asunción durante un año. </p>
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <em class="year">1964</em>
                         <p>A inicios de este año, refugiados en las afueras de la capital, Carmen y Casabianca escuchan por radio sobre la caída de su camarada Dimas Acosta, responsable de la impresión del periódico Adelante! La policía había allanado la imprenta subterránea instalada en la vivienda de un pastor protestante evangélico, colaborador de la lucha antidictatorial.</p>
                         
@@ -330,7 +340,7 @@
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <em class="year">1965</em>
                         <figure>
                             <img src="/img/chrono/1965-carmen-soler-madre-hija-min.jpg" alt="Carmen Soler">
@@ -338,74 +348,74 @@
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <p>Carmen recibe en Buenos Aires a su madre, cuya casa en Asunción había sido allanada por la policía. En agosto llega su hija, Matena, FEDRE, deportada luego de unos meses de prisión y brutal tortura. A pesar de los crueles martirios, la valentía de la joven Matena se mantuvo firme resguardando con su silencio la vida de militantes y dirigentes perseguidos, acorde a lo registrado en los informes de sus propios torturadores, extraídos del Archivo del Terror.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1965-tortura-matena-soler-denuncia.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <em class="year">1966</em>
                         <p>Carmen produce la revista Kavichu'i. Totalmente en guaraní. Edita, escribe, y dibuja el contenido del material de agitación y propaganda emitido desde el grupo de prensa comunista “Juan Ojeda”, “autorizado por el Comité de Defensa y Reorganización del PCP”, tal como consta en la primera página.</p>
                         <div class="clear"></div>
                     </div>      
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <figure>
                             <img src="/img/chrono/kavichui-carmen-soler-min-min.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1967</em>
                         <p>Mamacha y Lubi habían regresado al trabajo clandestino en Asunción.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/carmen-soler-luis-casabianca-1967-min.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1967</em>
                         <p>Febrero. Cuando se disponía a cruzar la frontera para asistir al casamiento de su hija, Carmen es delatada por un pasero de la costa del río en Ita Enaramada. Secuestrada yarrojada a los calabozos de La Técnicadonde es bestialmente torturada. Según el relato de otros presos, lejos de dar un solo dato a sus verdugos, Carmen los enfrenta con impactante coraje. Intentando parar la tortura, se corta las venas del brazo y es internada en grave estado en el Policlínico Policial Rigoberto Caballero. A partir de ese momento se conoce su situación. Trasladada nuevamente a La Técnica, inicia una huelga de hambre por su libertad y la de sus camaradas. </p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/carta-tortura-carmen-soler-parte1.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <p>El periódico católico Comunidad, en la 2ª semana de febrero informa: "La poeta Carmen Soler fue detenida el día 15, bestialmente torturada y hospitalizada luego con diversas lesiones que ponen en peligro su vida. Para poner fin a las torturas ha declarado una huelga de hambre. Intentó suicidarse". A partir de las denuncias se suceden las gestiones, dentro y fuera del país para salvar su vida. Legisladores, artistas e intelectuales de Uruguay, Chile y Argentina envían telegramas al ministro del Interior, Sabino Montanaro, reclamando su libertad. Entre ellos, Juvencio Valle y Pablo Neruda.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/carta-tortura-carmen-soler-parte2.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <p>Luego de treinta días de huelga de hambre y con su salud muy quebrantada, se le otorga un régimen de detención domiciliaria. Alojada en casa de su hermana Yoyi, escribe una conmovedora y potente carta. Al poco tiempo, sabiendo que la volverían a apresar, Yoyi la traslada a la embajada uruguaya, donde le brindan asilo político. </p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/carmen-plaza-congreso-bsas-min.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <p>Al llegar a Montevideo, la Asociación de la Prensa Uruguaya convoca a una conferencia-debate donde "la conocida escritora y periodista paraguaya Carmen Soler ofrecerá un relato sobre la situación de los presos políticos bajo la dictadura de Stroessner". Finalmente, Mamacha se reúne con su familia en Buenos Aires, donde reside hasta 1971 , año en que se traslada al exilio en Chile.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/carmenymatena-min.jpg" alt="Carmen Soler">
                         </figure>
@@ -417,57 +427,57 @@
 
 
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <em class="year">1970</em>
                         <p>La editorial uruguaya Aquí Poesía publica en Montevideo su primer poemario denominado Poemas.“Los poemas aquí reunidos están tomados de tres libros inéditos, en los que la autora aún trabaja: ‘En la tempestad’, ‘Poemas en dos tiempos’ y ‘La casa encantada’. Carmen Soler, además de colaborar en revistas y periódicos de varios países, está preparando una colección de cuentos para niños, cuatro de los cuales ya han sido traducidos al ruso”, dice en su prólogo Rubén Tacovsky</p>
                         <div class="clear"></div>
                     </div>      
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <figure>
                             <img src="/img/chrono/aqui-poesia-carmen-soler.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1971</em>
                         <p>Carmen y Casabianca viven en Santiago de Chile, trabajan para la Comisión por los Derechos Humanos en el Paraguay y colaboran con el Partido Comunista de Chile en apoyo al gobierno socialista de Salvador Allende. Carmen desarrolla su habilidad plástica modelando delicadas figuras en migas de pan y finas miniaturas utilizando conchillas de mar. </p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/figuras-migas-pan-carmen-soler.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1973</em>
                         <p>Golpe de Estado en Chile. Carmen y Luis forman parte de los movimientos de resistencia que confrontan con el Terrorismo de Estado comandado por Pinochet. En Santiago, participan del histórico funeral de Pablo Neruda, cuyas imágenes registradas muestran a miles de personas marchando en las calles, recitando sus poemas con los puños en alto, rodeados de carabineros.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/chile-73-carmen-soler-poema.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1974</em>
                         <p>Agosto. Tras un año de resistencia, deben huir de Chile para salvar sus vidas. Para ello reciben el apoyo de otro escritor paraguayo, Villagra Marsal, quien esquivando apenas las fuerzas pinochetistas, los esconde en la valijera de su vehículo e irrumpe en la embajada sueca atropellando los portones para pedir asilo. Así logran escapar a Estocolmo en carácter de refugiados políticos. Y luego de meses de trámites y controles médicos durante los cuales fueron alojados en escuelas y hoteles en el sur de Suecia, Carmen retoma su producción literaria y periodística. </p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/carmen-soler-casabianca-estocolmo-1974.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>   
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <div class="clear"></div>
                         <p>En varios poemas relata el coraje del pueblo chileno, los crímenes comandados por Pinochet y la crueldad del imperialismo norteamericano, como articulador de las tiranías del Plan Cóndor. Asimismo, en ese tiempo dedica numerosos poemasal pueblo sueco "austero y generoso" que los acogió con afecto y respeto.Es entrevistada en programas de radio y televisión (Sveriges Radio y TV1) donde también la invitan a leer sus poemas. </p>
                         <div class="clear"></div>
                     </div>      
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <figure>
                             <img src="/img/chrono/miguel-angel-carmen-soler-estocolmo-1974.jpg" alt="Carmen Soler">
                         </figure>
@@ -475,80 +485,80 @@
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <p>En Estocolmo, Carmen trabaja en un museo histórico dedicado a Latinoamérica, donde además estudia sobre la historia de nuestro continente. En octubre, Mamacha y Lubi reciben la visita de Miguel Ángel Soler, sin saber que sería la última vez que lo verían. </p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/carmen-soler-luiscasabianca-estocolmo-1974.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1973</em>
                         <p>Durante enero y febrero de los próximos cinco años, dicta cursos de Guaraní, también sobre historia y coyuntura de América del Sur, en una escuela en Vinter, a 700 kilómetros al norte de Estocolmo. </p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/carmen-soler-documento-refugio-politico-1977.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1975</em>
                         <p>Noviembre 30. Durante la noche, Soler fue secuestrado de su casa en el barrio Herrera, trasladado al despacho del jefe de identificaciones -el genocida Pastor Coronel- torturado bestialmente hasta morir y desaparecido.</p>
                         <p>En ese momento, junto con otros camaradas del equipo editorial del periódico clandestino del PCP, Soler preparaba una publicación.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/1975-estocolmo-carmen-soler.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <div class="clear"></div>
                         <p>Dicha publicación se basaba en el testimonio de Malena Ashwell –también presa, torturada y luego exiliada- esposa de un oficial de la Armada paraguaya, quien había presenciado casualmente una escena horrible ocurrida en la residencia del teniente coronel Leopoldo Popol Perrier –también pederasta- en el barrio Sajonia: tres niñas de 8 y 9 años yacían tiradas en la arena del patio trasero, inertes y desnudas, sangrando en las áreas genitales. Los documentos que denunciaban estos crímenes fueron desaparecidos por la policía, al igual que el director del único periódico que se atrevería a publicarlos, Miguel Ángel.  </p>
                     </div>      
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <p>Carmen se ve profundamente afectada, realiza innumerables gestiones para lograr su aparición con vida, incluyendo un viaje a la Unión Soviética . Pinta un retrato de su hermano y otros cuadros que re flejan su enorme angustia. Su impresionante poema Calabozo de Castigo está dedicado "A mi hermano. A todos mis hermanos y hermanas del mundo aún oprimido".</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/rusia-carmen-soler-casabianca-1976.jpg" alt="Carmen Soler">
                         </figure>
                     </div>
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <p>Los restos de Miguel Ángel serían hallados el 23 de diciembre de 2009 en una fosa individual en la Agrupación Especializada de la Policía Nacional e identificados después de 41 años, en agosto del 2016, constituyéndose como el primer desaparecido identificado en Paraguay.</p>
 
                         <p>Días después son secuestrados, brutalmente torturados y asesinados Octavio Rubén González y Derlis Villagra, destacados cuadros comunistas, el primero dirigente obrero y el segundo, Secretario Gral. de la Juventud Comunista Paraguaya. Hasta hoy desaparecidos.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/la-incertidumbre.jpg" alt="Carmen Soler">
                         </figure>
                     </div>
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1979</em>
                         <p>Abril. En Estocolmo la revista Suplemento publica su poema Río Paraguay dedicado "A Antonio Maidana, resumen de lo que es pueblo y patria”, quien un año más tarde sería secuestrado y desaparecido por la tiranía argentina en el marco del Plan Cóndor. </p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/carmen-soler-exilio-estocolmo-1976-77.jpg" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <p>Carmen y Luis regresan a Buenos Aires. Mamacha se reencuentra con su hija, con familiares y amigos, conoce a sus nietos. Esto la ayuda a recuperar su salud deteriorada. </p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/luis-casabianca-1976-77-exilio-estocolmo.jpg" alt="Carmen Soler">
                         </figure>
@@ -560,29 +570,29 @@
 
 
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <em class="year">1980</em>
                         <p>27 de agosto. En Buenos Aires, son secuestrados y desaparecidos sus camaradas Antonio Maidana, emblemático dirigente del PCP, y Emilio Roa.</p>
                         <p>A la poeta le detectan cáncer. Desde ese momento emprende una nueva lucha, esta vez contra la enfermedad. Durante los próximos años se someterá a intervenciones quirúrgicas y tratamientos que enfrenta con mucha entereza, tal como se refleja en cartas escritas a su entrañable amiga, la traductora y escritora sueca Lena Melín. Sabiendo que tiene poco tiempo,Mamacha comienza a ordenar sus poemas, escribe, corrige y selecciona, prepara su libro En la Tempestad, que sería publicado póstumamente en 1986. Posteriormente serían publicadas dos compilaciones seleccionadas por su hija Matena: La alondra herida, en 1995 y Antología poética, en el 2015. Además de Poesías reunidas, una selección trabajada por Miguel Ángel Fernández y publicada por la editorial Servilibro, en el 2011.</p>
                     </div>
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <em class="year">1981</em>
                         <p>Octubre. Recién recuperada de una operación, invitada al Congreso Mundial de Mujeres, Carmen viaja a Praga, capital de la República Checa.</p>
                     </div>
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-5">
+                    <div class="col-lg-5">
                         <em class="year">1985</em>
                         <p>Noviembre 19. Carmen Soler fallece en el exilio en Buenos Aires, rodeada del amor de su familia, de camaradas y amigos.</p>
                     </div>      
-                    <div class="col-6">
+                    <div class="col-lg-6">
                         <figure>
                             <img src="/img/chrono/carmen-en-roma.jpg" alt="Carmen Soler">
                         </figure>
                     </div>    
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <div class="clear"></div>
                         <figure>
                             <img src="/img/chrono/carmen-gato.jpg" alt="Carmen Soler">
@@ -591,13 +601,13 @@
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <em class="year">FUENTES</em>
                         <p>Los datos biográficos fueron extraídos especialmente de los trabajos de recuperación de la vida y obra de Carmen Soler realizados por su hija María Eugenia Aponte Soler, Matena, incluidos enlos poemarios y antologías publicadas,y en medios digitales; así como del libro autobiográfico “Clandestino y Bajo Agua. Crónicas del Pueblo Insurrecto”, escrito por Luis Casabianca, así como de entrevistas, reuniones, y de cartas encontradas en su archivo personal. Las fotografías incluidas en este apartado fueron extraídas del archivo personal de Casabianca y del perfil de Facebook Carmen Soler, publicado por Matena.</p>
                     </div>
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
-                    <div class="col-12">
+                    <div class="col-lg-12">
                         <em class="year">BIBLIOGRAFÍA</em>
                         <p>Los datos biográficos fueron extraídos especialmente de los trabajos de recuperación de la vida y obra de Carmen Soler realizados por su hija María Eugenia Aponte Soler, Matena, incluidos enlos poemarios y antologías publicadas,y en medios digitales; así como del libro autobiográfico “Clandestino y Bajo Agua. Crónicas del Pueblo Insurrecto”, escrito por Luis Casabianca, así como de entrevistas, reuniones, y de cartas encontradas en su archivo personal. Las fotografías incluidas en este apartado fueron extraídas del archivo personal de Casabianca y del perfil de Facebook Carmen Soler, publicado por Matena.</p>
                     </div>
