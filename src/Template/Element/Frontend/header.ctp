@@ -2,7 +2,7 @@
 	<div class="container">		
 		<nav class="menu">
 			<a id="current" href="/">Inicio</a>
-			<a href="sobre-su-obra/index.php">Sobre su obra</a>
+			<a href="/obras/">Sobre su obra</a>
 			<a href="archivo-poemas/paginacion.php">Archivo de Poemas</a>
 			<a href="sitios-historicos/sitios-historicos.php">Sitios de Memoria</a>
 			<a href="/vida/">Vida</a>

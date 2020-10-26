@@ -50,7 +50,9 @@ Router::scope('/', function (RouteBuilder $routes) {
      * to use (in this case, src/Template/Pages/home.ctp)...
      */
     $routes->connect('/', ['controller' => 'Frontend', 'action' => 'index']);
-    $routes->connect('/*', ['controller' => 'Frontend', 'action' => 'pages']);
+    $routes->connect('/:action/', ['controller' => 'Frontend']);
+    $routes->connect('/:action/:slug', ['controller' => 'Frontend'])->setPass(['slug']);
+    // $routes->connect('/:page', ['controller' => 'Frontend', 'action' => 'pages'])->setPass(['page']);
 
     /**
      * ...and connect the rest of 'Pages' controller's URLs.

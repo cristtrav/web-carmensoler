@@ -40,6 +40,13 @@ $(document).ready(function() {
 		dots : false,
 		arrows : false,
 	});
+	$("section.previews div.slider").slick({
+		// fade : true,
+		// autoplay : true,
+		// autoplaySpeed : 3000,
+		dots : false,
+		arrows : false,
+	});
 	$("section.team div.slick").slick({
 		autoplay : true,
 		autoplaySpeed : 2000,

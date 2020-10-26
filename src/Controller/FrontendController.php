@@ -45,14 +45,20 @@ class FrontendController extends AppController
     }
 
     public function index(){
-        return $this->pages("index");
     }
     
-    public function pages($page = false){
-        try {
-            $this->render($page);
-        } catch (Exception $e) {
-            exit("Not Found");
+    public function vida(){
+    }
+
+    public function obras($slug='')
+    {
+        $this->loadModel("PoetryArticles");
+        if($slug){
+
+        }else{
+            $poems = ($this->PoetryArticles->find("all"))->toArray();
+            $this->set(compact("poems"));
         }
+
     }
 }

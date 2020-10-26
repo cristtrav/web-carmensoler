@@ -546,7 +546,48 @@ section.timeline{
         }
     }
 }
-
+section.previews{
+    article{
+        margin-bottom: 15px;
+        figure{
+            position: relative;
+            img{
+                width: 100%;
+            }
+            figcaption{
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                top: 0;
+                left: 0;
+                opacity: 0;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background: transparentize($rojo,0.25);
+                color: #fff;
+                @include transition(.3s ease);
+                div{
+                    max-width: 75%;
+                    text-align: center;
+                    h2{
+                        font-size: 28px;
+                        font-weight: 800;
+                    }
+                    .btn{
+                        border:solid thin #fff;
+                        color: #fff;
+                    }
+                }
+            }
+            &:hover{
+                figcaption{
+                    opacity: 1;
+                }
+            }
+        }
+    }
+}
 
 
 /*Footer-----------------------------*/
