@@ -7,13 +7,21 @@
 <?php $x = 0; ?>
 <section class="previews">
     <div class="container-fluid">
+        <div id="slider-controls">
+            <button id="prev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button id="next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
         <div class="slider">            
             <div class="slider-item">                
                 <div class="row">
                     <div class="col-md-4">
                 <?php foreach ($poems as $key => $item): ?>                
                         <article>
-                            <figure>
+                            <figure class="poem">
                                 <img src="/poemas/preview/<?=$item->image?>" alt="">
                                 <figcaption>
                                     <div>

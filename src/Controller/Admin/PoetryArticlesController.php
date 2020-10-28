@@ -1,7 +1,8 @@
 <?php
-namespace App\Controller;
+namespace App\Controller\Admin;
 
 use App\Controller\AppController;
+use Cake\Utility\Inflector;
 
 /**
  * PoetryArticles Controller
@@ -103,5 +104,18 @@ class PoetryArticlesController extends AppController
         }
 
         return $this->redirect(['action' => 'index']);
+    }
+
+    public function massiveSlug()
+    {
+        $articles = $this->PoetryArticles->find("all")->toArray();
+        foreach ($articles as $key => $value) {
+            // debug($articles[$key]);
+            $articles[$key]->title = strip_tags($value->title);
+            $articles[$key]->slug = Inflector::slug(mb_strtolower(strip_tags($value->title)));
+            // debug($articles[$key]);
+        }
+        $this->PoetryArticles->saveMany($articles);
+        exit;
     }
 }

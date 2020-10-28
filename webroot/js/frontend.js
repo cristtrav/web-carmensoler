@@ -47,6 +47,14 @@ $(document).ready(function() {
 		dots : false,
 		arrows : false,
 	});
+
+	$("div#slider-controls button").click(function(event) {
+		event.preventDefault();
+		const action = $(this).attr('id');
+		if(action == "prev") $("section.previews div.slider").slick("slickPrev");
+		if(action == "next") $("section.previews div.slider").slick("slickNext");
+	});
+
 	$("section.team div.slick").slick({
 		autoplay : true,
 		autoplaySpeed : 2000,
@@ -109,36 +117,37 @@ $(document).ready(function($) {
 			"scrollTop" : offset
 		});
 	});
-});
 
-$(document).ready(function($) {
-	$(document).scroll(function(e){
-		e.preventDefault();
-		const breaker = $("div#timeline-break");
-		const nav = $("section.timeline-menu");
-		const offs = breaker.offset();
-		let top = window.scrollY + (window.innerHeight - nav[0].offsetHeight);
-		let bottom = $("footer").offset().top - (window.innerHeight + 140);
-		// console.log(window.scrollY,bottom);
-		if(window.scrollY >= bottom){
-			if(nav.hasClass('stick')) nav.removeClass('stick');			
-		}else if(top >= offs.top){
-			if(!nav.hasClass('stick')) nav.addClass('stick');
-		}else{
-			if(nav.hasClass('stick')) nav.removeClass('stick');			
-		}
-	});
+	if(followDot.length && decades.length){
+		$(document).scroll(function(e){
+			e.preventDefault();
+			const breaker = $("div#timeline-break");
+			const nav = $("section.timeline-menu");
+			const offs = breaker.offset();
+			let top = window.scrollY + (window.innerHeight - nav[0].offsetHeight);
+			let bottom = $("footer").offset().top - (window.innerHeight + 140);
+			// console.log(window.scrollY,bottom);
+			if(window.scrollY >= bottom){
+				if(nav.hasClass('stick')) nav.removeClass('stick');			
+			}else if(top >= offs.top){
+				if(!nav.hasClass('stick')) nav.addClass('stick');
+			}else{
+				if(nav.hasClass('stick')) nav.removeClass('stick');			
+			}
+		});
 
-	$('body').scrollspy({
-		target: '#decanavbar',
-		offset: 100
-	});
+		$('body').scrollspy({
+			target: '#decanavbar',
+			offset: 100
+		});
 
-	$(document).scroll();
+		$(document).scroll();
 
-	$(window).on('activate.bs.scrollspy', function (e,obj) {
-	  $("nav#decades ul li a.decade.active").click();
-	});
+		$(window).on('activate.bs.scrollspy', function (e,obj) {
+		  $("nav#decades ul li a.decade.active").click();
+		});
 
-    $("nav#decades ul li a.decade.active").click();
+	    $("nav#decades ul li a.decade.active").click();
+	}
+
 });

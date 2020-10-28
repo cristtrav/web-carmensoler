@@ -50,6 +50,7 @@ Router::scope('/', function (RouteBuilder $routes) {
      * to use (in this case, src/Template/Pages/home.ctp)...
      */
     $routes->connect('/', ['controller' => 'Frontend', 'action' => 'index']);
+    $routes->connect('/:action', ['controller' => 'Frontend']);
     $routes->connect('/:action/', ['controller' => 'Frontend']);
     $routes->connect('/:action/:slug', ['controller' => 'Frontend'])->setPass(['slug']);
     // $routes->connect('/:page', ['controller' => 'Frontend', 'action' => 'pages'])->setPass(['page']);
@@ -76,6 +77,13 @@ Router::scope('/', function (RouteBuilder $routes) {
      * routes you want in your application.
      */
     $routes->fallbacks(DashedRoute::class);
+});
+Router::prefix('admin', function ($routes) {
+    $routes->connect('/', ['controller' => 'Users', 'action' => 'index']);
+    $routes->extensions(['json', 'xml']);
+    // All routes here will be prefixed with `/admin`
+    // And have the prefix => admin route element added.
+    $routes->fallbacks('DashedRoute');
 });
 
 /**

@@ -34,6 +34,7 @@ class PoetryArticle extends Entity
      */
     protected $_accessible = [
         'title' => true,
+        'slug' => true,
         'file' => true,
         'image' => true,
         'reference' => true,
@@ -51,9 +52,19 @@ class PoetryArticle extends Entity
         return strip_tags($this->title);        
     }
 
+    public function _getImage_url()
+    {
+        if($this->image){
+            return strip_tags($this->title);        
+        }else{
+            return "placeholder.jpg";
+        }
+    }
+
     public function _getSlug()
     {
         $title = strip_tags($this->title);        
+        $title = mb_strtolower($this->title);        
         return Inflector::slug($title);
     }
 }

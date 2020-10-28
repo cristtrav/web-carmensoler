@@ -5,6 +5,10 @@ use Cake\ORM\Query;
 use Cake\ORM\RulesChecker;
 use Cake\ORM\Table;
 use Cake\Validation\Validator;
+use Cake\Event\Event;
+use Cake\Utility\Text;
+use Cake\Utility\Inflector;
+use ArrayObject;
 
 /**
  * PoetryArticles Model
@@ -100,5 +104,10 @@ class PoetryArticlesTable extends Table
             ->notEmpty('status');
 
         return $validator;
+    }
+
+    public function beforeMarshal(Event $event, ArrayObject $data, ArrayObject $options)
+    {
+        $data['slug'] = Inflector::slug(mb_strtolower(strip_tags($data['title'])));
     }
 }

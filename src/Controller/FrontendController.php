@@ -54,7 +54,10 @@ class FrontendController extends AppController
     {
         $this->loadModel("PoetryArticles");
         if($slug){
-
+            $article = $this->PoetryArticles->findBySlug($slug)->first();
+            $related = ($this->PoetryArticles->find("all")->order("RAND()")->limit(3))->toArray();
+            $this->set(compact("article","related"));
+            $this->render("obras-detail");
         }else{
             $poems = ($this->PoetryArticles->find("all"))->toArray();
             $this->set(compact("poems"));

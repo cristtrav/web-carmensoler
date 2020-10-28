@@ -27,6 +27,7 @@ header{
     left: 0;
     background: #fff;
     z-index: 2;
+    box-shadow: 0 0 15px transparentize(#000000,0.5);
     nav.menu{
         display: flex;
         justify-content: space-between;
@@ -156,7 +157,16 @@ main{
             // background-image: url(/img/carmen-vida-largereal.jpg);
         }
     }
-
+    .portada-obras{
+        padding: 75px 0 0;
+        h1{
+            font-size: 46px;
+        }
+        h2{
+            font-size: 28px;
+            color: $rojo;
+        }
+    }
 
     /*Introducción---------------------------------*/
     .intro{
@@ -547,49 +557,119 @@ section.timeline{
     }
 }
 section.previews{
+    div.slider-item{
+        div.row{
+            margin: 0;
+        }
+    }
+    div#slider-controls{
+        margin: 15px 15px 30px;
+        padding: 0 15px;
+        display: flex;
+        justify-content: flex-end;
+        border-bottom: solid thin $gray3;
+        button{
+            background: none;
+            border: none;
+            font-size: 40px;
+            margin: 0 5px;
+            padding: 5px;
+            &#prev{
+                color: $gray3;
+            }
+            &#next{
+                color: $rojo;
+            }
+            &:focus,&:active{
+                outline: 0;
+                box-shadow: none;
+                border:none;
+            }
+        }
+    }
     article{
-        margin-bottom: 15px;
-        figure{
-            position: relative;
-            img{
-                width: 100%;
+        margin-bottom: 30px;
+    }
+}
+figure.poem{
+    position: relative;
+    img{
+        width: 100%;
+    }
+    figcaption{
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        opacity: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: transparentize($rojo,0.25);
+        color: #fff;
+        @include transition(.3s ease);
+        div{
+            max-width: 75%;
+            text-align: center;
+            h2{
+                font-size: 28px;
+                font-weight: 800;
             }
-            figcaption{
-                position: absolute;
-                width: 100%;
-                height: 100%;
-                top: 0;
-                left: 0;
-                opacity: 0;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                background: transparentize($rojo,0.25);
+            .btn{
+                border:solid thin #fff;
                 color: #fff;
-                @include transition(.3s ease);
-                div{
-                    max-width: 75%;
-                    text-align: center;
-                    h2{
-                        font-size: 28px;
-                        font-weight: 800;
-                    }
-                    .btn{
-                        border:solid thin #fff;
-                        color: #fff;
-                    }
-                }
             }
-            &:hover{
-                figcaption{
-                    opacity: 1;
-                }
-            }
+        }
+    }
+    &:hover{
+        figcaption{
+            opacity: 1;
         }
     }
 }
 
-
+section.obras-detail{
+    padding-top: 75px;
+    h1{
+        font-size: 38px;
+        margin: 10px 0 30px;
+    }
+    h3{
+        font-size: 18px;
+        line-height: 1.5;
+        font-weight:800;
+        margin:10px 0 15px;
+    }
+    p{
+        font-size: 16px;        
+        font-weight:500;
+        line-height: 1.7;
+        text-align: justify;
+    }
+    section.publishing{
+        margin:25px 0 10px;
+        padding: 25px 0 40px;
+        border-bottom: solid thin $gray3;
+        &>div{
+            padding-left: 30px;
+            p{
+                display: list-item;
+                margin: 5px 0;
+                line-height: 1.5;
+            }
+        }
+    }
+}
+section.obras-related{
+    margin: 25px 0;
+    padding: 50px 0;
+    figure.poem{
+        position: relative;
+        height: 300px;
+        overflow: hidden;
+    }
+}
 /*Footer-----------------------------*/
 footer{
     background: $rojo;
