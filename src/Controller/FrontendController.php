@@ -50,18 +50,69 @@ class FrontendController extends AppController
     public function vida(){
     }
 
-    public function obras($slug='')
+    public function archivo($slug='')
     {
         $this->loadModel("PoetryArticles");
         if($slug){
             $article = $this->PoetryArticles->findBySlug($slug)->first();
             $related = ($this->PoetryArticles->find("all")->order("RAND()")->limit(3))->toArray();
             $this->set(compact("article","related"));
-            $this->render("obras-detail");
+            $this->render("poema-detail");
         }else{
-            $poems = ($this->PoetryArticles->find("all"))->toArray();
-            $this->set(compact("poems"));
+            $poems = $this->PoetryArticles->find("all");
+            $album = $this->sortPoetry($poems);
+            $poems = $poems->toArray();
+            // debug(count($album)); exit;
+            // debug($album); exit;
+            $this->set(compact("poems","album"));
         }
+
+    }
+
+    private function sortPoetry($collection)
+    {
+        $itemCount = $collection->count();
+        $items = $collection->toArray();
+        $colCount = ceil($itemCount / 6);
+        $pageCount = ceil($colCount / 3);
+
+        $tree = [];
+
+        $i = 0;
+
+        for ($x = 0; $x < $pageCount ; $x++) {
+            $page = [
+                0 => [],
+                1 => [],
+                2 => [],
+            ];
+
+            $index = 0;
+
+            while (
+                (count($page[0]) < 6) and
+                (count($page[1]) < 6) and
+                (count($page[2]) < 6)
+            ) {
+                // debug(count($page[0]).' / '.count($page[1]).' / '.count($page[2]));
+                // debug($i.' / '.$itemCount);
+                $page[$index][] = $items[$i];
+                $i++;
+                $index++;
+
+                if($index > 2) $index = 0;
+                if($i > $itemCount){
+                    // debug("BREAK!");
+                    break 2; // sale del while y del for
+                }
+            }
+            // debug("BREAK! ".$x);
+
+            $tree[$x] = $page;
+
+        }
+
+        return $tree;
 
     }
 }

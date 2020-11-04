@@ -16,10 +16,12 @@
             </button>
         </div>
         <div class="slider">            
+            <?php foreach ($album as $page): $child = $page;?>
             <div class="slider-item">                
                 <div class="row">
+                    <?php foreach ($child as $column): $child2 = $column?>
                     <div class="col-md-4">
-                <?php foreach ($poems as $key => $item): ?>                
+                        <?php foreach ($child2 as $item):?>
                         <article>
                             <figure class="poem">
                                 <img src="/poemas/preview/<?=$item->image?>" alt="">
@@ -33,27 +35,12 @@
                                 </figcaption>
                             </figure>
                         </article>
-                    <?php
-                        if (($key % 6 == 0) and ($key > 0)):
-                            $x++;
-                    ?>
+                        <?php endforeach ?>
                     </div>
-                        
-                        <?php if ($x % 3 == 0): ?>
+                    <?php endforeach ?>
                 </div>                            
             </div>                            
-            <div class="slider-item">                
-                <div class="row">                                
-                        <?php endif ?>
-
-                        <?php if ($key + 1 < count($poems)): ?>
-                        <div class="col-md-4">
-                        <?php endif ?>
-                    <?php endif ?>
-                <?php endforeach ?>
-                    </div>
-                </div>
-            </div>
+            <?php endforeach ?>
         </div>
     </div>
 </section>
