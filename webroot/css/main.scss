@@ -108,7 +108,7 @@ main{
         padding: 0;
         // margin-top:-25px;
         width: 100%;
-        background-image: url(/img/portada.jpg);
+        background-image: url(../img/portada.jpg);
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -163,7 +163,7 @@ main{
                 justify-content: center;
                 flex-wrap: wrap;
             }
-            // background-image: url(/img/carmen-vida-largereal.jpg);
+            // background-image: url(../img/carmen-vida-largereal.jpg);
         }
     }
     .portada-obras{
@@ -203,7 +203,7 @@ main{
         padding: 0;
         width: 100%;
         height: auto;
-        background-image: url(/img/poema-background1920x600.jpg);
+        background-image: url(../img/poema-background1920x600.jpg);
         background-repeat: no-repeat;
         background-size: cover;
         min-height: 600px;
