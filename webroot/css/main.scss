@@ -7,6 +7,7 @@
 @import "../vendor/fontawesome/scss/v4-shims";
 @import "../vendor/slick/slick.scss";
 @import "../vendor/slick/slick-theme.scss";
+@import "../fonts/tox/stylesheet.css";
 @import "_mixins";
 
 $rojo:#A61317;
@@ -65,6 +66,14 @@ button#toggleMenu{
 h1{
     font-size: 30px;
     font-weight:900;
+    font-family: "Tox Typewriter";
+    &.tox{
+        font-weight:500;
+        font-size: 65px !important;
+    }
+}
+.tox{
+    font-family: "Tox Typewriter" !important;    
 }
 .btn{    
     text-decoration: none;
@@ -116,7 +125,7 @@ main{
         }
 
         h1 {
-            font-family: 'Montserrat', sans-serif;
+            font-family: "Tox Typewriter";
             line-height: 52px;
             font-size: 52px;
             font-weight: 800;
@@ -161,10 +170,12 @@ main{
         padding: 75px 0 0;
         h1{
             font-size: 46px;
+            font-family: "Montserrat";
         }
         h2{
-            font-size: 28px;
-            color: $rojo;
+            font-size: 36px;
+            font-family: "Tox Typewriter";
+            // color: $rojo;
         }
     }
 
@@ -606,15 +617,17 @@ figure.poem{
         display: flex;
         align-items: center;
         justify-content: center;
-        background: transparentize($rojo,0.25);
+        background: transparentize($rojo,0.15);
         color: #fff;
         @include transition(.3s ease);
         div{
             max-width: 75%;
             text-align: center;
             h2{
-                font-size: 28px;
-                font-weight: 800;
+                font-size: 50px;
+                font-weight: 500;
+                font-family: "Tox Typewriter";
+                margin-bottom: 3rem;
             }
             .btn{
                 border:solid thin #fff;
@@ -632,8 +645,10 @@ figure.poem{
 section.obras-detail{
     padding-top: 75px;
     h1{
-        font-size: 38px;
+        font-size: 60px;
+        font-weight:500;
         margin: 10px 0 30px;
+        font-family: "Tox Typewriter";
     }
     h3{
         font-size: 18px;

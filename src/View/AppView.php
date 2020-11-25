@@ -14,6 +14,8 @@
 namespace App\View;
 
 use Cake\View\View;
+use Cake\Routing\Router;
+
 
 /**
  * Application View
@@ -36,5 +38,10 @@ class AppView extends View
      */
     public function initialize()
     {
+    }
+
+    public function url($value='')
+    {
+        return Router::url($value,true);
     }
 }

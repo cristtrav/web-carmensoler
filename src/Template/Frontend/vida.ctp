@@ -1,17 +1,24 @@
+<?php /*
 <section class="portada slide">
     <div class="slider">
         <div class="item">
-            <img src="/img/carmen-vida-largereal.jpg" alt=""/>
+            <img src="<?=$this->url("/img/carmen-vida-largereal.jpg")?>" alt=""/>
         </div>
         <div class="item">
-            <img src="/img/1920-slide-vida.jpg" alt=""/>
+            <img src="<?=$this->url("/img/1920-slide-vida.jpg")?>" alt=""/>
         </div>
     </div>
     <div class="texto_portada">
         <div>            
-            <h1>La Vida de Carmen</h1>
+            <h1>Cronología <br>de la Vida de Carmen Soler</h1>
             <p>Nulla viverra nulla elit, eu laoreet nibh dignissim quis. Maecenas convallis, risus sed bibendum vulputate</p>
         </div>
+    </div>
+</section>
+*/ ?>
+<section class="portada-obras">
+    <div class="container">
+        <h1 class="tox">Cronología <br>de la Vida de Carmen Soler</h1>
     </div>
 </section>
 
@@ -60,7 +67,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1924-carmen-soler.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1924-carmen-soler.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -70,7 +77,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/madre-carmen-soler.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/madre-carmen-soler.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -86,7 +93,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/padre-carmen-soler.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/padre-carmen-soler.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -96,7 +103,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1936-compas-carmen-soler.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1936-compas-carmen-soler.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -119,7 +126,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1943-carmen-soler.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1943-carmen-soler.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -142,7 +149,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1947-carmen-soler.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1947-carmen-soler.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -158,7 +165,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1951-comodoro-rivadavia-carmen-soler.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1951-comodoro-rivadavia-carmen-soler.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -171,7 +178,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1953-periodico-poema-carmen-soler.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1953-periodico-poema-carmen-soler.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -182,7 +189,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1954-la-ninha-muerta-carmen-soler.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1954-la-ninha-muerta-carmen-soler.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -193,7 +200,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1955-archivo-terror-carmen-soler.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1955-archivo-terror-carmen-soler.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -211,7 +218,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1956-carmen-soler.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1956-carmen-soler.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -222,7 +229,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1957-carmen-soler-luis-casabianca-exilio.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1957-carmen-soler-luis-casabianca-exilio.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -232,7 +239,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1957-carmen-soler-argentina.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1957-carmen-soler-argentina.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -243,7 +250,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1958-59-carmen-soler-mate-bs-as.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1958-59-carmen-soler-mate-bs-as.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -270,7 +277,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1960-carmen-soler-tortura.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1960-carmen-soler-tortura.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -290,7 +297,7 @@
                 <div class="milestone row align-items-center justify-content-between">
                     <div class="col-lg-12">
                         <figure class="text-center">
-                            <img src="/img/chrono/1961-62-luis-carmen-soler-montevideo.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1961-62-luis-carmen-soler-montevideo.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -311,7 +318,7 @@
                     </div>      
                     <div class="col-lg-12">
                         <figure class="text-center">
-                            <img src="/img/chrono/carmen-soler-congreso.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/carmen-soler-congreso.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -321,7 +328,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1963-carmen-soler-china.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1963-carmen-soler-china.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                     <div class="col-lg-12">
@@ -343,7 +350,7 @@
                     <div class="col-lg-12">
                         <em class="year">1965</em>
                         <figure>
-                            <img src="/img/chrono/1965-carmen-soler-madre-hija-min.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1965-carmen-soler-madre-hija-min.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>      
                 </div>
@@ -353,7 +360,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1965-tortura-matena-soler-denuncia.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1965-tortura-matena-soler-denuncia.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
@@ -365,7 +372,7 @@
                     </div>      
                     <div class="col-lg-12">
                         <figure>
-                            <img src="/img/chrono/kavichui-carmen-soler-min-min.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/kavichui-carmen-soler-min-min.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
@@ -376,7 +383,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/carmen-soler-luis-casabianca-1967-min.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/carmen-soler-luis-casabianca-1967-min.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
@@ -387,7 +394,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/carta-tortura-carmen-soler-parte1.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/carta-tortura-carmen-soler-parte1.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
@@ -397,7 +404,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/carta-tortura-carmen-soler-parte2.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/carta-tortura-carmen-soler-parte2.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
@@ -407,7 +414,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/carmen-plaza-congreso-bsas-min.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/carmen-plaza-congreso-bsas-min.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
@@ -417,7 +424,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/carmenymatena-min.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/carmenymatena-min.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
@@ -434,7 +441,7 @@
                     </div>      
                     <div class="col-lg-12">
                         <figure>
-                            <img src="/img/chrono/aqui-poesia-carmen-soler.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/aqui-poesia-carmen-soler.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
@@ -445,7 +452,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/figuras-migas-pan-carmen-soler.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/figuras-migas-pan-carmen-soler.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
@@ -456,7 +463,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/chile-73-carmen-soler-poema.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/chile-73-carmen-soler-poema.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
@@ -467,7 +474,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/carmen-soler-casabianca-estocolmo-1974.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/carmen-soler-casabianca-estocolmo-1974.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>   
@@ -479,7 +486,7 @@
                     </div>      
                     <div class="col-lg-12">
                         <figure>
-                            <img src="/img/chrono/miguel-angel-carmen-soler-estocolmo-1974.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/miguel-angel-carmen-soler-estocolmo-1974.jpg")?>" alt="Carmen Soler">
                         </figure>
                         <div class="clear"></div>
                     </div>   
@@ -490,7 +497,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/carmen-soler-luiscasabianca-estocolmo-1974.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/carmen-soler-luiscasabianca-estocolmo-1974.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
@@ -501,7 +508,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/carmen-soler-documento-refugio-politico-1977.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/carmen-soler-documento-refugio-politico-1977.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
@@ -513,7 +520,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/1975-estocolmo-carmen-soler.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/1975-estocolmo-carmen-soler.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                     <div class="col-lg-12">
@@ -527,7 +534,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/rusia-carmen-soler-casabianca-1976.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/rusia-carmen-soler-casabianca-1976.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>
                 </div>
@@ -539,7 +546,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/la-incertidumbre.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/la-incertidumbre.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>
                 </div>
@@ -550,7 +557,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/carmen-soler-exilio-estocolmo-1976-77.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/carmen-soler-exilio-estocolmo-1976-77.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
@@ -560,7 +567,7 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/luis-casabianca-1976-77-exilio-estocolmo.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/luis-casabianca-1976-77-exilio-estocolmo.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>   
                 </div>
@@ -589,13 +596,13 @@
                     </div>      
                     <div class="col-lg-6">
                         <figure>
-                            <img src="/img/chrono/carmen-en-roma.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/carmen-en-roma.jpg")?>" alt="Carmen Soler">
                         </figure>
                     </div>    
                     <div class="col-lg-12">
                         <div class="clear"></div>
                         <figure>
-                            <img src="/img/chrono/carmen-gato.jpg" alt="Carmen Soler">
+                            <img src="<?=$this->url("/img/chrono/carmen-gato.jpg")?>" alt="Carmen Soler">
                         </figure>
                         <div class="clear"></div>
                     </div>   

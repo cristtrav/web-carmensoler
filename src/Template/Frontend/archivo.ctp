@@ -24,11 +24,11 @@
                         <?php foreach ($child2 as $item):?>
                         <article>
                             <figure class="poem">
-                                <img src="/poemas/preview/<?=$item->image?>" alt="">
+                                <img src="<?=$this->url("/poemas/preview/{$item->image}")?>" alt="">
                                 <figcaption>
                                     <div>
                                         <h2><?=$item->title_clear?></h2>
-                                        <a href="/obras/<?=$item->slug?>" class="btn">
+                                        <a href="<?=$this->url("/archivo/{$item->slug}")?>" class="btn">
                                             Ver Ficha
                                         </a>
                                     </div>

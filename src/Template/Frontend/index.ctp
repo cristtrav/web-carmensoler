@@ -1,7 +1,7 @@
 <section class="portada">
     <div class="texto_portada">
         <h1>La Asunción Clandestina<br>de Carmen Soler</h1>
-        <a href="archivo-poemas/paginacion.php" class="btn btn-default">ARCHIVO DE POEMAS</a>
+        <a href="<?=$this->url("/archivo")?>" class="btn btn-default">ARCHIVO DE POEMAS</a>
     </div>
 </section>
 
@@ -18,7 +18,7 @@
             </div>
             <div class="w-100"></div>
             <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-8 mt-3">
-                <a href="sobre-su-obra/index.php" class="btn btn-default btn-block">LEER MÁS</a>
+                <a href="<?=$this->url("/sobre-su-obra/index.php")?>" class="btn btn-default btn-block">LEER MÁS</a>
             </div>
         </div>
     </div>
@@ -26,7 +26,7 @@
 
 <section class="poemas">
     <div class="texto_poemas">
-        <a href="archivo-poemas/paginacion.php" class="btn btn-default">ARCHIVO DE POEMAS</a>
+        <a href="<?=$this->url("/archivo/")?>" class="btn btn-default">ARCHIVO DE POEMAS</a>
     </div>
 </section>
 
@@ -37,7 +37,7 @@
     <div class="slick">
         <div class="item">
             <figure>                        
-                <img src="/img/sitios/rio-py.gif" alt="Río Paraguay" class="imgsize">
+                <img src="<?=$this->url("/img/sitios/rio-py.gif")?>" alt="Río Paraguay" class="imgsize">
                 <figcaption>
                     Río
                     <br class="d-md-block d-sm-none d-none">
@@ -47,7 +47,7 @@
         </div>
         <div class="item">
             <figure>                        
-                <img src="/img/sitios/nacional-ninas.gif" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
+                <img src="<?=$this->url("/img/sitios/nacional-ninas.gif")?>" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
                 <figcaption>
                     Colegio
                     <br class="d-md-block d-sm-none d-none">
@@ -57,7 +57,7 @@
         </div>
         <div class="item">
             <figure>                        
-                <img src="/img/sitios/buen-pastor.gif" alt="Cárcel Buen Pastor" class="imgsize">
+                <img src="<?=$this->url("/img/sitios/buen-pastor.gif")?>" alt="Cárcel Buen Pastor" class="imgsize">
                 <figcaption>
                     Cárcel                   
                     <br class="d-md-block d-sm-none d-none">
@@ -67,7 +67,7 @@
         </div>
         <div class="item">
             <figure>                        
-                <img src="/img/sitios/hospital.gif" alt="Río Paraguay" class="imgsize">
+                <img src="<?=$this->url("/img/sitios/hospital")?>.gif" alt="Río Paraguay" class="imgsize">
                 <figcaption>
                     Hospital
                     <br class="d-md-block d-sm-none d-none">
@@ -77,7 +77,7 @@
         </div>
         <div class="item">
             <figure>                        
-                <img src="/img/sitios/investigaciones.gif" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
+                <img src="<?=$this->url("/img/sitios/investigaciones")?>.gif" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
                 <figcaption>
                     Departamento
                     <br class="d-md-block d-sm-none d-none">
@@ -100,24 +100,24 @@
                     <p>
                         Carmen Soler fue una poeta y revolucionaria paraguaya, nacida en 1924 en Asunción y fallecida en 1985 en el exilio, en Buenos Aires. Madre, maestra rural bilingüe, periodista...
                     </p>
-                    <a href="">Leer más</a>
+                    <a href="<?=$this->url("/vida/")?>">Leer más</a>
                 </article>
             </div>
             <div class="col-md-6 imagen">
                 <div class="slick">
                     <div class="item">                        
                         <figure>                    
-                            <img src="/img/1-carmen-soler.jpg">
+                            <img src="<?=$this->url("/img/1-carmen-soler.jpg")?>">
                         </figure>
                     </div>
                     <div class="item">                        
                         <figure>                    
-                            <img src="/img/2-carmen-soler.jpg">
+                            <img src="<?=$this->url("/img/2-carmen-soler.jpg")?>">
                         </figure>
                     </div>
                 </div>
                 <div class="action">                    
-                    <a href="galeria/index.php" class="btn btn-block btn-secondary">VER GALERÍA</a>
+                    <a href="<?=$this->url("galeria/index.php")?>" class="btn btn-block btn-secondary">VER GALERÍA</a>
                 </div>
             </div>
         </div>
@@ -130,7 +130,7 @@
         <div class="slick">
             <div class="item">
                 <figure>
-                    <img src="/img/noe.png" alt="" class="">
+                    <img src="<?=$this->url("/img/noe.png")?>" alt="" class="">
                 </figure>    
                 <h2>Noelia Cuenca Santacruz</h2>
                 <p>
@@ -145,7 +145,7 @@
             </div>
             <div class="item">
                 <figure>
-                    <img src="/img/najeeb.png" alt="" class="">
+                    <img src="<?=$this->url("/img/najeeb.png")?>" alt="" class="">
                 </figure>    
                 <h2>Najeeb Amado</h2>
                 <p>
@@ -157,7 +157,7 @@
             </div>
             <div class="item">
                 <figure>
-                    <img src="/img/noe.png" alt="" class="">
+                    <img src="<?=$this->url("/img/noe.png")?>" alt="" class="">
                 </figure>    
                 <h2>Marina Gauto</h2>
                 <p>
@@ -169,7 +169,7 @@
             </div>
             <div class="item">
                 <figure>
-                    <img src="/img/najeeb.png" alt="" class="">
+                    <img src="<?=$this->url("/img/najeeb.png")?>" alt="" class="">
                 </figure>    
                 <h2>Rodolfo Rojas</h2>
                 <p>
@@ -181,7 +181,7 @@
             </div>
             <div class="item">
                 <figure>
-                    <img src="/img/noe.png" alt="" class="">
+                    <img src="<?=$this->url("/img/noe.png")?>" alt="" class="">
                 </figure>    
                 <h2>Marthu Miranda</h2>
                 <p>
@@ -193,7 +193,7 @@
             </div>
             <div class="item">
                 <figure>
-                    <img src="/img/najeeb.png" alt="" class="">
+                    <img src="<?=$this->url("/img/najeeb.png")?>" alt="" class="">
                 </figure>    
                 <h2>Diego Segovia</h2>
                 <p>
@@ -205,7 +205,7 @@
             </div>
             <div class="item">
                 <figure>
-                    <img src="/img/najeeb.png" alt="" class="">
+                    <img src="<?=$this->url("/img/najeeb.png")?>" alt="" class="">
                 </figure>    
                 <h2>Pedro Pérez</h2>
                 <p>

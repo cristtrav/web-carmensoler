@@ -3,10 +3,10 @@
         <div class="row">
             <div class="col-md-7">
                 <figure class="poem">
-                    <img src="/poemas/main/<?=$article->image?>" alt="">
+                    <img src="<?=$this->url("/poemas/main/{$article->image}")?>" alt="<?=$article->title?>">
                     <figcaption>
                         <div>
-                            <a href="/poemas/pdf/<?=$article->file?>" class="btn">
+                            <a href="<?=$this->url("/poemas/pdf/{$article->file}")?>" class="btn">
                                 <i class="fas fa-download"></i> Descargar PDF
                             </a>
                         </div>
@@ -38,11 +38,11 @@
                 <div class="col-md-4">
                     <article>
                         <figure class="poem">
-                            <img src="/poemas/preview/<?=$item->image?>" alt="">
+                            <img src="<?=$this->url("/poemas/preview/{$item->image}")?>" alt="<?=$item->title?>">
                             <figcaption>
                                 <div>
                                     <h2><?=$item->title_clear?></h2>
-                                    <a href="/obras/<?=$item->slug?>" class="btn">
+                                    <a href="<?=$this->url("/obras/{$item->slug}")?>" class="btn">
                                         Ver Ficha
                                     </a>
                                 </div>
