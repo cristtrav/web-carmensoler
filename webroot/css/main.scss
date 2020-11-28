@@ -544,7 +544,7 @@ section.timeline-menu{
 section.timeline{
     article.slide{
         div.milestone{
-            margin: 50px 0;            
+            margin: 50px 0 70px;
             font-size: 18px;
             em.year{
                 font-style:normal;
@@ -563,6 +563,16 @@ section.timeline{
             }
             figure{
                 text-align: center;
+                img{
+                    width: 100%;
+                }
+                figcaption{
+                    font-weight: 600;
+                    color: $gray;
+                    text-align: left;
+                    padding: 15px 0;
+                    line-height: 1.5;
+                }
             }
         }
     }
