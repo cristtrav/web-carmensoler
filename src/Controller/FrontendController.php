@@ -69,6 +69,17 @@ class FrontendController extends AppController
 
     }
 
+    public function sitiosDeMemoria($page='')
+    {
+        if($page){
+            try {
+                $this->render("Sitios/{$page}");
+            } catch (\Exception $e) {
+                throw new NotFoundException;
+            }            
+        }
+    }
+
     private function sortPoetry($collection)
     {
         $itemCount = $collection->count();

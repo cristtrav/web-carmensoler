@@ -4,7 +4,7 @@
 			<a id="current" href="<?=$this->url("/")?>">Inicio</a>
 			<a href="<?=$this->url("/sobre-su-obra/index.php")?>">Sobre su obra</a>
 			<a href="<?=$this->url("/archivo/")?>">Archivo de Poemas</a>
-			<a href="<?=$this->url("/sitios-historicos/sitios-historicos.php")?>">Sitios de Memoria</a>
+			<a href="<?=$this->url("/sitios-de-memoria/")?>">Sitios de Memoria</a>
 			<a href="<?=$this->url("/vida/")?>">Vida</a>
 			<a href="<?=$this->url("/galeria/index.php")?>">Galería</a>
 		</nav>

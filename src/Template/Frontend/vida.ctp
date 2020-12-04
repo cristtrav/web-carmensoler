@@ -410,6 +410,7 @@
                     <div class="col-lg-6">
                         <figure>
                             <img src="<?=$this->url("/img/chrono/chile-73-carmen-soler-poema.jpg")?>" alt="Carmen Soler">
+                            <figcaption>1965, Buenos Aires, Diario Crónica. Carmen acompaña las denuncias de Matena, tras las brutales torturas en Paraguay (Foto del perfil de FB Carmen Soler)</figcaption>
                         </figure>
                     </div>   
                 </div>
@@ -469,6 +470,7 @@
                     <div class="col-lg-6">
                         <figure>
                             <img src="<?=$this->url("/img/chrono/1976-estocolmo-suecia.-fotog.-inedita-del-archivo-de-casabianca.jpg")?>" alt="Carmen Soler">
+                            <figcaption>1976, Estocolmo, Suecia. Fotog. inédita del archivo de Casabianca.</figcaption>
                         </figure>
                     </div>   
                     <div class="col-lg-12">
@@ -561,13 +563,13 @@
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
                     <div class="col-lg-12">
-                        <em class="year">FUENTES</em>
+                        <h5>FUENTES</h5>
                         <p><span>Los datos biogr&aacute;ficos fueron extra&iacute;dos especialmente de los trabajos de recuperaci&oacute;n de la vida y obra de Carmen Soler realizados por su hija Mar&iacute;a Eugenia Aponte Soler, </span><em><span>Matena</span></em><span>, incluidos en los poemarios y antolog&iacute;as publicadas y en medios digitales; as&iacute; como del libro autobiogr&aacute;fico </span><em><span>Clandestino y Bajo Agua. Cr&oacute;nicas del Pueblo Insurrecto</span></em><span>, escrito por Luis Casabianca, de entrevistas, reuniones y cartas encontradas en su archivo personal. Las fotograf&iacute;as incluidas en este apartado fueron extra&iacute;das del archivo personal de Casabianca y del perfil de Facebook Carmen Soler, publicado por </span><em><span>Matena</span></em><span>.</span></p>
                     </div>
                 </div>
                 <div class="milestone row align-items-center justify-content-between">
                     <div class="col-lg-12">
-                        <em class="year">BIBLIOGRAFÍA</em>
+                        <h5>BIBLIOGRAFÍA</h5>
                         <ul>
                             <li><span>Aponte Soler, M. E. (2011). </span><em><span>Carmen Soler. Poeta y revolucionaria paraguaya. Biograf&iacute;a</span></em><span>. Obtenido de http://www.carmensoler.wix.com</span></li>
                             <li><span>Casabianca, C. L. (2012). </span><em><span>Clandestino y Bajo agua. Cr&oacute;nicas del Pueblo Insurrecto.</span></em><span> Asunci&oacute;n: &iexcl;Adelante!</span></li>
