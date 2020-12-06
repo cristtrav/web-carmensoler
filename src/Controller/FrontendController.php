@@ -68,6 +68,16 @@ class FrontendController extends AppController
         }
 
     }
+    public function galeria()
+    {
+        $this->loadModel("Gallery");
+        $pics = $this->Gallery->find("all");
+        $album = $this->sortGallery($pics);
+        $pics = $pics->toArray();
+        // debug(count($album)); exit;
+        // debug($album); exit;
+        $this->set(compact("pics","album"));
+    }
 
     public function sitiosDeMemoria($page='')
     {
@@ -78,6 +88,35 @@ class FrontendController extends AppController
                 throw new NotFoundException;
             }            
         }
+    }
+
+    private function sortGallery($collection)
+    {
+        $itemCount = $collection->count();
+        $items = $collection->toArray();
+        $colCount = ceil($itemCount / 6);
+        $pageCount = ceil($colCount / 3);
+
+        $i = 0;
+
+        $page = [
+            0 => [],
+            1 => [],
+            2 => [],
+        ];
+
+        $index = 0;
+        foreach ($items as $item){
+            $page[$index][] = $item;
+            $index++;
+
+            if($index > 2) $index = 0;
+        }
+
+        $tree = $page;
+
+        return $tree;
+
     }
 
     private function sortPoetry($collection)

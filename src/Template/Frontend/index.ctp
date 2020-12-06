@@ -117,7 +117,7 @@
                     </div>
                 </div>
                 <div class="action">                    
-                    <a href="<?=$this->url("/galeria/index.php")?>" class="btn btn-block btn-secondary">VER GALERÍA</a>
+                    <a href="<?=$this->url("/galeria/")?>" class="btn btn-block btn-secondary">VER GALERÍA</a>
                 </div>
             </div>
         </div>

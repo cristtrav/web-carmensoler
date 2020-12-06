@@ -7,6 +7,7 @@
 @import "../vendor/fontawesome/scss/v4-shims";
 @import "../vendor/slick/slick.scss";
 @import "../vendor/slick/slick-theme.scss";
+@import "../vendor/fancybox/jquery.fancybox.min.css";
 @import "../fonts/tox/stylesheet.css";
 @import "_mixins";
 
@@ -714,6 +715,24 @@ section.previews{
     }
     article{
         margin-bottom: 30px;
+    }
+    &.gallery{
+        margin: 3rem 0;
+        article{
+            margin: 3rem 0;
+            figure.poem{
+                figcaption{
+                    div{
+                        h2{
+                            font-family: "Montserrat";
+                            font-size: 22px;
+                            line-height: 1.5;
+                            margin: 0;
+                        }
+                    }
+                }
+            }
+        }
     }
 }
 figure.poem{

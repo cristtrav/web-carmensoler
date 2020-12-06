@@ -6,7 +6,7 @@
 			<a href="<?=$this->url("/archivo/")?>">Archivo de Poemas</a>
 			<a href="<?=$this->url("/sitios-de-memoria/")?>">Sitios de Memoria</a>
 			<a href="<?=$this->url("/vida/")?>">Vida</a>
-			<a href="<?=$this->url("/galeria/index.php")?>">Galería</a>
+			<a href="<?=$this->url("/galeria/")?>">Galería</a>
 		</nav>
 	</div>
 </header>
