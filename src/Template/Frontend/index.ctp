@@ -1,4 +1,8 @@
-<section class="portada">
+<section class="d-md-block d-sm-none d-none" id="video-portada">
+    <div class="shield"></div>
+    <video src="<?=$this->url("/img/carmen-soler-portada-min.mp4")?>" autoplay preload controls="false" loop></video>
+</section>
+<section class="portada d-md-none d-block">
     <div class="texto_portada">
         <h1>La Asunción Clandestina<br>de Carmen Soler</h1>
         <a href="<?=$this->url("/archivo")?>" class="btn btn-default">ARCHIVO DE POEMAS</a>
@@ -9,12 +13,11 @@
     <div class="container">        
         <div class="row justify-content-center py-5 my-5">
             <div class="col-lg-9 col-md-11 col-12">
-                <p>
-                    La poesía de Carmen Soler posee una particularidad especial dentro del corpus poético histórico de la poesía paraguaya moderna: es la expresión literaria de su propia acción revolucionaria dentro de un proyecto político específico.
-                </p>
-                <p>
-                    Su vida y su obra están marcadas por el destierro, el reiterado regreso, la prisión, la tortura, la organización insurgente y una fe inexorable en la humanidad. En la Asunción Clandestina de la década de los '50 hasta finales de los '60 se desarrolló de forma intermitente y transversal parte importante de su producción poética y de su militancia política, cualidades que se desplegaron inseparables con una poderosa originalidad para trasmitir la verdad del tiempo que le tocó vivir, especialmente en lo que respecta a la poesía escrita por mujeres en nuestro país, reiterando con vigencia la frase del maestro Roa Bastos: "ubicada en la línea social y popular inaugurada por Julio Correa. Carmen Soler representa por primera vez en la poesía paraguaya la irrupción de la mujer como poeta de combate".
-                </p>            
+                <p>Carmen Soler fue una poeta paraguaya nacida en 1924 y fallecida en el exilio, en 1985. Su obra posee una particularidad especial dentro del corpus de la literatura paraguaya moderna: es la expresión lírica de su propia acción revolucionaria en tiempos de terrorismo de Estado.</p>
+
+                <p>El destierro, el reiterado regreso a su patria, la prisión, la tortura, la organización insurgente y una fe inexorable en la humanidad, marcaron su poesía. En la Asunción clandestina de la década de los ’50 hasta finales de los ’60, se desarrolló de forma intermitente y transversal parte importante de su producción poética y de su militancia política, cualidades que se desplegaron inseparables con una poderosa originalidad para trasmitir la verdad del tiempo que le tocó vivir.</p>
+
+                <p>Este archivo contiene poemas que en Paraguay fueron prohibidos.</p>
             </div>
             <div class="w-100"></div>
             <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-8 mt-3">
@@ -24,9 +27,17 @@
     </div>
 </section>
 
-<section class="poemas">
-    <div class="texto_poemas">
-        <a href="<?=$this->url("/archivo/")?>" class="btn btn-default">ARCHIVO DE POEMAS</a>
+<section>
+    <div class="container">
+        <div class="d-flex flex-wrap justify-content-center">
+            <img class="w-50 d-block" src="<?=$this->url("/img/home-poemas/a-tu-lado-home.jpg")?>">
+            <img class="w-50 d-md-block d-none" src="<?=$this->url("/img/home-poemas/alas-ycadenas-home.jpg")?>">
+            <img class="w-50 d-md-block d-none" src="<?=$this->url("/img/home-poemas/carta-carmen-home.jpg")?>">
+            <img class="w-50 d-md-block d-none" src="<?=$this->url("/img/home-poemas/noche-larga-home.jpg")?>">
+        </div>
+        <div class="text-center my-5">        
+            <a href="<?=$this->url("/archivo/")?>" class="btn btn-default">ARCHIVO DE POEMAS</a>
+        </div>
     </div>
 </section>
 

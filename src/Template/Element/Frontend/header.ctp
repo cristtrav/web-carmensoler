@@ -10,6 +10,6 @@
 		</nav>
 	</div>
 </header>
-<button id="toggleMenu" class="btn btn-danger d-md-none d-sm-flex")?>">
+<button id="toggleMenu" class="btn btn-danger d-md-none d-sm-flex">
 	<i class="fas fa-bars"></i>
 </button>

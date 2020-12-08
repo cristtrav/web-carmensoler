@@ -69,7 +69,6 @@ button#toggleMenu{
 h1{
     font-size: 30px;
     font-weight:900;
-    font-family: "Tox Typewriter";
     &.tox{
         font-weight:500;
         font-size: 65px !important;
@@ -113,6 +112,20 @@ h1{
 
 /*Portada--------------------------------------*/
 main{
+    section#video-portada{
+        position: relative;
+        video{
+            width: 100%;
+        }
+        div.shield{
+            position: absolute;
+            z-index: 1;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+        }
+    }
     .portada{
         margin: 0;
         padding: 0;
@@ -725,7 +738,7 @@ section.previews{
                     div{
                         h2{
                             font-family: "Montserrat";
-                            font-size: 22px;
+                            font-size: 14px;
                             line-height: 1.5;
                             margin: 0;
                         }
