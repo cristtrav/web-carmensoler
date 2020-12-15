@@ -20,14 +20,17 @@
                     <?=$article->reference?>
                 </section>
             </div>
+                
+            <?php if (@$article->publishing): ?>
             <div class="col-12">
                 <section class="publishing">
                     <h3>Publicaciones</h3>
                     <div>                        
-                        <?=$article->publishing?>                    
+                        <?=$article->publishing?>
                     </div>
                 </section>
             </div>
+            <?php endif ?>
         </div>
     </div>
 </section>
@@ -42,7 +45,7 @@
                             <figcaption>
                                 <div>
                                     <h2><?=$item->title_clear?></h2>
-                                    <a href="<?=$this->url("/obras/{$item->slug}")?>" class="btn">
+                                    <a href="<?=$this->url("/archivo/{$item->slug}")?>" class="btn">
                                         Ver Ficha
                                     </a>
                                 </div>

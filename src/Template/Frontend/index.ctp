@@ -21,7 +21,7 @@
             </div>
             <div class="w-100"></div>
             <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-8 mt-3">
-                <a href="<?=$this->url("/sobre-su-obra/index.php")?>" class="btn btn-default btn-block">LEER MÁS</a>
+                <a href="<?=$this->url("/sobre-su-obra/")?>" class="btn btn-default btn-block">LEER MÁS</a>
             </div>
         </div>
     </div>

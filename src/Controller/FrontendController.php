@@ -44,11 +44,11 @@ class FrontendController extends AppController
         exec("sass css/main.scss css/main.css --style compressed");
     }
 
-    public function index(){
-    }
+    public function index(){}
     
-    public function vida(){
-    }
+    public function vida(){}
+
+    public function sobreSuObra(){}
 
     public function archivo($slug='')
     {
