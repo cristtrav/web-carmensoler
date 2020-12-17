@@ -1,12 +1,12 @@
 <section class="about">
     <div class="container">        
-        <div class="row justify-content-center pt-5 mt-5">
-            <div class="col-md-6">
-                <figure>
-                    <img src="<?=$this->url("/img/sobre-su-obra/1960-carmen-denuncia-los-golpes-recibidos.jpg")?>" alt="">
+        <div class="row justify-content-center pt-md-5 mt-md-5 pt-4 mt-4 flex-lg-row flex-column-reverse">
+            <div class="col-lg-6">
+                <figure class="text-center">
+                    <img src="<?=$this->url("/img/sobre-su-obra/1960-carmen-denuncia-los-golpes-recibidos.jpg")?>" alt="" class="w-100">
                 </figure>
             </div>
-            <div class="col-md-6">
+            <div class="col-lg-6">
                 <h1 class="tox">La Asunción clandestina de Carmen Soler</h1>
                 <p>
                     Carmen Soler fue una poeta paraguaya nacida en 1924 y fallecida en el exilio, en 1985. 
@@ -15,6 +15,8 @@
                     Su obra posee una particularidad especial dentro del corpus de la literatura paraguaya moderna: es la expresión lírica de su propia acción revolucionaria en tiempos de terrorismo de Estado.
                 </p>            
             </div>
+        </div>
+        <div class="row">            
             <div class="col-md-12 my-4">
                 <p>El destierro, el reiterado regreso a su patria, la prisi&oacute;n, la tortura, la organizaci&oacute;n insurgente y una fe inexorable en la humanidad, marcaron su poes&iacute;a. En la <em>Asunci&oacute;n clandestina</em> de la d&eacute;cada de los &rsquo;50 hasta finales de los &rsquo;60, se desarroll&oacute; de forma intermitente y transversal parte importante de su producci&oacute;n po&eacute;tica y de su militancia pol&iacute;tica, cualidades que se desplegaron inseparables con una poderosa originalidad para trasmitir la verdad del tiempo que le toc&oacute; vivir, especialmente en lo que respecta a la poes&iacute;a escrita por mujeres en nuestro pa&iacute;s. Tal como refer&iacute;a el maestro Roa Bastos, <em>&ldquo;ubicada en la l&iacute;nea social y popular inaugurada por Julio Correa, Carmen Soler representa por primera vez en la poes&iacute;a paraguaya la irrupci&oacute;n de la mujer como poeta de combate&rdquo;</em>.</p>
             </div>
@@ -47,13 +49,13 @@
         </div>
         <div class="row align-items-center justify-content-between py-5 my-5">
             <div class="col-md-6">
-                <figure class="mb-5 pb-5">                    
-                    <img src="<?=$this->url("/img/sobre-su-obra/1951-sur-de-la-argentina-frente-al-mar-en-comodoro-rivadavia.jpg")?>">
+                <figure class="mb-md-5 pb-md-5">                    
+                    <img src="<?=$this->url("/img/sobre-su-obra/1951-sur-de-la-argentina-frente-al-mar-en-comodoro-rivadavia.jpg")?>" class="w-100">
                     <figcaption class="caption"><p><em>1951, sur de la Argentina. </em>Frente al mar, en Comodoro Rivadavia, Carmen durante su primer exilio. Del archivo de Matena Aponte</p></figcaption>
                 </figure>
             </div>
-            <div class="col-md-5 d-flex align-items-end pt-5 mt-5">
-                <div class="poem pt-5 mt-5">                    
+            <div class="col-md-5 d-flex align-items-end pt-md-5 mt-md-5">
+                <div class="poem pt-md-5 mt-md-5">                    
                     <p><em>Tal vez<br /></em><em>nada te avise mi presencia<br /></em><em>pero estar&eacute; a tu lado<br /></em><em>siempre.</em><em>&nbsp;</em></p>
                     <p><em>No estar&eacute; con mi rostro indefinido<br /></em><em>sino con los bellos rostros que no tuve.</em></p>
                     <p><em>Me ver&aacute;s en las nubes<br /></em><em>me sentir&aacute;s fragancia<br /></em><em>ser&eacute; transparente y colorida<br /></em><em>en todas las distancias.</em><em>&nbsp;</em></p>
@@ -86,17 +88,19 @@
                 <p>Carmen Soler y Luis Casabianca se conocieron en la militancia antidictatorial. En la segunda mitad de la d&eacute;cada de los &rsquo;40, ambos integraron el Partido Febrerista, formando parte del ala radical marxista conocida como <em>Bloque Liberaci&oacute;n</em>, y desde el a&ntilde;o 54, coincidir&iacute;an tambi&eacute;n en su afiliaci&oacute;n al Partido Comunista. Se casaron en 1957 en plena acci&oacute;n insurrecta y durante los siguientes 28 a&ntilde;os ser&iacute;an inseparables compa&ntilde;eros de vida y militancia revolucionaria hasta el fallecimiento de la poeta en el exilio. Durante este tiempo pasaron por casi una decena de pa&iacute;ses &ndash;incluyendo Argentina, Uruguay, Suecia, Chile, China, Rusia- escapando de la c&aacute;rcel y la muerte, denunciando la opresi&oacute;n y la explotaci&oacute;n, combatiendo contra el fascismo, conspirando desde las filas del PCP y escribiendo. Abocados a la construcci&oacute;n de una sociedad sin distinci&oacute;n de clases, en la que todas las personas puedan vivir a plenitud el desarrollo de sus capacidades de producir, crear y relacionarse libremente.</p>
             </div>
         </div>
-        <div class="row align-items-center my-5">
+        <div class="row align-items-center mt-5">
             <figure class="col-md-12">
                 <img src="<?=$this->url("/img/sobre-su-obra/rusia-lituania-atulado-carmen-soler.jpg")?>" class="w-100">                    
             </figure>
-            <figcaption class="caption col-md-5">
+        </div>
+        <div class="row align-items-center mb-5 flex-lg-row flex-column-reverse">
+            <figcaption class="caption col-lg-5">
                 <p><em>1976, Rusia.</em> Del archivo de Casabianca. (Fotog. del extr. sup. izq.).</p>
                 <p>1975, Lituania. Del archivo de Matena. (segunda fotog. de la izq.)</p>
                 <p>Sin fecha. Mecanografiado del poema A tu lado. Del archivo de Luis Casabianca.</p>
                 <p><em>1968, agosto, Buenos Aires.</em> Con Luis Casabianca. Del archivo de Matena Aponte (Fotog. de la derecha)</p>
             </figcaption>
-            <figure class="col-md-7">
+            <figure class="col-lg-7">
                 <img src="<?=$this->url("/img/sobre-su-obra/bsas-carmen-con-luis-casabianca.jpg")?>" class="w-100">                    
             </figure>
         </div>
@@ -116,7 +120,7 @@
         <div class="row align-items-center my-5">
             <div class="col-md-6">
                 <figure>
-                    <img src="<?=$this->url("/img/sobre-su-obra/1978-roma-archivo-de-luis-casabianca.jpg")?>" alt="">
+                    <img src="<?=$this->url("/img/sobre-su-obra/1978-roma-archivo-de-luis-casabianca.jpg")?>" alt="" class="w-100">
                     <figcaption class="caption">
                         <em>1978, Roma.</em> Del archivo de Luis Casabianca.
                     </figcaption>
@@ -132,8 +136,8 @@
                     <img src="<?=$this->url("/img/sobre-su-obra/carmen-soler-archivo-luis-casabianca.jpg")?>" alt="">
                 </figure>
             </div>  
-            <div class="col-md-5 d-flex align-items-center flex-wrap mt-5 pt-5">
-                <div class="mt-5 pt-5">                    
+            <div class="col-md-5 d-flex align-items-center flex-wrap mt-md-5 pt-md-5">
+                <div class="mt-md-5 pt-md-5">                    
                     <p>
                         <em>Mi ciudad es de arena y viento espeso<br /></em>
                         <em>con pedazos de luna en las esquinas,<br /></em>
@@ -158,15 +162,15 @@
                 </div>
             </div>  
         </div>
-        <figure class="row align-items-center justify-content-between">
+        <figure class="row align-items-center justify-content-between flex-lg-row flex-column-reverse">
             <figcaption class="caption col-md-4">
                 <p><em>Sin fecha. </em>Carmen Soler. (fotog de arriba, izq.) Del archivo de Casabianca.</p>
                 <p><em>Entre 1976 y 1978, Estocolmo. Escribiendo, durante su exilio en Suecia. Del archivo de Casabianca.</em></p>
             </figcaption>
             <img src="<?=$this->url("/img/sobre-su-obra/76-78-escribiendo-durante-su-exilio-estocolmo-suecia.jpg")?>" alt="" class="col-md-7">
         </figure>
-        <div class="text-center py-5 my-5">
-            <p><em>Descarga aquí el análisis completo sobre la obra de Carmen Soler:</em></p>
+        <div class="text-center py-md-5 py-3 my-3 my-md-5">
+            <p class="text-center"><em>Descarga aquí el análisis completo sobre la obra de Carmen Soler:</em></p>
             <a href="<?=$this->url("/files/Ensayo. La Asunción clandestina de Carmen Soler. Por Noelia Cuenca_compressed.pdf")?>" download class="btn btn-default">DESCARGAR PDF</a>
         </div>
     </div>

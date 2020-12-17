@@ -1,7 +1,7 @@
 <section class="portada-sitios">
     <div class="container">
         <h1 class="tox text-center">Sitios de Memoria Poética</h1>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce id magna sem. Phasellus sit amet vestibulum enim. Donec vitae sapien placerat, tristique odio accumsan, condimentum erat. Nulla et porttitor diam. Fusce porta fringilla felis a posuere. Sed vel luctus ante. In eu nisi nulla. Praesent et mauris ullamcorper, commodo lacus id, tincidunt eros. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.</p>
+        <p>Estos 5 lugares ubicados en la ciudad de Asunci&oacute;n y se&ntilde;alados como <em>Sitios de memoria po&eacute;tica</em>, forman parte de la historia de resistencia y lucha contra la tiran&iacute;a comandada por Alfredo Stroessner en Paraguay durante 1954 y 1989. Y son referenciados en este archivo a partir de poemas de Carmen Soler.</p>
     </div>
 </section>
 
@@ -11,7 +11,7 @@
             <div class="row justify-content-between">
                 <div class="col-md-6 col-12">
                     <figure>
-                        <img src="<?=$this->url("/img/sitios/buen-pastor.gif")?>" alt="Cárcel de Mujeres">
+                        <img src="<?=$this->url("/img/home-sitios/buen-pastor.gif")?>" alt="Cárcel de Mujeres">
                     </figure>
                 </div>
                 <div class="col-lg-5 col-md-6 col-12 content">
@@ -31,7 +31,7 @@
             <div class="row justify-content-between flex-row-reverse">
                 <div class="col-md-6 col-12">
                     <figure>
-                        <img src="<?=$this->url("/img/sitios/nacional-ninas.gif")?>" alt="Colegio Nacional de Niñas">
+                        <img src="<?=$this->url("/img/home-sitios/nacional-ninas.gif")?>" alt="Colegio Nacional de Niñas">
                     </figure>
                 </div>
                 <div class="col-lg-5 col-md-6 col-12 content">
@@ -51,7 +51,7 @@
             <div class="row justify-content-between">
                 <div class="col-md-6 col-12">
                     <figure>
-                        <img src="<?=$this->url("/img/sitios/investigaciones.gif")?>" alt="Departamento de Investigaciones">
+                        <img src="<?=$this->url("/img/home-sitios/investigaciones.gif")?>" alt="Departamento de Investigaciones">
                     </figure>
                 </div>
                 <div class="col-lg-5 col-md-6 col-12 content">
@@ -71,7 +71,7 @@
             <div class="row justify-content-between flex-row-reverse">
                 <div class="col-md-6 col-12">
                     <figure>
-                        <img src="<?=$this->url("/img/sitios/hospital.gif")?>" alt="Hospital Rigoberto Caballero">
+                        <img src="<?=$this->url("/img/home-sitios/hospital.gif")?>" alt="Hospital Rigoberto Caballero">
                     </figure>
                 </div>
                 <div class="col-lg-5 col-md-6 col-12 content">
@@ -91,7 +91,7 @@
             <div class="row justify-content-between">
                 <div class="col-md-6 col-12">
                     <figure>
-                        <img src="<?=$this->url("/img/sitios/rio-py.gif")?>" alt="Río Paraguay">
+                        <img src="<?=$this->url("/img/home-sitios/rio-py.gif")?>" alt="Río Paraguay">
                     </figure>
                 </div>
                 <div class="col-lg-5 col-md-6 col-12 content">

@@ -38,7 +38,7 @@
     <div class="container">
         <div class="row">
             <?php foreach ($related as $key => $item): ?>                
-                <div class="col-md-4">
+                <div class="col-lg-4">
                     <article>
                         <figure class="poem">
                             <img src="<?=$this->url("/poemas/preview/{$item->image}")?>" alt="<?=$item->title?>">

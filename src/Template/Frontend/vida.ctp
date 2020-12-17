@@ -27,7 +27,7 @@
         <div class="row justify-content-center py-5 my-5">
             <div class="col-lg-8 col-md-10 col-lg-12">
                 <p>
-                    Carmen Soler fue una poeta y revolucionaria paraguaya, nacida en 1924 en Asunción y fallecida en 1985 en el exilio, en Buenos Aires. Madre, maestra rural bilingüe, periodista, editora, artista plástica, enfermera voluntaria e integrante del movimiento de resistencia armada FULNA. Luchó toda su vida, primero en las filas del Partido Febrerista, y desde el 54 en adelante en el Partido Comunista Paraguayo, por una sociedad libre de explotación, en donde todas las personas vivan a plenitud el desarrollo de sus capacidades de producir, crear y relacionarse. Por ello fue perseguida, encarcelada, torturada y desterrada. Jamás renunció a sus convicciones. 
+                    Poeta y revolucionaria, madre, maestra bilingüe, periodista, editora, artista plástica, enfermera voluntaria e integrante del movimiento de resistencia armada FULNA. Carmen Soler nació en Asunción, en 1924.  Luchó toda su vida, primero en las filas del Partido Febrerista, y desde el 54 en adelante en el Partido Comunista Paraguayo, por una sociedad libre de explotación y opresión. Por ello fue perseguida, encarcelada, torturada y desterrada. Jamás renunció a sus convicciones. Falleció en Buenos Aires en 1985, en el exilio.
                 </p>            
             </div>
         </div>

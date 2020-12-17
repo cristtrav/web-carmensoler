@@ -47,54 +47,64 @@
     </div>
     <div class="slick">
         <div class="item">
-            <figure>                        
-                <img src="<?=$this->url("/img/sitios/rio-py.gif")?>" alt="Río Paraguay" class="imgsize">
-                <figcaption>
-                    Río
-                    <br class="d-md-block d-sm-none d-none">
-                    Paraguay
-                </figcaption>
-            </figure>
+            <a href="<?=$this->url("/sitios-de-memoria/rio-paraguay")?>">
+                <figure>                        
+                    <img src="<?=$this->url("/img/home-sitios/rio-py.gif")?>" alt="Río Paraguay" class="imgsize">
+                    <figcaption>
+                        Río
+                        <br class="d-md-block d-sm-none d-none">
+                        Paraguay
+                    </figcaption>
+                </figure>
+            </a>
         </div>
         <div class="item">
-            <figure>                        
-                <img src="<?=$this->url("/img/sitios/nacional-ninas.gif")?>" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
-                <figcaption>
-                    Colegio
-                    <br class="d-md-block d-sm-none d-none">
-                    Asunción Escalada (Nacional de Niñas)
-                </figcaption>
-            </figure>
+            <a href="<?=$this->url("/sitios-de-memoria/colegio-nacional-de-ninas")?>">
+                <figure>                        
+                    <img src="<?=$this->url("/img/home-sitios/nacional-ninas.gif")?>" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
+                    <figcaption>
+                        Colegio
+                        <br class="d-md-block d-sm-none d-none">
+                        Asunción Escalada (Nacional de Niñas)
+                    </figcaption>
+                </figure>
+            </a>
         </div>
         <div class="item">
-            <figure>                        
-                <img src="<?=$this->url("/img/sitios/buen-pastor.gif")?>" alt="Cárcel Buen Pastor" class="imgsize">
-                <figcaption>
-                    Cárcel                   
-                    <br class="d-md-block d-sm-none d-none">
-                    Buen Pastor
-                </figcaption>
-            </figure>
+            <a href="<?=$this->url("/sitios-de-memoria/buen-pastor")?>">
+                <figure>                        
+                    <img src="<?=$this->url("/img/home-sitios/buen-pastor.gif")?>" alt="Cárcel Buen Pastor" class="imgsize">
+                    <figcaption>
+                        Cárcel                   
+                        <br class="d-md-block d-sm-none d-none">
+                        Buen Pastor
+                    </figcaption>
+                </figure>
+            </a>
         </div>
         <div class="item">
-            <figure>                        
-                <img src="<?=$this->url("/img/sitios/hospital")?>.gif" alt="Río Paraguay" class="imgsize">
-                <figcaption>
-                    Hospital
-                    <br class="d-md-block d-sm-none d-none">
-                    Rigoberto Caballero
-                </figcaption>
-            </figure>
+            <a href="<?=$this->url("/sitios-de-memoria/hospital-rigoberto-caballero")?>">
+                <figure>                        
+                    <img src="<?=$this->url("/img/home-sitios/hospital.gif")?>" alt="Río Paraguay" class="imgsize">
+                    <figcaption>
+                        Hospital
+                        <br class="d-md-block d-sm-none d-none">
+                        Rigoberto Caballero
+                    </figcaption>
+                </figure>
+            </a>
         </div>
         <div class="item">
-            <figure>                        
-                <img src="<?=$this->url("/img/sitios/investigaciones")?>.gif" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
-                <figcaption>
-                    Departamento
-                    <br class="d-md-block d-sm-none d-none">
-                    de Investigaciones
-                </figcaption>
-            </figure>
+            <a href="<?=$this->url("/sitios-de-memoria/departamento-de-investigaciones")?>">
+                <figure>                        
+                    <img src="<?=$this->url("/img/home-sitios/investigaciones.gif")?>" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
+                    <figcaption>
+                        Departamento
+                        <br class="d-md-block d-sm-none d-none">
+                        de Investigaciones
+                    </figcaption>
+                </figure>
+            </a>
         </div>
     </div>
 </section>
@@ -109,7 +119,7 @@
                         <small>Cronología de su vida</small>
                     </h1>
                     <p>
-                        Carmen Soler fue una poeta y revolucionaria paraguaya, nacida en 1924 en Asunción y fallecida en 1985 en el exilio, en Buenos Aires. Madre, maestra rural bilingüe, periodista...
+                        Poeta y revolucionaria, madre, maestra bilingüe, periodista, editora, artista plástica, enfermera voluntaria e integrante del movimiento de resistencia armada FULNA.
                     </p>
                     <a href="<?=$this->url("/vida/")?>">Leer más</a>
                 </article>
@@ -228,7 +238,8 @@
             </div>
         </div>
         <div class="extra text-center">
-            <p>Agradecimientos al apoyo de Federico Alberto Ovejero, Marcelo Martinessi, Ana Romero, Matías Alonso, Rogelio Goiburu. Y a los nietos de Carmen Soler: Paula, Marina y Daniel Rosenfeld.</p>
+            <p>Agradecimientos al Partido Comunista Paraguayo por facilitar los documentos para la investigaci&oacute;n y publicaci&oacute;n del archivo. A la colaboraci&oacute;n de Federico Alberto Ovejero, Marcelo Martinessi, Blas Br&iacute;tez, Mat&iacute;as Alonso, Rogelio Goiburu, Rosa Palau, Cecilia Ib&aacute;&ntilde;ez, Mercedes Carreras, Miel y Nuez Amado, Rodrigo Cuenca, Ana Romero, F&aacute;tima Barreto. Y al apoyo de los nietos de Carmen Soler: Paula, Marina y Daniel Rosenfeld.</p>
+            <p>Dedicado a Luis Casabianca y Matena Aponte Soler.</p>
         </div>
     </div>
 </section>
