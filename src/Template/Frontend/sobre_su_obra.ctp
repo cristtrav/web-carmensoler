@@ -6,14 +6,16 @@
                     <img src="<?=$this->url("/img/sobre-su-obra/1960-carmen-denuncia-los-golpes-recibidos.jpg")?>" alt="" class="w-100">
                 </figure>
             </div>
-            <div class="col-lg-6">
-                <h1 class="tox">La Asunción clandestina de Carmen Soler</h1>
-                <p>
-                    Carmen Soler fue una poeta paraguaya nacida en 1924 y fallecida en el exilio, en 1985. 
-                </p>            
-                <p>
-                    Su obra posee una particularidad especial dentro del corpus de la literatura paraguaya moderna: es la expresión lírica de su propia acción revolucionaria en tiempos de terrorismo de Estado.
-                </p>            
+            <div class="col-lg-6 d-flex align-items-end flex-wrap">
+                <div>                    
+                    <h1 class="tox">La Asunción clandestina de Carmen Soler</h1>
+                    <p>
+                        Carmen Soler fue una poeta paraguaya nacida en 1924 y fallecida en el exilio, en 1985. 
+                    </p>            
+                    <p>
+                        Su obra posee una particularidad especial dentro del corpus de la literatura paraguaya moderna: es la expresión lírica de su propia acción revolucionaria en tiempos de terrorismo de Estado.
+                    </p>            
+                </div>
             </div>
         </div>
         <div class="row">            
@@ -93,12 +95,12 @@
                 <img src="<?=$this->url("/img/sobre-su-obra/rusia-lituania-atulado-carmen-soler.jpg")?>" class="w-100">                    
             </figure>
         </div>
-        <div class="row align-items-center mb-5 flex-lg-row flex-column-reverse">
-            <figcaption class="caption col-lg-5">
-                <p><em>1976, Rusia.</em> Del archivo de Casabianca. (Fotog. del extr. sup. izq.).</p>
-                <p>1975, Lituania. Del archivo de Matena. (segunda fotog. de la izq.)</p>
-                <p>Sin fecha. Mecanografiado del poema A tu lado. Del archivo de Luis Casabianca.</p>
-                <p><em>1968, agosto, Buenos Aires.</em> Con Luis Casabianca. Del archivo de Matena Aponte (Fotog. de la derecha)</p>
+        <div class="row align-items-center mb-5 flex-lg-row flex-column-reverse justify-content-end">
+            <figcaption class="caption col-lg-3">
+                <em>1976, Rusia.</em> Del archivo de Casabianca. (Fotog. del extr. sup. izq.). <br><br>
+                1975, Lituania. Del archivo de Matena. (segunda fotog. de la izq.) <br><br>
+                Sin fecha. Mecanografiado del poema A tu lado. Del archivo de Luis Casabianca. <br><br>
+                <em>1968, agosto, Buenos Aires.</em> Con Luis Casabianca. Del archivo de Matena Aponte (Fotog. de la derecha)
             </figcaption>
             <figure class="col-lg-7">
                 <img src="<?=$this->url("/img/sobre-su-obra/bsas-carmen-con-luis-casabianca.jpg")?>" class="w-100">                    
@@ -163,14 +165,14 @@
             </div>  
         </div>
         <figure class="row align-items-center justify-content-between flex-lg-row flex-column-reverse">
-            <figcaption class="caption col-md-4">
+            <figcaption class="caption col-md-4 ml-md-5">
                 <p><em>Sin fecha. </em>Carmen Soler. (fotog de arriba, izq.) Del archivo de Casabianca.</p>
                 <p><em>Entre 1976 y 1978, Estocolmo. Escribiendo, durante su exilio en Suecia. Del archivo de Casabianca.</em></p>
             </figcaption>
             <img src="<?=$this->url("/img/sobre-su-obra/76-78-escribiendo-durante-su-exilio-estocolmo-suecia.jpg")?>" alt="" class="col-md-7">
         </figure>
         <div class="text-center py-md-5 py-3 my-3 my-md-5">
-            <p class="text-center"><em>Descarga aquí el análisis completo sobre la obra de Carmen Soler:</em></p>
+            <p class="text-center"><em>Descarga aquí el ensayo completo sobre la obra de Carmen Soler:</em></p>
             <a href="<?=$this->url("/files/Ensayo. La Asunción clandestina de Carmen Soler. Por Noelia Cuenca_compressed.pdf")?>" download class="btn btn-default">DESCARGAR PDF</a>
         </div>
     </div>

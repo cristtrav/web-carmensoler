@@ -20,7 +20,7 @@
                 <p>Este archivo contiene poemas que en Paraguay fueron prohibidos.</p>
             </div>
             <div class="w-100"></div>
-            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-8 mt-3">
+            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 mt-3 mb-5">
                 <a href="<?=$this->url("/sobre-su-obra/")?>" class="btn btn-default btn-block">LEER MÁS</a>
             </div>
         </div>
@@ -30,10 +30,10 @@
 <section>
     <div class="container">
         <div class="d-flex flex-wrap justify-content-center">
-            <img class="w-50 d-block" src="<?=$this->url("/img/home-poemas/a-tu-lado-home.jpg")?>">
-            <img class="w-50 d-md-block d-none" src="<?=$this->url("/img/home-poemas/alas-ycadenas-home.jpg")?>">
-            <img class="w-50 d-md-block d-none" src="<?=$this->url("/img/home-poemas/carta-carmen-home.jpg")?>">
-            <img class="w-50 d-md-block d-none" src="<?=$this->url("/img/home-poemas/noche-larga-home.jpg")?>">
+            <img class="col-md-6 col-12 p-0 d-block" src="<?=$this->url("/img/home-poemas/a-tu-lado-home.jpg")?>">
+            <img class="col-md-6 col-12 p-0 d-md-block d-none" src="<?=$this->url("/img/home-poemas/alas-ycadenas-home.jpg")?>">
+            <img class="col-md-6 col-12 p-0 d-md-block d-none" src="<?=$this->url("/img/home-poemas/carta-carmen-home.jpg")?>">
+            <img class="col-md-6 col-12 p-0 d-md-block d-none" src="<?=$this->url("/img/home-poemas/noche-larga-home.jpg")?>">
         </div>
         <div class="text-center my-5">        
             <a href="<?=$this->url("/archivo/")?>" class="btn btn-default">ARCHIVO DE POEMAS</a>
@@ -47,13 +47,13 @@
     </div>
     <div class="slick">
         <div class="item">
-            <a href="<?=$this->url("/sitios-de-memoria/rio-paraguay")?>">
+            <a href="<?=$this->url("/sitios-de-memoria/buen-pastor")?>">
                 <figure>                        
-                    <img src="<?=$this->url("/img/home-sitios/rio-py.gif")?>" alt="Río Paraguay" class="imgsize">
+                    <img src="<?=$this->url("/img/home-sitios/buen-pastor.gif")?>" alt="Cárcel Buen Pastor" class="imgsize">
                     <figcaption>
-                        Río
+                        Cárcel                   
                         <br class="d-md-block d-sm-none d-none">
-                        Paraguay
+                        Buen Pastor
                     </figcaption>
                 </figure>
             </a>
@@ -71,13 +71,13 @@
             </a>
         </div>
         <div class="item">
-            <a href="<?=$this->url("/sitios-de-memoria/buen-pastor")?>">
+            <a href="<?=$this->url("/sitios-de-memoria/departamento-de-investigaciones")?>">
                 <figure>                        
-                    <img src="<?=$this->url("/img/home-sitios/buen-pastor.gif")?>" alt="Cárcel Buen Pastor" class="imgsize">
+                    <img src="<?=$this->url("/img/home-sitios/investigaciones.gif")?>" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
                     <figcaption>
-                        Cárcel                   
+                        Departamento
                         <br class="d-md-block d-sm-none d-none">
-                        Buen Pastor
+                        de Investigaciones
                     </figcaption>
                 </figure>
             </a>
@@ -95,13 +95,13 @@
             </a>
         </div>
         <div class="item">
-            <a href="<?=$this->url("/sitios-de-memoria/departamento-de-investigaciones")?>">
+            <a href="<?=$this->url("/sitios-de-memoria/rio-paraguay")?>">
                 <figure>                        
-                    <img src="<?=$this->url("/img/home-sitios/investigaciones.gif")?>" alt="Colegio Asunción Escalada (Nacional de Niñas)" class="imgsize">
+                    <img src="<?=$this->url("/img/home-sitios/rio-py.gif")?>" alt="Río Paraguay" class="imgsize">
                     <figcaption>
-                        Departamento
+                        Río
                         <br class="d-md-block d-sm-none d-none">
-                        de Investigaciones
+                        Paraguay
                     </figcaption>
                 </figure>
             </a>

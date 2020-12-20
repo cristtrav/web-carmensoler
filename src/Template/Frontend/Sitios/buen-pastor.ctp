@@ -52,6 +52,12 @@
 
             <p>Carmen no sab&iacute;a que ese apresamiento ser&iacute;a el primero de una serie de ataques, persecuciones y torturas que, desde el poder absolutista, suceder&iacute;an en su contra y en contra de personas y organizaciones, en muchos casos con consecuencias fatales. Sin embargo, su <em>&ldquo;Alas y cadenas&rdquo;</em> escrito en el <em>Buen Pastor </em>en aquel invierno muestra sus profundas convicciones en la oposici&oacute;n radical a toda forma de opresi&oacute;n dando vida a aquella fundamental s&iacute;ntesis que hiciera Josefina Pl&aacute; al afirmar que &ldquo;<em>la literatura es esencialmente liberaci&oacute;n por la palabra</em>&rdquo;.</p>
 
+            <figure>                
+                <img src="<?=$this->url("/img/sitios/8mec-alas-y-cadenas-ilusos.jpg")?>" alt="Alas y cadenas">
+                <figcaption>
+                    Mecanografiado de Carmen Soler. Archivo de Luis Casabianca, del acervo del Partido Comunista Paraguayo. <em>Alas y cadenas</em> fue incluido en Poemas (1970, Montevideo), <em>La alondra herida</em> (1995, Asunci&oacute;n), <em>Poes&iacute;as reunidas</em> (2011, Asunci&oacute;n) y en <em>Antolog&iacute;a po&eacute;tica </em>(2016, Buenos Aires). Ilusos fue publicado completo en Antolog&iacute;a po&eacute;tica.
+                </figcaption>
+            </figure>
 
             <h3>Redacci&oacute;n</h3>
             <p>Investigaci&oacute;n de sitios y redacci&oacute;n / Najeeb Amado.&nbsp;</p>

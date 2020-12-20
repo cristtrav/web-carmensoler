@@ -45,6 +45,9 @@
 	body{
 		margin: 0;
 	}
+	p,ul li,blockquote{
+	    font-size: 16px;
+	}
 	header{
 		max-height: 0;
 		height: 100%;
@@ -131,6 +134,16 @@
 			div.texto{
 				margin-bottom: 50px;
 			}
+			.imagen{
+				figure{
+					width: 100%;
+				}
+				div.action{
+					.btn{
+						width: 100%;
+					}
+				}
+			}
 		}
 		section.about{
 		    p,figcaption.caption{
@@ -187,8 +200,8 @@
 		section.sitios-content{
 			article{
             	p,blockquote,ul,li,&>img,figure,figcaption{
-					font-size: 15px;
-					line-height: 1.5;
+					// font-size: 15px;
+					// line-height: 1.5;
 					text-align: justify;
 				}
 				blockquote{
@@ -234,7 +247,7 @@
 			}
 		}
 		section.portada{
-			min-height: 0;
+			min-height: 200px;
 			padding: 0px 0;
 			div.texto_portada{
 				background: rgba(0,0,0,0.5);
@@ -273,8 +286,8 @@
 							width: 100%;
 							margin: 15px 0;
 							text-align: center;
-							line-height: 1.5;
-							font-size: 14px;
+							// line-height: 1.5;
+							// font-size: 14px;
 						}
 					}
 				}
@@ -295,7 +308,6 @@
 			div.extra{
 				margin-top: 100px;
 				p{
-					font-size: 14px;
 				}
 			}
 		}
