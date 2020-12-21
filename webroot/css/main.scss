@@ -71,6 +71,7 @@ h1{
     font-weight:900;
     &.tox{
         font-weight:500;
+        line-height: 1;
         font-size: 65px !important;
     }
 }
@@ -199,18 +200,25 @@ main{
     }
     .portada-obras{
         padding: 75px 0 0;
-        h1{
-            font-size: 46px;
-            font-family: "Montserrat";
-        }
-        h2{
-            font-size: 36px;
-            font-family: "Tox Typewriter";
+        h1,h2{
+            // font-size: 36px;
             // color: $rojo;
+        }
+        h1{
+            // font-size: 46px;
+            // font-family: "Montserrat";
+        }
+        h1{
+            margin: 20px 0;
+            font-weight: 500;
+            font-family: "Tox Typewriter";
+            font-size: 72px !important;
+            line-height: 1;
         }
     }
     .portada-sitios{
         h1{
+            line-height: 1;
             margin: 75px 0;
             font-size: 72px !important;
         }
@@ -531,11 +539,10 @@ main{
                 }
             }
             h2{
-                font-size: 20px;
+                font-size: 18px;
                 line-height: 2;
-                font-weight: 900;
+                font-weight: 600;
                 color: $rojo;
-                margin-bottom: 15px;
             }
             p{
                 color: #000;
@@ -572,7 +579,7 @@ section.timeline-menu{
                 display: block;
                 a.decade{
                     color:$gray3;
-                    font-size: 32px;
+                    font-size: 26px;
                     font-weight: 900;
                     padding: 5px 20px;
                     background: none;
@@ -594,7 +601,7 @@ section.timeline-menu{
             left: 0;
             bottom: -40px;
             min-width: 110px;
-            height: 40px;
+            height: 30px;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -628,17 +635,17 @@ section.timeline-menu{
         // top: 80px;
         padding: 5px 0 0;
         bottom: 0;
-        background: $gray4;
+        background: white;
         z-index: 5;
         width: 100%;
         nav#decades{
             ul{
                 li{
                     a.decade{
-                        color: #555;
+                        color: $gray2;
                         opacity: .5;
                         &.active,&:hover{
-                            color: #fff;
+                            color: $rojo;
                             opacity: 1;
                         }
                     }
@@ -768,7 +775,7 @@ figure.poem{
             max-width: 75%;
             text-align: center;
             h2{
-                font-size: 50px;
+                font-size: 32px;
                 font-weight: 500;
                 font-family: "Tox Typewriter";
                 margin-bottom: 3rem;
@@ -786,7 +793,8 @@ figure.poem{
     }
 }
 
-section.obras-detail{
+section.obras-detail,
+section.obras-related{
     padding-top: 75px;
     h1{
         font-size: 60px;
@@ -809,7 +817,6 @@ section.obras-detail{
     section.publishing{
         margin:25px 0 10px;
         padding: 25px 0 40px;
-        border-bottom: solid thin $gray3;
         &>div{
             padding-left: 30px;
             p{

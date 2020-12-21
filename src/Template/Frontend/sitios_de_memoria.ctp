@@ -1,6 +1,6 @@
 <section class="portada-sitios">
     <div class="container">
-        <h1 class="tox text-center">Sitios de Memoria Poética</h1>
+        <h1 class="tox">Sitios de Memoria Poética</h1>
         <p>Estos 5 lugares ubicados en la ciudad de Asunci&oacute;n y se&ntilde;alados como <em>Sitios de memoria po&eacute;tica</em>, forman parte de la historia de resistencia y lucha contra la tiran&iacute;a comandada por Alfredo Stroessner en Paraguay durante 1954 y 1989. Y son referenciados en este archivo a partir de poemas de Carmen Soler.</p>
     </div>
 </section>

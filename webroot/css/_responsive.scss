@@ -48,6 +48,9 @@
 	p,ul li,blockquote{
 	    font-size: 16px;
 	}
+	.caption{
+	    padding: 15px 0;
+	}
 	header{
 		max-height: 0;
 		height: 100%;
@@ -160,6 +163,7 @@
 		section.timeline{
 			article.slide{
 				div.milestone{
+					margin:25px 0 30px;
 					em.year{
 						display: block;
 						text-align: center;
@@ -173,7 +177,7 @@
 					figure{
 						img{
 							width: 100%;
-							margin: 3em 0;
+							margin: 2em 0;
 						}
 					}
 					div.clear{
@@ -243,7 +247,7 @@
 		h1{
 			text-align: center;
 			&.tox{
-				font-size: 50px !important;
+				font-size: 40px !important;
 			}
 		}
 		section.portada{

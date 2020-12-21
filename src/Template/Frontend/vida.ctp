@@ -18,7 +18,7 @@
 */ ?>
 <section class="portada-obras">
     <div class="container">
-        <h1 class="tox">Cronología <br>de la Vida de Carmen Soler</h1>
+        <h1 class="tox">Cronología <br>de la vida de Carmen Soler</h1>
     </div>
 </section>
 
@@ -265,12 +265,11 @@
                     <div class="col-lg-12">
                         <em class="year">1963</em>
                         <p><span>Abril. Carmen viaja a Rusia. Es delegada en el Congreso de la Federaci&oacute;n Democr&aacute;tica Internacional de Mujeres, realizado en Mosc&uacute;. All&iacute; denuncia los abusos cometidos por el r&eacute;gimen stronista contra las mujeres, ni&ntilde;os y ni&ntilde;as de las clases oprimidas en Paraguay. Al finalizar, delegaciones de la Uni&oacute;n Sovi&eacute;tica, pa&iacute;ses de Europa del Este, China y Cuba la invitan a conocer sus pa&iacute;ses. En la Rep&uacute;blica Popular de China, junto con las otras delegaciones, recibe el saludo del Presidente Mao.</span></p>
-                        <div class="clear"></div>
                     </div>      
                     <div class="col-lg-12">
                         <figure class="text-center">
                             <img src="<?=$this->url("/img/chrono/carmen-soler-congreso.jpg")?>" alt="Carmen Soler">
-                            <figcaption>1963, Rca. Popular de China. En una fábrica metalúrgica en Luoyang, con otras delegadas del Congreso Internacional de Mujeres Democráticas. Fotog. inédita del archivo de Luis Casabianca</figcaption>
+                            <figcaption>1963, Moscú. Durante el Congreso de la Federación Democrática Internacional de Mujeres. Fotog. inédita, del archivo de Alberto Barrett.</figcaption>
                         </figure>
                     </div>      
                 </div>
@@ -287,13 +286,12 @@
                         </figure>
                     </div>   
                 </div>
-                <div class="milestone row align-items-center justify-content-between">
+                <div class="milestone row align-items-center justify-content-between mb-0">
                     <div class="col-lg-12">
                         <em class="year">1964</em>
                         <p><span>A inicios de este a&ntilde;o, refugiados en las afueras de la capital, escuchan por radio sobre la ca&iacute;da de su camarada Dimas Acosta, responsable de la impresi&oacute;n del peri&oacute;dico </span><em><span>Adelante!</span></em><span> La polic&iacute;a hab&iacute;a allanado la imprenta subterr&aacute;nea instalada a orillas del arroyo Mburicao, en la vivienda de un pastor protestante evang&eacute;lico, colaborador de la lucha antidictatorial.</span></p>
 
                         <p><span>Carmen escapar&iacute;a en bote por el R&iacute;o Paraguay a la Argentina, junto con su compa&ntilde;ero y su hermana, Dalila Soler, quien hab&iacute;a logrado escabullirse de la represi&oacute;n durante 10 a&ntilde;os de lucha clandestina, y entonces iba rumbo a la capital bonaerense a encontrase con su hijo </span><em><span>Pibe</span></em><span> Quevedo, dirigente de la Juventud Comunista y la Federaci&oacute;n de Estudiantes Democr&aacute;ticos Revolucionarios (FEDRE), muy enfermo tras haber sido vilmente torturado por la polic&iacute;a de Stroessner.&nbsp;</span></p>
-                        <div class="clear"></div>
                     </div>      
                     <div class="col-lg-12">
                         <figure>
@@ -302,9 +300,7 @@
                         </figure>
                     </div>      
                 </div>
-                <div class="milestone row align-items-center justify-content-between">
-                </div>
-                <div class="milestone row align-items-center justify-content-between">
+                <div class="milestone row align-items-center justify-content-between my-0">
                     <div class="col-lg-5">
                         <em class="year">1965</em>
                         <p><span>Carmen recibe en Buenos Aires a su madre, cuya casa en Asunci&oacute;n hab&iacute;a sido allanada por la polic&iacute;a. En agosto llega su hija, </span><em><span>Matena</span></em><span>, tambi&eacute;n militante de la FEDRE, deportada luego de unos meses de prisi&oacute;n y brutal tortura. A pesar de los crueles martirios, la valent&iacute;a de la joven </span><em><span>Matena</span></em><span> se mantuvo firme resguardando con su silencio la vida de militantes y dirigentes perseguidos, acorde a lo registrado en los informes de sus propios torturadores, extra&iacute;dos del Archivo del Terror.</span></p>
@@ -320,7 +316,6 @@
                     <div class="col-lg-12">
                         <em class="year">1966</em>
                         <p><span>Carmen produce la revista </span><em><span>Kavichu</span></em><strong>'</strong><em><span>i</span></em><span>. Edita, escribe totalmente en guaran&iacute;, y dibuja el material de agitaci&oacute;n y propaganda emitido desde el organismo de prensa &ldquo;Juan Ojeda&rdquo;, del Partido Comunista Paraguayo.</span></p>
-                        <div class="clear"></div>
                     </div>      
                     <div class="col-lg-12">
                         <figure>
@@ -381,7 +376,6 @@
                     <div class="col-lg-12">
                         <em class="year">1970</em>
                         <p><span>La editorial uruguaya </span><em><span>Aqu&iacute; Poes&iacute;a </span></em><span>publica en Montevideo su primer poemario denominado </span><em><span>Poemas. </span></em><span>&ldquo;Los poemas aqu&iacute; reunidos est&aacute;n tomados de tres libros in&eacute;ditos, en los que la autora a&uacute;n trabaja: </span><em><span>En la tempestad</span></em><span>, </span><em><span>Poemas en dos tiempos</span></em><span> y </span><em><span>La casa encantada</span></em><span>. Carmen Soler, adem&aacute;s de colaborar en revistas y peri&oacute;dicos de varios pa&iacute;ses, est&aacute; preparando una colecci&oacute;n de cuentos para ni&ntilde;os, cuatro de los cuales ya han sido traducidos al ruso&rdquo;, dice en su pr&oacute;logo Rub&eacute;n Tacovsky.</span></p>
-                        <div class="clear"></div>
                     </div>      
                     <div class="col-lg-12">
                         <figure>
@@ -428,24 +422,20 @@
                 </div>   
                 <div class="milestone row align-items-center justify-content-between">
                     <div class="col-lg-5">
-                        <div class="clear"></div>
                         <p><span>Y luego de meses de tr&aacute;mites y controles m&eacute;dicos durante los cuales fueron alojados en escuelas y hoteles en el sur de Suecia, Carmen retoma su producci&oacute;n literaria y period&iacute;stica.&nbsp;</span></p>
                         <p><span>En varios poemas relata el coraje del pueblo chileno, los cr&iacute;menes comandados por Pinochet y la crueldad del imperialismo norteamericano, como articulador de las tiran&iacute;as del Plan C&oacute;ndor.</span></p>
-                        <div class="clear"></div>
                     </div>      
                     <div class="col-lg-6">
                         <figure>
                             <img src="<?=$this->url("/img/chrono/carmen-soler-casabianca-estocolmo-1974.jpg")?>" alt="Carmen Soler">
                             <figcaption>1974, 3 de enero, Estocolmo, Suecia. Con Luis en el exilio. Fotog. inédita del archivo de Casabianca.</figcaption>
                         </figure>
-                        <div class="clear"></div>
                     </div>   
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
                     <div class="col-lg-12">
                         <p><span>Asimismo, en ese tiempo dedica numerosos poemas al pueblo sueco "austero y generoso" que los acogi&oacute; con afecto y respeto. Es entrevistada en programas de radio y televisi&oacute;n (Sveriges Radio y TV1) donde tambi&eacute;n la invitan a leer sus poemas. En Estocolmo, Carmen trabaja en un museo hist&oacute;rico dedicado a Latinoam&eacute;rica, donde adem&aacute;s estudia sobre la historia de nuestro continente.</span></p>
                         <p><span>En octubre, </span><em><span>Mamacha</span></em><span> y </span><em><span>Lubi</span></em><span> reciben la visita de Miguel &Aacute;ngel Soler, sin saber que ser&iacute;a la &uacute;ltima vez que lo ver&iacute;an. Durante enero y febrero de los pr&oacute;ximos cinco a&ntilde;os, dicta cursos de guaran&iacute;, historia y coyuntura de Am&eacute;rica del Sur, en una escuela en Vinter, a 700 kil&oacute;metros al norte de Estocolmo.</span></p>
-                        <div class="clear"></div>
                     </div>      
                     <div class="col-lg-12">
                         <figure>
@@ -474,7 +464,6 @@
                         </figure>
                     </div>   
                     <div class="col-lg-12">
-                        <div class="clear"></div>
                         <p><span>Dicha publicaci&oacute;n se basaba en el testimonio de Malena Ashwell tambi&eacute;n presa, torturada y luego exiliada- esposa de un oficial de la Armada paraguaya, quien hab&iacute;a presenciado casualmente una escena terrible ocurrida en la residencia del teniente coronel Leopoldo Popol Perrier &ndash;tambi&eacute;n pederasta- en el barrio Sajonia: tres ni&ntilde;as de 8 y 9 a&ntilde;os yac&iacute;an tiradas en la arena del patio trasero, inertes y desnudas, sangrando en las &aacute;reas genitales. Los documentos que denunciaban estos cr&iacute;menes fueron desaparecidos por la polic&iacute;a, al igual que el director del &uacute;nico peri&oacute;dico que se atrever&iacute;a a publicarlos, Miguel &Aacute;ngel Soler.&nbsp;</span></p>
                         
                         <p><span>Carmen se ve profundamente afectada, realiza innumerables gestiones para lograr su aparici&oacute;n con vida, incluyendo un viaje a la Uni&oacute;n Sovi&eacute;tica. Pinta un retrato de su hermano y otros cuadros que reflejan su enorme angustia. Su impactante poema </span><em><span>Calabozo de Castigo </span></em><span>est&aacute; dedicado "A mi hermano. A todos mis hermanos y hermanas del mundo a&uacute;n oprimido".</span></p>

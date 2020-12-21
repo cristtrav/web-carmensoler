@@ -34,8 +34,10 @@
         </div>
     </div>
 </section>
+<hr class="container">
 <section class="obras-related">
     <div class="container">
+        <h3>Otros poemas del archivo</h3>
         <div class="row">
             <?php foreach ($related as $key => $item): ?>                
                 <div class="col-lg-4">

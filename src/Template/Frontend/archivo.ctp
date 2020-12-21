@@ -1,7 +1,6 @@
 <section class="portada-obras">
     <div class="container">
-        <h1>Archivo de Poemas</h1>
-        <h2>manuscritos y mecanografiados de Carmen Soler</h2>
+        <h1>Archivo de Poemas manuscritos y mecanografiados de Carmen Soler</h2>
     </div>
 </section>
 <?php $x = 0; ?>

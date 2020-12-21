@@ -1,6 +1,6 @@
 <section class="d-md-block d-sm-none d-none" id="video-portada">
     <div class="shield"></div>
-    <video src="<?=$this->url("/img/carmen-soler-portada-min.mp4")?>" autoplay preload controls="false" loop></video>
+    <video src="<?=$this->url("/img/carmen-soler-portada-min.mp4")?>" autoplay preload controls="false" loop id="banner"></video>
 </section>
 <section class="portada d-md-none d-block">
     <div class="texto_portada">

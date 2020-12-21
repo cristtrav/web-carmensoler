@@ -80,6 +80,12 @@ $(document).ready(function() {
 			}
 	    ]
 	});
+
+	try {
+		document.getElementById("banner").play();
+	} catch(e) {
+		console.log(e);
+	}
 });
 $("button#toggleMenu").click(function(event) {
 	let icon = $(this).children('.fas');
