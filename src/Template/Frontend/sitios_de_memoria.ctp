@@ -1,7 +1,11 @@
 <section class="portada-sitios">
     <div class="container">
-        <h1 class="tox">Sitios de Memoria Poética</h1>
-        <p>Estos 5 lugares ubicados en la ciudad de Asunci&oacute;n y se&ntilde;alados como <em>Sitios de memoria po&eacute;tica</em>, forman parte de la historia de resistencia y lucha contra la tiran&iacute;a comandada por Alfredo Stroessner en Paraguay durante 1954 y 1989. Y son referenciados en este archivo a partir de poemas de Carmen Soler.</p>
+        <div class="row">
+            <div class="col-12">                
+                <h1 class="tox">Sitios de Memoria Poética</h1>
+                <p>Estos 5 lugares ubicados en la ciudad de Asunci&oacute;n y se&ntilde;alados como <em>Sitios de memoria po&eacute;tica</em>, forman parte de la historia de resistencia y lucha contra la tiran&iacute;a comandada por Alfredo Stroessner en Paraguay durante 1954 y 1989. Y son referenciados en este archivo a partir de poemas de Carmen Soler.</p>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -99,9 +103,7 @@
                         <h2>
                             Río Paraguay
                         </h2>
-                        <p>
-                            Manzana histórica y cuna de cultura, así se le reconoce al territorio rodeado hoy por las calles Mcal. Estigarribia, Iturbe, Pdte. Franco y Yegros, que ubica al actual Colegio Nacional Asunción Escalada como parte del patrimonio edilicio, cultural e histórico de Asunción y de nuestro país.
-                        </p>            
+                        <p>Fluyendo de norte a sur, con casi toda su extensi&oacute;n navegable, el r&iacute;o Paraguay ha venido conteniendo y canalizando historias esenciales, como conducto de la vida econ&oacute;mica del pa&iacute;s, arteria trasversal de su naturaleza y mapa ancestral de nuestras huellas.</p>           
                         <a href="<?=$this->url("/sitios-de-memoria/rio-paraguay")?>" class="more">Leer más</a>
                     </div>
                 </div>
