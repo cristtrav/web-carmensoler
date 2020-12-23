@@ -24,7 +24,7 @@
 
             <p><em>&nbsp;</em>Ubic&aacute;ndonos en este turbulento inicio de d&eacute;cada, podemos afirmar que Carmen y Olga nos traen <em>viejas novedades</em>, escarbando en nuestras verg&uuml;enzas respecto a las ignominias no superadas, a cuestiones no resueltas a&uacute;n, y a la vez, desafiando la linealidad temporal para demostrar cu&aacute;nto futuro habit&oacute; en la vida de estas mujeres creadoras e irreverentes y cu&aacute;nto pasado habita en las nuestras. Articular hist&oacute;ricamente lo pasado significa adue&ntilde;arse de un recuerdo &ldquo;<em>como relumbra en el instante del peligro</em>&rdquo;, tal como afirmaba Walter Benjamin, el pasado es un hacer que sigue viviendo.</p>
 
-            <img src="<?=$this->url("/img/sitios/zaguan-nacional-ninhas.jpg")?>" alt="Colegio Nacional de Niñas">
+            <img src="<?=$this->url("/img/sitios/zaguan-nacional-ninhas.jpg")?>" alt="Colegio Nacional de Niñas" class="mt-3 mb-5">
 
             <p>&nbsp;En una carta de 1958, dirigida a Olga, nuestra poeta alega &ldquo;<em>nuestro tiempo no es el tiempo de la puntilla y el rococ&oacute;, sino el del alambre de p&uacute;a. Y yo quiero arte para este tiempo nuestro. Forzosamente tiene que ser un arte &lsquo;erizado&rsquo;. Nuestra obra tiene que sacudir, movilizar, obligar a pensar, hacer sentir</em>&rdquo;.</p>
 

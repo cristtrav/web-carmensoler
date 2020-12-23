@@ -121,7 +121,7 @@ class FrontendController extends AppController
 
     private function sortPoetry($collection)
     {
-        $itemCount = $collection->count();
+        $itemCount = $collection->count() - 1;
         $items = $collection->toArray();
         $colCount = ceil($itemCount / 6);
         $pageCount = ceil($colCount / 3);

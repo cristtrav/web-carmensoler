@@ -14,7 +14,7 @@
 
             <p>Luego del golpe del 4 de mayo de 1954, Rigoberto Caballero fue llamado de urgencia para reorganizar la acefal&iacute;a en el poder y bregar porque Tom&aacute;s Romero Pereira interine la presidencia hasta el llamado a elecciones para que, de manera institucional, Alfredo Stroessner se convierta en presidente del Paraguay. A&ntilde;os antes, Caballero ya hab&iacute;a tenido una relaci&oacute;n directa con Stroessner, cuando luego del intento de golpe contra Natalicio Gonz&aacute;lez, organiz&oacute; la fuga del futuro tirano escondi&eacute;ndolo en la valijera de un taxi para posibilitar su ida a Brasil.</p>
 
-            <img src="<?=$this->url("/img/sitios/busto-rigoberto-caballero.jpg")?>" alt="Busto de Rigoberto Caballero">
+            <img src="<?=$this->url("/img/sitios/busto-rigoberto-caballero.jpg")?>" alt="Busto de Rigoberto Caballero" class="mt-3 mb-5">
 
             <p>La vida pol&iacute;tica de Caballero se puede colocar en las ant&iacute;podas de las vidas del m&eacute;dico Agust&iacute;n Goiburu y la poeta Carmen Soler. Mientras Rigoberto fue ministro de tres presidentes colorados que se sucedieron en el cargo coincidiendo en ser depuestos por golpes de Estado, para luego ser uno de los grandes art&iacute;fices de la unificaci&oacute;n de la ANR en 1955, asumiendo el cargo de ministro sin cartera y diversas tareas como la de alojar a Juan Domingo Per&oacute;n durante unas semanas en su casa de Villarrica; el m&eacute;dico y la poeta defin&iacute;an su camino oponi&eacute;ndose con firmeza a la infamia.</p>
 

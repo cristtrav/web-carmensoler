@@ -33,7 +33,7 @@
 
             <p>El terrorismo de Estado intent&oacute; ahogar las ansias de libertad del pueblo paraguayo. Y en esa larga y espesa noche, el agua y la oscuridad tambi&eacute;n fueron aliados de luchadoras y luchadores que se movieron en el cauce de este r&iacute;o resistiendo y atacando al r&eacute;gimen que condenaba a sangre y fuego toda defensa de libertades y justicia social.</p>
 
-            <img src="<?=$this->url("/img/sitios/rio-paraguay-pic.jpg")?>" alt="Busto de Rigoberto Caballero">
+            <img src="<?=$this->url("/img/sitios/rio-paraguay-pic.jpg")?>" alt="Busto de Rigoberto Caballero" class="mt-3 mb-5">
 
             <p>El 27 de enero de 1977, Antonio, Alfredo y Julio fueron liberados, tras 19 a&ntilde;os de prisi&oacute;n. En su ficha policial, se informa: &ldquo;el prontuario y sus acompa&ntilde;antes manifestaron que entraron en la c&aacute;rcel por comunistas y que salen en libertad siendo comunistas&hellip;dicen que tienen un ideal y que seguir&aacute;n luchando por ese ideal sagrado&rdquo;.</p>
 

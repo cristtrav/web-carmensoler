@@ -30,10 +30,8 @@
 <section>
     <div class="container">
         <div class="d-flex flex-wrap justify-content-center">
-            <img class="col-md-6 col-12 p-0 d-block" src="<?=$this->url("/img/home-poemas/a-tu-lado-home.jpg")?>">
-            <img class="col-md-6 col-12 p-0 d-md-block d-none" src="<?=$this->url("/img/home-poemas/alas-ycadenas-home.jpg")?>">
+            <img class="col-md-6 col-12 p-0 d-block" src="<?=$this->url("/img/home-poemas/alas-ycadenas-home.jpg")?>">
             <img class="col-md-6 col-12 p-0 d-md-block d-none" src="<?=$this->url("/img/home-poemas/carta-carmen-home.jpg")?>">
-            <img class="col-md-6 col-12 p-0 d-md-block d-none" src="<?=$this->url("/img/home-poemas/noche-larga-home.jpg")?>">
         </div>
         <div class="text-center my-5">        
             <a href="<?=$this->url("/archivo/")?>" class="btn btn-default">ARCHIVO DE POEMAS</a>
@@ -151,7 +149,7 @@
         <div class="slick">
             <div class="item">
                 <figure>
-                    <img src="<?=$this->url("/img/noe.png")?>" alt="" class="">
+                    <img src="<?=$this->url("/img/team/noe.png")?>" alt="" class="">
                 </figure>    
                 <h2>Noelia Cuenca Santacruz</h2>
                 <p>
@@ -166,7 +164,7 @@
             </div>
             <div class="item">
                 <figure>
-                    <img src="<?=$this->url("/img/najeeb.png")?>" alt="" class="">
+                    <img src="<?=$this->url("/img/team/najeeb.png")?>" alt="" class="">
                 </figure>    
                 <h2>Najeeb Amado</h2>
                 <p>
@@ -178,7 +176,7 @@
             </div>
             <div class="item">
                 <figure>
-                    <img src="<?=$this->url("/img/noe.png")?>" alt="" class="">
+                    <img src="<?=$this->url("/img/team/marina.png")?>" alt="" class="">
                 </figure>    
                 <h2>Marina Gauto</h2>
                 <p>
@@ -190,7 +188,7 @@
             </div>
             <div class="item">
                 <figure>
-                    <img src="<?=$this->url("/img/najeeb.png")?>" alt="" class="">
+                    <img src="<?=$this->url("/img/team/rodol.png")?>" alt="" class="">
                 </figure>    
                 <h2>Rodolfo Rojas</h2>
                 <p>
@@ -202,7 +200,7 @@
             </div>
             <div class="item">
                 <figure>
-                    <img src="<?=$this->url("/img/noe.png")?>" alt="" class="">
+                    <img src="<?=$this->url("/img/team/marthu.png")?>" alt="" class="">
                 </figure>    
                 <h2>Marthu Miranda</h2>
                 <p>
@@ -214,7 +212,7 @@
             </div>
             <div class="item">
                 <figure>
-                    <img src="<?=$this->url("/img/najeeb.png")?>" alt="" class="">
+                    <img src="<?=$this->url("/img/team/diego.png")?>" alt="" class="">
                 </figure>    
                 <h2>Diego Segovia</h2>
                 <p>
@@ -226,7 +224,7 @@
             </div>
             <div class="item">
                 <figure>
-                    <img src="<?=$this->url("/img/najeeb.png")?>" alt="" class="">
+                    <img src="<?=$this->url("/img/team/pedro.png")?>" alt="" class="">
                 </figure>    
                 <h2>Pedro Pérez</h2>
                 <p>
@@ -240,6 +238,10 @@
         <div class="extra text-center">
             <p>Agradecimientos al Partido Comunista Paraguayo por facilitar los documentos para la investigaci&oacute;n y publicaci&oacute;n del archivo. A la colaboraci&oacute;n de Federico Alberto Ovejero, Marcelo Martinessi, Blas Br&iacute;tez, Mat&iacute;as Alonso, Rogelio Goiburu, Rosa Palau, Cecilia Ib&aacute;&ntilde;ez, Mercedes Carreras, Miel y Nuez Amado, Rodrigo Cuenca, Ana Romero, F&aacute;tima Barreto. Y al apoyo de los nietos de Carmen Soler: Paula, Marina y Daniel Rosenfeld.</p>
             <p>Dedicado a Luis Casabianca y Matena Aponte Soler.</p>
+            <p class="mt-4 mb-n2">
+                <img src="<?=$this->url("/img/copyleft.png")?>" style="width: 55px; padding:  0 5px;">
+                <img src="<?=$this->url("/img/non-commercial.png")?>" style="width: 55px; padding:  0 5px;">
+            </p>
         </div>
     </div>
 </section>

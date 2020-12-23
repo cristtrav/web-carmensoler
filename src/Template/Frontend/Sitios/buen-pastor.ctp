@@ -18,7 +18,7 @@
 
             <p>Precisamente, derivada de aquella gesta, la tarea que asumi&oacute; la poeta fue la asistencia a los presos pol&iacute;ticos, entre ellos su hermano Miguel &Aacute;ngel. Una audaz imagen rescatada en el relato de su propia protagonista, la &uacute;nica hija de Carmen Soler, Mar&iacute;a Eugenia Aponte, es la que retrata a su madre entrando y saliendo de la c&aacute;rcel en donde estaba el hermano, escondiendo cartas de los presos en los pa&ntilde;ales de la entonces peque&ntilde;a <em>Matena</em>, en el marco de los esfuerzos por la liberaci&oacute;n de los sublevados.</p>
 
-            <img src="<?=$this->url("/img/sitios/buen-pastor-1.jpg")?>" alt="Buen Pastor">
+            <img src="<?=$this->url("/img/sitios/buen-pastor-1.jpg")?>" alt="Buen Pastor" class="mt-3 mb-5">
 
             <p>Ya dentro de las filas del Partido Comunista Paraguayo, en julio de 1955 es cuando se conectan directamente la historia de esta c&aacute;rcel de mujeres y la de Carmen Soler. Aqu&iacute; sufrir&iacute;a su primer arresto, tal como registra su ficha policial, acusada por haber participado de una campa&ntilde;a internacional de firmas por la paz impulsada por el llamamiento de Estocolmo contra las armas nucleares lanzadas por el gobierno de Estados Unidos, y por escribir &ldquo;<em>poes&iacute;a de fondo comunista</em>&rdquo;.</p>
 

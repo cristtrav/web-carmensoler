@@ -8,7 +8,7 @@
             </div>
             <div class="col-lg-6 d-flex align-items-end flex-wrap">
                 <div>                    
-                    <h1 class="tox">La Asunción clandestina de Carmen Soler</h1>
+                    <h1 class="tox mb-5">La Asunción clandestina de Carmen Soler</h1>
                     <p>
                         Carmen Soler fue una poeta paraguaya nacida en 1924 y fallecida en el exilio, en 1985. 
                     </p>            

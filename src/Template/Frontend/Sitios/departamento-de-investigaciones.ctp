@@ -29,7 +29,7 @@
 
             <p>A estos presos, se sumar&iacute;an otros del Plan C&oacute;ndor, como el caso del abogado y militante comunista Fausto Carrillo. Tra&iacute;do en agosto de aquel a&ntilde;o desde el centro de tortura &ldquo;La Escuelita&rdquo; de la fronteriza Formosa, asesinado y desaparecido en Investigaciones. Su esposa Mar&iacute;a Felicitas y su beb&eacute; de 6 meses, son trasladadas a la c&aacute;rcel de Emboscada, recobrando su libertad despu&eacute;s de un a&ntilde;o.</p>
 
-            <img src="<?=$this->url("/img/sitios/investigaciones-1.jpg")?>" alt="Departamento de Investigaciones">
+            <img src="<?=$this->url("/img/sitios/investigaciones-1.jpg")?>" alt="Departamento de Investigaciones" class="mt-3 mb-5">
 
             <p>El coraje y la convicci&oacute;n fueron un sello distintivito de aquella generaci&oacute;n de militantes revolucionarios y luchadores antidictatoriales que se opusieron al stronismo.</p>
 
