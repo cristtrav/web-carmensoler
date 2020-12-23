@@ -10,40 +10,40 @@
 	    }
 	}
 	section.obras-related{
-	    figure.poem{
-	    	display: flex;
-	    	align-items: center;
-	    	img{
-	    		width: 40%;
-	    	}
-	        figcaption{
-	        	position: initial;
-	        	opacity: 1;
-	    		width: 60%;
-	    		background: none;
-	    		color: #000;
-	    		div{
-	    			text-align: left;
-	    			max-width: 100%;
-	    			width: 100%;
-	    			padding: 0 30px;
+	    // figure.poem{
+	    // 	display: flex;
+	    // 	align-items: center;
+	    // 	img{
+	    // 		width: 40%;
+	    // 	}
+	    //     figcaption{
+	    //     	position: initial;
+	    //     	opacity: 1;
+	    // 		width: 60%;
+	    // 		background: none;
+	    // 		color: #000;
+	    // 		div{
+	    // 			text-align: left;
+	    // 			max-width: 100%;
+	    // 			width: 100%;
+	    // 			padding: 0 30px;
 
-	    		}
-	            h2{
-	            	font-family: "Montserrat";
-	                font-size: 24px;
-	                margin-bottom: 1em;
-	            }
-	            a.btn{
-			        background-color: $rojo;
-			        color: white;
-			        padding: 0.7em 2em;
-			        &:hover {
-			            background-color: $gray;
-			        }
-	            }
-	        }
-	    }
+	    // 		}
+	    //         h2{
+	    //         	font-family: "Montserrat";
+	    //             font-size: 24px;
+	    //             margin-bottom: 1em;
+	    //         }
+	    //         a.btn{
+			  //       background-color: $rojo;
+			  //       color: white;
+			  //       padding: 0.7em 2em;
+			  //       &:hover {
+			  //           background-color: $gray;
+			  //       }
+	    //         }
+	    //     }
+	    // }
 	}
 }
 @media screen and (max-width: 767px) {
@@ -107,37 +107,37 @@
 				}
 			}
 		}
-		section.previews{
-			div.slider{
-				div.slider-item{
-					figure{
-						figcaption{
-							position: initial;
-							opacity: 1 !important;
-							height: auto;
-							background: $rojo;
-							top: unset;
-							bottom: 0;
-							display: block;
-							padding: 20px;
-							div{
-								width: 100%;
-								max-width: 100%;
-								h2{								
-									font-size: 18px;
-									margin-bottom: 0.7em;
-									font-family: "Montserrat";
-								}
-								a.btn{									
-								    padding: 0.7em;
-								    display: block;
-								}
-							}
-						}
-					}
-				}
-			}
-		}
+		// section.previews{
+		// 	div.slider{
+		// 		div.slider-item{
+		// 			figure{
+		// 				figcaption{
+		// 					position: initial;
+		// 					opacity: 1 !important;
+		// 					height: auto;
+		// 					background: $rojo;
+		// 					top: unset;
+		// 					bottom: 0;
+		// 					display: block;
+		// 					padding: 20px;
+		// 					div{
+		// 						width: 100%;
+		// 						max-width: 100%;
+		// 						h2{								
+		// 							font-size: 18px;
+		// 							margin-bottom: 0.7em;
+		// 							font-family: "Montserrat";
+		// 						}
+		// 						a.btn{									
+		// 						    padding: 0.7em;
+		// 						    display: block;
+		// 						}
+		// 					}
+		// 				}
+		// 			}
+		// 		}
+		// 	}
+		// }
 		section.quienfue{
 			div.texto{
 				margin-bottom: 50px;
@@ -219,31 +219,31 @@
 			}
 		}
 		section.obras-detail{
-			figure.poem{				
-				figcaption{
-					position: initial;
-					opacity: 1 !important;
-					height: auto;
-					background: $rojo;
-					top: unset;
-					bottom: 0;
-					display: block;
-					padding: 20px;
-					div{
-						width: 100%;
-						max-width: 100%;
-						h2{								
-							font-size: 18px;
-							margin-bottom: 0.7em;
-							font-family: "Montserrat";
-						}
-						a.btn{									
-						    padding: 0.7em;
-						    display: block;
-						}
-					}
-				}
-			}
+			// figure.poem{				
+			// 	figcaption{
+			// 		position: initial;
+			// 		opacity: 1 !important;
+			// 		height: auto;
+			// 		background: $rojo;
+			// 		top: unset;
+			// 		bottom: 0;
+			// 		display: block;
+			// 		padding: 20px;
+			// 		div{
+			// 			width: 100%;
+			// 			max-width: 100%;
+			// 			h2{								
+			// 				font-size: 18px;
+			// 				margin-bottom: 0.7em;
+			// 				font-family: "Montserrat";
+			// 			}
+			// 			a.btn{									
+			// 			    padding: 0.7em;
+			// 			    display: block;
+			// 			}
+			// 		}
+			// 	}
+			// }
 		}
 	}
 }
@@ -351,31 +351,31 @@
 			}
 		}
 		section.obras-related{
-		    figure.poem{
-		    	flex-wrap: wrap;
-		    	height: auto;
-		    	img{
-		    		width: 100%;
-		    	}
-		        figcaption{
-		    		width: 100%;
-		        	margin: 15px 0 30px;
-		    		div{
-		    			text-align: center;
-		    			max-width: 100%;
-		    			width: 100%;
-		    			padding: 0 30px;
+		    // figure.poem{
+		    // 	flex-wrap: wrap;
+		    // 	height: auto;
+		    // 	img{
+		    // 		width: 100%;
+		    // 	}
+		    //     figcaption{
+		    // 		width: 100%;
+		    //     	margin: 15px 0 30px;
+		    // 		div{
+		    // 			text-align: center;
+		    // 			max-width: 100%;
+		    // 			width: 100%;
+		    // 			padding: 0 30px;
 
-		    		}
-		            h2{
-		                font-size: 20px;
-		                font-weight: 900;
-		            }
-		            a.btn{
-		            	display: block;
-		            }
-		        }
-		    }
+		    // 		}
+		    //         h2{
+		    //             font-size: 20px;
+		    //             font-weight: 900;
+		    //         }
+		    //         a.btn{
+		    //         	display: block;
+		    //         }
+		    //     }
+		    // }
 		}
 	}
 	ul.slick-dots{
