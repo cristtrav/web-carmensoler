@@ -1,11 +1,13 @@
 <section class="d-md-block d-sm-none d-none" id="video-portada">
-    <div class="shield"></div>
-    <video src="<?=$this->url("/img/carmen-soler-portada-min.mp4")?>" autoplay preload controls="false" loop id="banner"></video>
+    <a href="https://youtu.be/8yz6TntNt-A" target="_blank">        
+        <div class="shield"></div>
+        <video src="<?=$this->url("/img/carmen-soler-portada-min.mp4")?>" autoplay preload controls="false" loop id="banner"></video>
+    </a>
 </section>
 <section class="portada d-md-none d-block">
     <div class="texto_portada">
         <h1>La Asunción Clandestina<br>de Carmen Soler</h1>
-        <a href="<?=$this->url("/archivo")?>" class="btn btn-default">ARCHIVO DE POEMAS</a>
+        <a href="https://youtu.be/8yz6TntNt-A" target="_blank" class="btn btn-default d-inline-flex align-items-center justify-content-center"><i class="fab fa-youtube" style="font-size: 150%; margin-right: 15px"></i> VER EL CORTO</a>
     </div>
 </section>
 
@@ -231,7 +233,7 @@
                     Fotografía
                 </p>
                 <p>
-                   <a href="mailto:pedrogabperez@gmail.com">diego.vialau@gmail.com</a> 
+                   <a href="mailto:pedrogabperez@gmail.com">pedrogabperez@gmail.com</a> 
                 </p>
             </div>
         </div>

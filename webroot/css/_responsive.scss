@@ -77,7 +77,8 @@
 		}
 	}
 	main{
-		section.portada{
+		section.portada{			
+        	background-image: url(../img/bg-inicio.jpg);
 			&.vida{
 			}
 			div.texto_portada{				

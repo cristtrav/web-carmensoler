@@ -173,7 +173,7 @@
         </figure>
         <div class="text-center py-md-5 py-3 my-3 my-md-5">
             <p class="text-center"><em>Descarga aquí el ensayo completo sobre la obra de Carmen Soler:</em></p>
-            <a href="<?=$this->url("/files/Ensayo. La Asunción clandestina de Carmen Soler. Por Noelia Cuenca_compressed.pdf")?>" download class="btn btn-default">DESCARGAR PDF</a>
+            <a href="<?=$this->url("/files/Ensayo. La Asunción clandestina de Carmen Soler. Por Noelia Cuenca.pdf")?>" download class="btn btn-default">DESCARGAR PDF</a>
         </div>
     </div>
 </section>
