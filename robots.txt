@@ -1,0 +1,7 @@
+User-agent: Googlebot
+Allow: /*
+crawl-delay: 3
+
+User-agent:*
+Allow:/*
+Sitemap: https://carmensolerpy.com/sitemap.xml

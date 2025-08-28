@@ -223,7 +223,7 @@
                     <div class="col-lg-12">
                         <figure>
                             <img src="<?=$this->url("/img/chrono/1958-bsas-en-el-exilio-con-matena.jpg")?>" alt="Carmen Soler">
-                            <figcaption>Buenos Aires, Argentina. Carmen (der) tomando mate en una plaza bonaerense con su hermano Miguel Ángel, su esposa e hijos. Fotog. s. f. del archivo de Matena.</figcaption>
+                            <figcaption>1958, en Buenos Aires, Argentina. En el exilio, Carmen y su hija Matena. Fotog. del archivo de Luis Casabianca.</figcaption>
                         </figure>
                     </div>      
                 </div>
@@ -365,7 +365,7 @@
                     <div class="col-lg-6">
                         <figure>
                             <img src="<?=$this->url("/img/chrono/carmen-plaza-congreso-bsas-min.jpg")?>" alt="Carmen Soler">
-                            <figcaption>1968, agosto, Buenos Aires, Arg.  Con Luis Casabianca. Fotog. del archivo de Matena.</figcaption>
+                            <figcaption>Buenos Aires, Argentina. Carmen en Plaza Congreso. Fotog. del archivo de Matena Aponte, extraída del perfil de Facebook Carmen Soler.</figcaption>
                         </figure>
                     </div>   
                 </div>                
@@ -404,7 +404,7 @@
                     <div class="col-lg-6">
                         <figure>
                             <img src="<?=$this->url("/img/chrono/chile-73-carmen-soler-poema.jpg")?>" alt="Carmen Soler">
-                            <figcaption>1965, Buenos Aires, Diario Crónica. Carmen acompaña las denuncias de Matena, tras las brutales torturas en Paraguay (Foto del perfil de FB Carmen Soler)</figcaption>
+                            <figcaption>Mecanografiado de Carmen Soler. Poema escrito durante su exilio en Santiago de Chile. Fue publicado en 1986 de forma póstuma en su libro En la Tempestad.</figcaption>
                         </figure>
                     </div>   
                 </div>
@@ -416,7 +416,7 @@
                     <div class="col-lg-6">
                         <figure>
                             <img src="<?=$this->url("/img/chrono/carmen-soler-luiscasabianca-estocolmo-1974.jpg")?>" alt="Carmen Soler">
-                            <figcaption>1974, 3 de enero, Estocolmo, Suecia. Con Luis en el exilio. Fotog. inédita del archivo de Casabianca.</figcaption>
+                            <figcaption>1975, en Jokkmokk, provincia de Laponia, Suecia. Carmen (der) y Luis (izq) con estudiantes universitarios. Fotog. del archivo de Luis Casabianca.</figcaption>
                         </figure>
                     </div>   
                 </div>   
@@ -428,7 +428,7 @@
                     <div class="col-lg-6">
                         <figure>
                             <img src="<?=$this->url("/img/chrono/carmen-soler-casabianca-estocolmo-1974.jpg")?>" alt="Carmen Soler">
-                            <figcaption>1974, 3 de enero, Estocolmo, Suecia. Con Luis en el exilio. Fotog. inédita del archivo de Casabianca.</figcaption>
+                            <figcaption>1974, Estocolmo, Suecia. Con Luis en el exilio. Fotog. inédita del archivo de Casabianca.</figcaption>
                         </figure>
                     </div>   
                 </div>
@@ -464,7 +464,7 @@
                         </figure>
                     </div>   
                     <div class="col-lg-12">
-                        <p><span>Dicha publicaci&oacute;n se basaba en el testimonio de Malena Ashwell tambi&eacute;n presa, torturada y luego exiliada- esposa de un oficial de la Armada paraguaya, quien hab&iacute;a presenciado casualmente una escena terrible ocurrida en la residencia del teniente coronel Leopoldo Popol Perrier &ndash;tambi&eacute;n pederasta- en el barrio Sajonia: tres ni&ntilde;as de 8 y 9 a&ntilde;os yac&iacute;an tiradas en la arena del patio trasero, inertes y desnudas, sangrando en las &aacute;reas genitales. Los documentos que denunciaban estos cr&iacute;menes fueron desaparecidos por la polic&iacute;a, al igual que el director del &uacute;nico peri&oacute;dico que se atrever&iacute;a a publicarlos, Miguel &Aacute;ngel Soler.&nbsp;</span></p>
+                        <p><span>Dicha publicaci&oacute;n se basaba en el testimonio de Malena Ashwell tambi&eacute;n presa, torturada y luego exiliada, esposa de un oficial de la Armada paraguaya, quien hab&iacute;a presenciado casualmente una escena terrible ocurrida en la residencia del teniente coronel Leopoldo Popol Perrier &ndash;tambi&eacute;n pederasta- en el barrio Sajonia: tres ni&ntilde;as de 8 y 9 a&ntilde;os yac&iacute;an tiradas en la arena del patio trasero, inertes y desnudas, sangrando en las &aacute;reas genitales. Los documentos que denunciaban estos cr&iacute;menes fueron desaparecidos por la polic&iacute;a, al igual que el director del &uacute;nico peri&oacute;dico que se atrever&iacute;a a publicarlos, Miguel &Aacute;ngel Soler.&nbsp;</span></p>
                         
                         <p><span>Carmen se ve profundamente afectada, realiza innumerables gestiones para lograr su aparici&oacute;n con vida, incluyendo un viaje a la Uni&oacute;n Sovi&eacute;tica. Pinta un retrato de su hermano y otros cuadros que reflejan su enorme angustia. Su impactante poema </span><em><span>Calabozo de Castigo </span></em><span>est&aacute; dedicado "A mi hermano. A todos mis hermanos y hermanas del mundo a&uacute;n oprimido".</span></p>
                         
@@ -517,7 +517,7 @@
                 </div>
                 <div class="milestone row align-items-center justify-content-between flex-row-reverse">
                     <div class="col-lg-5">
-                       <p><span>Sabiendo que tiene poco tiempo, </span><em><span>Mamacha </span></em><span>comienza a ordenar sus poemas, escribe, corrige y selecciona. Prepara su libro </span><em><span>En la Tempestad</span></em><span>, que ser&iacute;a publicado de forma p&oacute;stuma en 1986. Posteriormente ser&iacute;an publicadas dos compilaciones seleccionadas por su hija </span><em><span>Matena</span></em><span>: </span><em><span>La alondra herida</span></em><span>, en 1995 y </span><em><span>Antolog&iacute;a po&eacute;tica</span></em><span>, en el 2015. Adem&aacute;s de </span><em><span>Poes&iacute;as reunidas</span></em><span>, una selecci&oacute;n trabajada por Miguel &Aacute;ngel Fern&aacute;ndez y publicada por la editorial Servilibro, en el 2011.</span></p>
+                       <p><span>Sabiendo que tiene poco tiempo, </span><em><span>Mamacha </span></em><span>comienza a ordenar sus poemas, escribe, corrige y selecciona. Prepara su libro </span><em><span>En la Tempestad</span></em><span>, que ser&iacute;a publicado de forma p&oacute;stuma en 1986. Posteriormente ser&iacute;an publicadas dos compilaciones seleccionadas por su hija </span><em><span>Matena</span></em><span>: </span><em><span>La alondra herida</span></em><span>, en 1995 y </span><em><span>Antolog&iacute;a po&eacute;tica</span></em><span>, en el 2016. Adem&aacute;s de </span><em><span>Poes&iacute;as reunidas</span></em><span>, una selecci&oacute;n trabajada por Miguel &Aacute;ngel Fern&aacute;ndez y publicada por la editorial Servilibro, en el 2011.</span></p>
                     </div>   
                     <div class="col-lg-6">
                         <figure>

@@ -1,7 +1,9 @@
 <section class="d-md-block d-sm-none d-none" id="video-portada">
     <a href="https://youtu.be/8yz6TntNt-A" target="_blank">        
         <div class="shield"></div>
-        <video src="<?=$this->url("/img/carmen-soler-portada-min.mp4")?>" autoplay preload controls="false" loop id="banner"></video>
+        <video autoplay muted loop id="banner">
+	<source src="<?=$this->url("/img/carmen-soler-portada-min.mp4")?>" type="video/mp4">
+	</video>
     </a>
 </section>
 <section class="portada d-md-none d-block">
@@ -238,7 +240,7 @@
             </div>
         </div>
         <div class="extra text-center">
-            <p>Agradecimientos al Partido Comunista Paraguayo por facilitar los documentos para la investigaci&oacute;n y publicaci&oacute;n del archivo. A la colaboraci&oacute;n de Federico Alberto Ovejero, Marcelo Martinessi, Blas Br&iacute;tez, Mat&iacute;as Alonso, Rogelio Goiburu, Rosa Palau, Cecilia Ib&aacute;&ntilde;ez, Mercedes Carreras, Miel y Nuez Amado, Rodrigo Cuenca, Ana Romero, F&aacute;tima Barreto. Y al apoyo de los nietos de Carmen Soler: Paula, Marina y Daniel Rosenfeld.</p>
+            <p>Agradecimientos al Partido Comunista Paraguayo por facilitar los documentos para la investigaci&oacute;n y publicaci&oacute;n del archivo. A la colaboraci&oacute;n de Federico Alberto Ovejero, Marcelo Martinessi, Blas Br&iacute;tez, Mat&iacute;as Alonso, Juan Heilborn, Diana Dur&aacute;n, Rogelio Goiburu, Rosa Palau, Cecilia Ib&aacute;&ntilde;ez, Mercedes Carreras, Miel y Nuez Amado, Rodrigo Cuenca, Ana Romero, F&aacute;tima Barreto. Y al apoyo de los nietos de Carmen Soler: Paula, Marina y Daniel Rosenfeld.</p>
             <p>Dedicado a Luis Casabianca y Matena Aponte Soler.</p>
             <p class="mt-4 mb-n2">
                 <img src="<?=$this->url("/img/copyleft.png")?>" style="width: 55px; padding:  0 5px;">
@@ -247,3 +249,8 @@
         </div>
     </div>
 </section>
+
+
+<script>
+    document.getElementById('banner').play();
+</script>

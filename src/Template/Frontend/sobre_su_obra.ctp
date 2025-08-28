@@ -35,7 +35,7 @@
         <div class="row justify-content-center my-3">
             <div class="col-12">
                 <p>Este archivo contiene poemas que en Paraguay fueron prohibidos. Est&aacute; compuesto por 59 mecanografiados originales y manuscritos que se exponen en este formato por primera vez. Estos contienen poemas de su autor&iacute;a, la traducci&oacute;n al castellano de un poema de Nazim Hikmet fechado en 1954, y una carta escrita por la poeta en 1968 antes de partir a su &uacute;ltimo exilio. Adem&aacute;s de 66 fotograf&iacute;as, de las cuales 30 son in&eacute;ditas.</p>
-                <p>&nbsp;El poema <em>A tu lado</em> tambi&eacute;n es in&eacute;dito y se publica por primera vez en este sitio. Los dem&aacute;s fueron impresos en tres poemarios y dos antolog&iacute;as de su obra. Las primeras dos publicaciones fueron en Uruguay y Argentina. Reci&eacute;n la tercera fue lanzada en su pa&iacute;s en 1995, diez a&ntilde;os despu&eacute;s de su muerte.</p>
+                <p>El poema <em>A tu lado</em> tambi&eacute;n es in&eacute;dito y se publica por primera vez en este sitio. Los dem&aacute;s fueron impresos en tres poemarios y dos antolog&iacute;as de su obra. Las primeras dos publicaciones fueron en Uruguay y Argentina. Reci&eacute;n la tercera fue lanzada en su pa&iacute;s en 1995, diez a&ntilde;os despu&eacute;s de su muerte.</p>
             </div>  
         </div>
         <div class="row justify-content-end my-5">
@@ -172,8 +172,8 @@
             <img src="<?=$this->url("/img/sobre-su-obra/76-78-escribiendo-durante-su-exilio-estocolmo-suecia.jpg")?>" alt="" class="col-md-7">
         </figure>
         <div class="text-center py-md-5 py-3 my-3 my-md-5">
-            <p class="text-center"><em>Descarga aquí el ensayo completo sobre la obra de Carmen Soler:</em></p>
-            <a href="<?=$this->url("/files/Ensayo. La Asunción clandestina de Carmen Soler. Por Noelia Cuenca.pdf")?>" download class="btn btn-default">DESCARGAR PDF</a>
+            <p class="text-center"><em>Para seguir leyendo, descarga aquí el ensayo completo sobre la obra de Carmen Soler:</em></p>
+            <a href="<?=$this->url("/files/La Asunción clandestina de Carmen Soler. Por Noelia Cuenca. Ensayo.pdf")?>" download class="btn btn-default">DESCARGAR PDF</a>
         </div>
     </div>
 </section>
