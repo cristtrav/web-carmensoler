@@ -18,12 +18,7 @@
 
 # Cache & Sessions
 /tmp/*
-!/tmp/cache
-!/tmp/cache/models
-!/tmp/cache/persistent
-!/tmp/cache/views
-!/tmp/sessions
-!/tmp/tests
+!/tmp/.gitignore
 
 # Cobertura de tests
 /coverage/
