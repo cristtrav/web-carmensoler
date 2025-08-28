@@ -80,7 +80,7 @@ Router::scope('/', function (RouteBuilder $routes) {
 });
 Router::prefix('admin', function ($routes) {
     $routes->connect('/', ['controller' => 'Users', 'action' => 'index']);
-    $routes->extensions(['json', 'xml']);
+    $routes->setExtensions(['json', 'xml']);
     // All routes here will be prefixed with `/admin`
     // And have the prefix => admin route element added.
     $routes->fallbacks('DashedRoute');
@@ -90,4 +90,3 @@ Router::prefix('admin', function ($routes) {
  * Load all plugin routes. See the Plugin documentation on
  * how to customize the loading of plugin routes.
  */
-Plugin::routes();

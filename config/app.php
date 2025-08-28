@@ -9,7 +9,7 @@ return [
      * Development Mode:
      * true: Errors and warnings shown.
      */
-    //'debug' => filter_var(env('DEBUG', true), FILTER_VALIDATE_BOOLEAN),
+    /*'debug' => filter_var(env('DEBUG', true), FILTER_VALIDATE_BOOLEAN),*/
 
     /**
      * Configure basic information about the application.
@@ -229,8 +229,8 @@ return [
              * the following line and set the port accordingly
              */
             //'port' => 'non_standard_port_number',
-            'username' => 'carmenso_carmenso',
-            'password' => 'KcDiRj(G2g4l',
+            'username' => 'toor',
+            'password' => '1qa2ws3ed',
             'database' => 'carmenso_website',
             'encoding' => 'utf8',
             'timezone' => 'UTC',
