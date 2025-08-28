@@ -1,40 +1,53 @@
-# CakePHP specific files #
-##########################
-/config/app.php
-/config/.env
-/logs/*
-/tmp/*
-/vendor/*
+# =====================================
+# CakePHP 3, 4 y 5 - .gitignore
+# =====================================
 
-# OS generated files #
-######################
+# Dependencias de Composer
+/vendor/
+/composer.lock
+
+# Configuración sensible
+/config/app_local.php     # Usado en CakePHP 3 y 4
+/config/.env              # Usado en CakePHP 4 y 5
+/config/.env.local        # Usado en CakePHP 4 y 5
+/config/.env.*.local
+
+# Logs
+/logs/*
+!/logs/empty
+
+# Cache & Sessions
+/tmp/*
+!/tmp/cache
+!/tmp/cache/models
+!/tmp/cache/persistent
+!/tmp/cache/views
+!/tmp/sessions
+!/tmp/tests
+
+# Cobertura de tests
+/coverage/
+
+# PHPUnit
+/phpunit.xml
+/phpunit.xml.dist
+
+# Archivos de IDE/Editor
+.idea/
+.vscode/
+*.swp
+*~
+*.sublime-workspace
+*.sublime-project
+
+# Archivos del sistema operativo
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-Icon?
-ehthumbs.db
 Thumbs.db
 
-# Tool specific files #
-#######################
-# vim
-*~
-*.swp
-*.swo
-# sublime text & textmate
-*.sublime-*
-*.stTheme.cache
-*.tmlanguage.cache
-*.tmPreferences.cache
-# Eclipse
-.settings/*
-# JetBrains, aka PHPStorm, IntelliJ IDEA
-.idea/*
-# NetBeans
-nbproject/*
-# Visual Studio Code
-.vscode
-# Sass preprocessor
-.sass-cache/
+# Node.js (si se usan assets modernos)
+/node_modules/
+/package-lock.json
+/yarn.lock
+
+# Docker (opcional, si se usa)
+docker-compose.override.yml
