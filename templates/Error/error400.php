@@ -2,13 +2,13 @@
 use Cake\Core\Configure;
 use Cake\Error\Debugger;
 
-$this->layout = 'error';
+$this->setLayout('error');
 
 if (Configure::read('debug')) :
-    $this->layout = 'dev_error';
+    $this->setLayout('dev_error');
 
     $this->assign('title', $message);
-    $this->assign('templateName', 'error400.ctp');
+    $this->assign('templateName', 'error400.php');
 
     $this->start('file');
 ?>
@@ -30,7 +30,7 @@ endif;
 
 $this->end();
 endif;
-$this->layout = 'frontend';
+$this->setLayout('frontend');
 ?>
 <section id="error">
     <div class="container w-100">

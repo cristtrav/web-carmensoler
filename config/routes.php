@@ -18,75 +18,35 @@
  * @license       https://opensource.org/licenses/mit-license.php MIT License
  */
 
-use Cake\Core\Plugin;
-use Cake\Routing\RouteBuilder;
-use Cake\Routing\Router;
 use Cake\Routing\Route\DashedRoute;
+use Cake\Routing\RouteBuilder;
 
-/**
- * The default class to use for all routes
- *
- * The following route classes are supplied with CakePHP and are appropriate
- * to set as the default:
- *
- * - Route
- * - InflectedRoute
- * - DashedRoute
- *
- * If no call is made to `Router::defaultRouteClass()`, the class used is
- * `Route` (`Cake\Routing\Route\Route`)
- *
- * Note that `Route` does not do any inflections on URLs which will result in
- * inconsistently cased URLs when used with `:plugin`, `:controller` and
- * `:action` markers.
- *
- */
-Router::defaultRouteClass(DashedRoute::class);
-
-Router::scope('/', function (RouteBuilder $routes) {
-    /**
-     * Here, we are connecting '/' (base path) to a controller called 'Pages',
-     * its action called 'display', and we pass a param to select the view file
-     * to use (in this case, src/Template/Pages/home.ctp)...
-     */
-    $routes->connect('/', ['controller' => 'Frontend', 'action' => 'index']);
-    $routes->connect('/:action', ['controller' => 'Frontend']);
-    $routes->connect('/:action/', ['controller' => 'Frontend']);
-    $routes->connect('/:action/:slug', ['controller' => 'Frontend'])->setPass(['slug']);
-    // $routes->connect('/:page', ['controller' => 'Frontend', 'action' => 'pages'])->setPass(['page']);
-
-    /**
-     * ...and connect the rest of 'Pages' controller's URLs.
-     */
-    // $routes->connect('/pages/*', ['controller' => 'Pages', 'action' => 'display']);
-
-    /**
-     * Connect catchall routes for all controllers.
+return function (RouteBuilder $routes): void {
+    /*
+     * The default class to use for all routes
      *
-     * Using the argument `DashedRoute`, the `fallbacks` method is a shortcut for
-     *    `$routes->connect('/:controller', ['action' => 'index'], ['routeClass' => 'DashedRoute']);`
-     *    `$routes->connect('/:controller/:action/*', [], ['routeClass' => 'DashedRoute']);`
-     *
-     * Any route class can be used with this method, such as:
-     * - DashedRoute
-     * - InflectedRoute
-     * - Route
-     * - Or your own route class
-     *
-     * You can remove these routes once you've connected the
-     * routes you want in your application.
+     * DashedRoute inflects the dashed URL segments to the camelBacked action
+     * names (e.g. /sobre-su-obra -> FrontendController::sobreSuObra()).
      */
-    $routes->fallbacks(DashedRoute::class);
-});
-Router::prefix('admin', function ($routes) {
-    $routes->connect('/', ['controller' => 'Users', 'action' => 'index']);
-    $routes->setExtensions(['json', 'xml']);
-    // All routes here will be prefixed with `/admin`
-    // And have the prefix => admin route element added.
-    $routes->fallbacks('DashedRoute');
-});
+    $routes->setRouteClass(DashedRoute::class);
 
-/**
- * Load all plugin routes. See the Plugin documentation on
- * how to customize the loading of plugin routes.
- */
+    $routes->scope('/', function (RouteBuilder $builder): void {
+        $builder->connect('/', ['controller' => 'Frontend', 'action' => 'index']);
+        $builder->connect('/{action}', ['controller' => 'Frontend']);
+        $builder->connect('/{action}/', ['controller' => 'Frontend']);
+        $builder->connect('/{action}/{slug}', ['controller' => 'Frontend'])->setPass(['slug']);
+        // $builder->connect('/{page}', ['controller' => 'Frontend', 'action' => 'pages'])->setPass(['page']);
+
+        // $builder->connect('/pages/*', ['controller' => 'Pages', 'action' => 'display']);
+
+        $builder->fallbacks(DashedRoute::class);
+    });
+
+    $routes->prefix('Admin', function (RouteBuilder $builder): void {
+        $builder->connect('/', ['controller' => 'Users', 'action' => 'index']);
+        $builder->setExtensions(['json', 'xml']);
+        // All routes here will be prefixed with `/admin`
+        // And have the prefix => Admin route element added.
+        $builder->fallbacks(DashedRoute::class);
+    });
+};

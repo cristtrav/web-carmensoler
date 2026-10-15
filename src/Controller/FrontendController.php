@@ -14,32 +14,31 @@
  */
 namespace App\Controller;
 
-use Cake\Core\Configure;
-use Cake\Event\Event;
-use Cake\Network\Exception\ForbiddenException;
-use Cake\Network\Exception\NotFoundException;
-use Cake\View\Exception\MissingTemplateException;
+use Cake\Event\EventInterface;
+use Cake\Http\Exception\NotFoundException;
 
 /**
  * Static content controller
  *
- * This controller will render views from Template/Pages/
+ * This controller will render views from templates/Frontend/
  *
- * @link https://book.cakephp.org/3.0/en/controllers/pages-controller.html
+ * @link https://book.cakephp.org/5/en/controllers/pages-controller.html
  */
 class FrontendController extends AppController
 {
-    var $layout = "frontend";
-
-    public function initialize(){
+    public function initialize(): void
+    {
         parent::initialize();
+        $this->viewBuilder()->setLayout('frontend');
     }
 
-    public function beforeFilter(Event $event){
+    public function beforeFilter(EventInterface $event): void
+    {
         parent::beforeFilter($event);
     }
 
-    public function beforeRender(Event $event){
+    public function beforeRender(EventInterface $event): void
+    {
         parent::beforeRender($event);
         exec("sass css/main.scss css/main.css --style compressed");
     }
@@ -52,14 +51,14 @@ class FrontendController extends AppController
 
     public function archivo($slug='')
     {
-        $this->loadModel("PoetryArticles");
+        $poetryArticles = $this->fetchTable("PoetryArticles");
         if($slug){
-            $article = $this->PoetryArticles->findBySlug($slug)->first();
-            $related = ($this->PoetryArticles->find("all")->order("RAND()")->limit(3))->toArray();
+            $article = $poetryArticles->findBySlug($slug)->first();
+            $related = ($poetryArticles->find("all")->orderBy("RAND()")->limit(3))->toArray();
             $this->set(compact("article","related"));
             $this->render("poema-detail");
         }else{
-            $poems = $this->PoetryArticles->find("all");
+            $poems = $poetryArticles->find("all");
             $album = $this->sortPoetry($poems);
             $poems = $poems->toArray();
             // debug(count($album)); exit;
@@ -70,8 +69,7 @@ class FrontendController extends AppController
     }
     public function galeria()
     {
-        $this->loadModel("Gallery");
-        $pics = $this->Gallery->find("all");
+        $pics = $this->fetchTable("Gallery")->find("all");
         $album = $this->sortGallery($pics);
         $pics = $pics->toArray();
         // debug(count($album)); exit;

@@ -2,14 +2,14 @@
 namespace App\Controller\Admin;
 
 use App\Controller\AppController;
-use Cake\Utility\Inflector;
+use App\Utility\Slug;
 
 /**
  * PoetryArticles Controller
  *
  * @property \App\Model\Table\PoetryArticlesTable $PoetryArticles
  *
- * @method \App\Model\Entity\PoetryArticle[]|\Cake\Datasource\ResultSetInterface paginate($object = null, array $settings = [])
+ * @method \App\Model\Entity\PoetryArticle[]|\Cake\Datasource\Paging\PaginatedInterface paginate($object = null, array $settings = [])
  */
 class PoetryArticlesController extends AppController
 {
@@ -35,9 +35,7 @@ class PoetryArticlesController extends AppController
      */
     public function view($id = null)
     {
-        $poetryArticle = $this->PoetryArticles->get($id, [
-            'contain' => []
-        ]);
+        $poetryArticle = $this->PoetryArticles->get($id, contain: []);
 
         $this->set('poetryArticle', $poetryArticle);
     }
@@ -49,7 +47,7 @@ class PoetryArticlesController extends AppController
      */
     public function add()
     {
-        $poetryArticle = $this->PoetryArticles->newEntity();
+        $poetryArticle = $this->PoetryArticles->newEmptyEntity();
         if ($this->request->is('post')) {
             $poetryArticle = $this->PoetryArticles->patchEntity($poetryArticle, $this->request->getData());
             if ($this->PoetryArticles->save($poetryArticle)) {
@@ -71,9 +69,7 @@ class PoetryArticlesController extends AppController
      */
     public function edit($id = null)
     {
-        $poetryArticle = $this->PoetryArticles->get($id, [
-            'contain' => []
-        ]);
+        $poetryArticle = $this->PoetryArticles->get($id, contain: []);
         if ($this->request->is(['patch', 'post', 'put'])) {
             $poetryArticle = $this->PoetryArticles->patchEntity($poetryArticle, $this->request->getData());
             if ($this->PoetryArticles->save($poetryArticle)) {
@@ -112,7 +108,7 @@ class PoetryArticlesController extends AppController
         foreach ($articles as $key => $value) {
             // debug($articles[$key]);
             $articles[$key]->title = strip_tags($value->title);
-            $articles[$key]->slug = Inflector::slug(mb_strtolower(strip_tags($value->title)));
+            $articles[$key]->slug = Slug::legacy(mb_strtolower(strip_tags($value->title)));
             // debug($articles[$key]);
         }
         $this->PoetryArticles->saveMany($articles);

@@ -25,7 +25,7 @@
 
 # PHPUnit
 /phpunit.xml
-/phpunit.xml.dist
+# /phpunit.xml.dist (versionado: configuracion de PHPUnit del proyecto)
 
 # Archivos de IDE/Editor
 .idea/
@@ -46,3 +46,6 @@ Thumbs.db
 
 # Docker (opcional, si se usa)
 docker-compose.override.yml
+
+# Cache de PHPUnit
+/.phpunit.cache/

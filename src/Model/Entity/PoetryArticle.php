@@ -2,7 +2,7 @@
 namespace App\Model\Entity;
 
 use Cake\ORM\Entity;
-use Cake\Utility\Inflector;
+use App\Utility\Slug;
 
 /**
  * PoetryArticle Entity
@@ -32,7 +32,7 @@ class PoetryArticle extends Entity
      *
      * @var array
      */
-    protected $_accessible = [
+    protected array $_accessible = [
         'title' => true,
         'slug' => true,
         'file' => true,
@@ -63,8 +63,8 @@ class PoetryArticle extends Entity
 
     public function _getSlug()
     {
-        $title = strip_tags($this->title);        
-        $title = mb_strtolower($this->title);        
-        return Inflector::slug($title);
+        $title = strip_tags((string)$this->title);
+        $title = mb_strtolower((string)$this->title);
+        return Slug::legacy($title);
     }
 }

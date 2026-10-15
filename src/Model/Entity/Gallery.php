@@ -27,7 +27,7 @@ class Gallery extends Entity
      *
      * @var array
      */
-    protected $_accessible = [
+    protected array $_accessible = [
         'filename' => true,
         'caption' => true,
         'created' => true,

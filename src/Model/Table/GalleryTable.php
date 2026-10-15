@@ -1,8 +1,6 @@
 <?php
 namespace App\Model\Table;
 
-use Cake\ORM\Query;
-use Cake\ORM\RulesChecker;
 use Cake\ORM\Table;
 use Cake\Validation\Validator;
 
@@ -29,7 +27,7 @@ class GalleryTable extends Table
      * @param array $config The configuration for the Table.
      * @return void
      */
-    public function initialize(array $config)
+    public function initialize(array $config): void
     {
         parent::initialize($config);
 
@@ -46,36 +44,36 @@ class GalleryTable extends Table
      * @param \Cake\Validation\Validator $validator Validator instance.
      * @return \Cake\Validation\Validator
      */
-    public function validationDefault(Validator $validator)
+    public function validationDefault(Validator $validator): Validator
     {
         $validator
             ->integer('id')
-            ->allowEmpty('id', 'create');
+            ->allowEmptyString('id', null, 'create');
 
         $validator
             ->scalar('filename')
             ->maxLength('filename', 256)
             ->requirePresence('filename', 'create')
-            ->notEmpty('filename');
+            ->notEmptyString('filename');
 
         $validator
             ->scalar('caption')
             ->requirePresence('caption', 'create')
-            ->notEmpty('caption');
+            ->notEmptyString('caption');
 
         $validator
             ->integer('created_by')
             ->requirePresence('created_by', 'create')
-            ->notEmpty('created_by');
+            ->notEmptyString('created_by');
 
         $validator
             ->integer('modified_by')
-            ->allowEmpty('modified_by');
+            ->allowEmptyString('modified_by');
 
         $validator
             ->boolean('status')
             ->requirePresence('status', 'create')
-            ->notEmpty('status');
+            ->notEmptyString('status');
 
         return $validator;
     }

@@ -31,15 +31,15 @@
         <tbody>
             <?php foreach ($poetryArticles as $poetryArticle): ?>
             <tr>
-                <td><?= $this->Number->format($poetryArticle->id) ?></td>
+                <td><?= $this->Number->format($poetryArticle->id, ['default' => '0']) ?></td>
                 <td><?= h($poetryArticle->title) ?></td>
                 <td><?= h($poetryArticle->file) ?></td>
                 <td><?= h($poetryArticle->image) ?></td>
                 <td><?= h($poetryArticle->created) ?></td>
                 <td><?= h($poetryArticle->modified) ?></td>
                 <td><?= h($poetryArticle->publish_date) ?></td>
-                <td><?= $this->Number->format($poetryArticle->created_by) ?></td>
-                <td><?= $this->Number->format($poetryArticle->modified_by) ?></td>
+                <td><?= $this->Number->format($poetryArticle->created_by, ['default' => '0']) ?></td>
+                <td><?= $this->Number->format($poetryArticle->modified_by, ['default' => '0']) ?></td>
                 <td><?= h($poetryArticle->status) ?></td>
                 <td class="actions">
                     <?= $this->Html->link(__('View'), ['action' => 'view', $poetryArticle->id]) ?>
@@ -58,6 +58,6 @@
             <?= $this->Paginator->next(__('next') . ' >') ?>
             <?= $this->Paginator->last(__('last') . ' >>') ?>
         </ul>
-        <p><?= $this->Paginator->counter(['format' => __('Page {{page}} of {{pages}}, showing {{current}} record(s) out of {{count}} total')]) ?></p>
+        <p><?= $this->Paginator->counter(__('Page {{page}} of {{pages}}, showing {{current}} record(s) out of {{count}} total')) ?></p>
     </div>
 </div>

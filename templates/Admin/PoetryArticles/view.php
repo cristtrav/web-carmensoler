@@ -21,6 +21,10 @@
             <td><?= h($poetryArticle->title) ?></td>
         </tr>
         <tr>
+            <th scope="row"><?= __('Slug') ?></th>
+            <td><?= h($poetryArticle->slug) ?></td>
+        </tr>
+        <tr>
             <th scope="row"><?= __('File') ?></th>
             <td><?= h($poetryArticle->file) ?></td>
         </tr>
@@ -30,15 +34,15 @@
         </tr>
         <tr>
             <th scope="row"><?= __('Id') ?></th>
-            <td><?= $this->Number->format($poetryArticle->id) ?></td>
+            <td><?= $this->Number->format($poetryArticle->id, ['default' => '0']) ?></td>
         </tr>
         <tr>
             <th scope="row"><?= __('Created By') ?></th>
-            <td><?= $this->Number->format($poetryArticle->created_by) ?></td>
+            <td><?= $this->Number->format($poetryArticle->created_by, ['default' => '0']) ?></td>
         </tr>
         <tr>
             <th scope="row"><?= __('Modified By') ?></th>
-            <td><?= $this->Number->format($poetryArticle->modified_by) ?></td>
+            <td><?= $this->Number->format($poetryArticle->modified_by, ['default' => '0']) ?></td>
         </tr>
         <tr>
             <th scope="row"><?= __('Created') ?></th>

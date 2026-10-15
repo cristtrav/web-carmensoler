@@ -1,13 +1,10 @@
 <?php
 namespace App\Model\Table;
 
-use Cake\ORM\Query;
-use Cake\ORM\RulesChecker;
 use Cake\ORM\Table;
 use Cake\Validation\Validator;
-use Cake\Event\Event;
-use Cake\Utility\Text;
-use Cake\Utility\Inflector;
+use Cake\Event\EventInterface;
+use App\Utility\Slug;
 use ArrayObject;
 
 /**
@@ -33,7 +30,7 @@ class PoetryArticlesTable extends Table
      * @param array $config The configuration for the Table.
      * @return void
      */
-    public function initialize(array $config)
+    public function initialize(array $config): void
     {
         parent::initialize($config);
 
@@ -50,64 +47,64 @@ class PoetryArticlesTable extends Table
      * @param \Cake\Validation\Validator $validator Validator instance.
      * @return \Cake\Validation\Validator
      */
-    public function validationDefault(Validator $validator)
+    public function validationDefault(Validator $validator): Validator
     {
         $validator
             ->integer('id')
-            ->allowEmpty('id', 'create');
+            ->allowEmptyString('id', null, 'create');
 
         $validator
             ->scalar('title')
             ->maxLength('title', 255)
             ->requirePresence('title', 'create')
-            ->notEmpty('title');
+            ->notEmptyString('title');
 
         $validator
             ->scalar('file')
             ->maxLength('file', 255)
             ->requirePresence('file', 'create')
-            ->notEmpty('file');
+            ->notEmptyString('file');
 
         $validator
             ->scalar('image')
             ->maxLength('image', 255)
             ->requirePresence('image', 'create')
-            ->notEmpty('image');
+            ->notEmptyString('image');
 
         $validator
             ->scalar('reference')
             ->maxLength('reference', 4294967295)
             ->requirePresence('reference', 'create')
-            ->notEmpty('reference');
+            ->notEmptyString('reference');
 
         $validator
             ->scalar('publishing')
             ->maxLength('publishing', 4294967295)
-            ->allowEmpty('publishing');
+            ->allowEmptyString('publishing');
 
         $validator
             ->date('publish_date')
-            ->allowEmpty('publish_date');
+            ->allowEmptyDate('publish_date');
 
         $validator
             ->integer('created_by')
             ->requirePresence('created_by', 'create')
-            ->notEmpty('created_by');
+            ->notEmptyString('created_by');
 
         $validator
             ->integer('modified_by')
-            ->allowEmpty('modified_by');
+            ->allowEmptyString('modified_by');
 
         $validator
             ->boolean('status')
             ->requirePresence('status', 'create')
-            ->notEmpty('status');
+            ->notEmptyString('status');
 
         return $validator;
     }
 
-    public function beforeMarshal(Event $event, ArrayObject $data, ArrayObject $options)
+    public function beforeMarshal(EventInterface $event, ArrayObject $data, ArrayObject $options): void
     {
-        $data['slug'] = Inflector::slug(mb_strtolower(strip_tags($data['title'])));
+        $data['slug'] = Slug::legacy(mb_strtolower(strip_tags((string)($data['title'] ?? ''))));
     }
 }
