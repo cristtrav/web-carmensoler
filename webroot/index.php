@@ -2,7 +2,9 @@
 
 ini_set('display_errors', 1);
 ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
+// CakePHP 3.x / Chronos 1.x no declaran #[\ReturnTypeWillChange]: en PHP >= 8.1
+// generan E_DEPRECATED al cargar las clases y rompen el envio de cabeceras.
+error_reporting(E_ALL & ~E_DEPRECATED);
 
 /**
  * The Front Controller for handling every request
