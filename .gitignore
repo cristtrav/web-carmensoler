@@ -1,51 +1,80 @@
 # =====================================
-# CakePHP 3, 4 y 5 - .gitignore
+# CakePHP 5 - .gitignore
 # =====================================
+# Nota: git no admite comentarios al final de una linea;
+# cada comentario debe ir en su propia linea.
 
+# -------------------------------------
 # Dependencias de Composer
+# -------------------------------------
 /vendor/
-/composer.lock
+# composer.lock SI se versiona: fija las versiones exactas de la aplicacion.
 
-# Configuración sensible
-/config/app_local.php     # Usado en CakePHP 3 y 4
-/config/.env              # Usado en CakePHP 4 y 5
-/config/.env.local        # Usado en CakePHP 4 y 5
+# Binario local de Composer (se instala aparte)
+/composer
+/composer.phar
+
+# -------------------------------------
+# Configuracion sensible / local
+# -------------------------------------
+# CakePHP 3 y 4
+/config/app_local.php
+# CakePHP 4 y 5 (.env.default si se versiona como plantilla)
+/config/.env
+/config/.env.local
 /config/.env.*.local
+/.env
 
+# -------------------------------------
 # Logs
+# -------------------------------------
 /logs/*
 !/logs/empty
 
-# Cache & Sessions
+# -------------------------------------
+# Cache, sesiones y archivos temporales de CakePHP
+# -------------------------------------
 /tmp/*
 !/tmp/.gitignore
+!/tmp/empty
 
-# Cobertura de tests
+# -------------------------------------
+# Tests y calidad de codigo
+# -------------------------------------
 /coverage/
-
-# PHPUnit
 /phpunit.xml
-# /phpunit.xml.dist (versionado: configuracion de PHPUnit del proyecto)
+/.phpunit.cache/
+/.phpunit.result.cache
+/.phpcs-cache
+/phpcs.xml.local
 
-# Archivos de IDE/Editor
+# -------------------------------------
+# Frontend (si se usan herramientas de build)
+# -------------------------------------
+/node_modules/
+/package-lock.json
+/yarn.lock
+.sass-cache/
+
+# -------------------------------------
+# IDE / Editores
+# -------------------------------------
 .idea/
 .vscode/
 *.swp
+*.swo
 *~
 *.sublime-workspace
 *.sublime-project
 
-# Archivos del sistema operativo
+# -------------------------------------
+# Sistema operativo
+# -------------------------------------
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Node.js (si se usan assets modernos)
-/node_modules/
-/package-lock.json
-/yarn.lock
-
-# Docker (opcional, si se usa)
+# -------------------------------------
+# Docker (opcional)
+# -------------------------------------
 docker-compose.override.yml
-
-# Cache de PHPUnit
-/.phpunit.cache/
