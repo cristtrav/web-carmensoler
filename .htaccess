@@ -4,6 +4,25 @@
 #    RequestHeader unset Proxy
 #</IfModule>
 
+# -----------------------------------------------------------------------
+# Proteccion extra (no depende de mod_rewrite)
+# El proyecto completo esta dentro de la carpeta publica, asi que se
+# bloquean explicitamente las rutas sensibles. Estas reglas NO van dentro
+# de <IfModule>: si el modulo faltara, Apache responde 500 en vez de
+# servir los archivos.
+# -----------------------------------------------------------------------
+
+# Archivos y carpetas ocultos en cualquier nivel (.env, .git, .htaccess,
+# .gitignore...), excepto .well-known (certificados SSL / ACME).
+RedirectMatch 404 "/\.(?!well-known(/|$))"
+
+# Carpetas internas del proyecto. "vendor" no se incluye porque /vendor/
+# se usa para los assets publicos de webroot/vendor (jQuery, Bootstrap...).
+RedirectMatch 404 "^/(bin|config|logs|plugins|src|templates|tests?|tmp)(/|$)"
+
+# Archivos de la raiz del proyecto.
+RedirectMatch 404 "^/(composer(\.json|\.lock|\.phar)?|phpunit\.xml(\.dist)?|phpcs\.xml|README\.md)$"
+
 <IfModule mod_rewrite.c>
     RewriteEngine on
     RewriteRule    ^(\.well-known/.*)$ $1 [L]
