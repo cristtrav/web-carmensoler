@@ -68,7 +68,7 @@ return [
      *   You should treat it as extremely sensitive data.
      */
     'Security' => [
-        'salt' => env('SECURITY_SALT', 'e7bc4efbfaa1096e662883f7c523825aae1a7100b9a63be2b2b9850bcf1b5b1c'),
+        'salt' => env('SECURITY_SALT'),
     ],
 
     /**
@@ -228,9 +228,10 @@ return [
              * the following line and set the port accordingly
              */
             //'port' => 'non_standard_port_number',
-            'username' => 'toor',
-            'password' => '1qa2ws3ed',
-            'database' => 'carmenso_website',
+            // Credenciales definidas en config/.env mediante DATABASE_URL.
+            'username' => null,
+            'password' => null,
+            'database' => null,
             'encoding' => 'utf8',
             'timezone' => 'UTC',
             'flags' => [],
