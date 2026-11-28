@@ -54,6 +54,9 @@ class FrontendController extends AppController
         $poetryArticles = $this->fetchTable("PoetryArticles");
         if($slug){
             $article = $poetryArticles->findBySlug($slug)->first();
+            if (!$article) {
+                throw new NotFoundException();
+            }
             $related = ($poetryArticles->find("all")->orderBy("RAND()")->limit(3))->toArray();
             $this->set(compact("article","related"));
             $this->render("poema-detail");
