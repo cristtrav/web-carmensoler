@@ -75,6 +75,13 @@ Thumbs.db
 desktop.ini
 
 # -------------------------------------
+# Archivos que crea el hosting (cPanel) en public_html, donde esta el clon
+# -------------------------------------
+error_log
+/.well-known/
+/cgi-bin/
+
+# -------------------------------------
 # Docker (opcional)
 # -------------------------------------
 docker-compose.override.yml
