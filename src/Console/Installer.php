@@ -83,6 +83,10 @@ class Installer
     {
         $appLocalConfig = $dir . '/config/app_local.php';
         $appLocalConfigTemplate = $dir . '/config/app_local.example.php';
+        // Este proyecto se configura con un archivo .env y no trae plantilla.
+        if (!file_exists($appLocalConfigTemplate)) {
+            return;
+        }
         if (!file_exists($appLocalConfig)) {
             copy($appLocalConfigTemplate, $appLocalConfig);
             $io->write('Created `config/app_local.php` file');
@@ -198,7 +202,7 @@ class Installer
     public static function setSecuritySaltInFile(string $dir, IOInterface $io, string $newKey, string $file): void
     {
         $config = $dir . '/config/' . $file;
-        $content = file_get_contents($config);
+        $content = is_readable($config) ? file_get_contents($config) : false;
         if ($content === false) {
             $io->write('Config file not readable or not found: config/' . $file);
 
@@ -234,7 +238,7 @@ class Installer
     public static function setAppNameInFile(string $dir, IOInterface $io, string $appName, string $file): void
     {
         $config = $dir . '/config/' . $file;
-        $content = file_get_contents($config);
+        $content = is_readable($config) ? file_get_contents($config) : false;
         if ($content === false) {
             $io->write('Config file not readable or not found: config/' . $file);
 
