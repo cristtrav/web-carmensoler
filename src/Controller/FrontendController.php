@@ -14,6 +14,7 @@
  */
 namespace App\Controller;
 
+use Cake\Core\Configure;
 use Cake\Event\EventInterface;
 use Cake\Http\Exception\NotFoundException;
 
@@ -40,7 +41,11 @@ class FrontendController extends AppController
     public function beforeRender(EventInterface $event): void
     {
         parent::beforeRender($event);
-        exec("sass css/main.scss css/main.css --style compressed");
+        // Solo en desarrollo: recompila main.scss en cada peticion. En
+        // produccion main.css va versionado y el hosting deshabilita exec().
+        if (Configure::read('debug') && function_exists('exec')) {
+            exec("sass css/main.scss css/main.css --style compressed");
+        }
     }
 
     public function index(){}
