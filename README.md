@@ -125,7 +125,7 @@ Para obtener el volcado desde el hosting: phpMyAdmin → Exportar, o por SSH
 `mysqldump -u usuario -p nombre_base > volcado.sql`.
 
 Las imágenes y PDFs que referencian las tablas (`webroot/poemas/`,
-`webroot/galeria/`, `webroot/files/`) sí están en el repositorio.
+`webroot/img/gallery/`, `webroot/files/`) sí están en el repositorio.
 
 ### 4. Levantar el servidor de desarrollo
 
