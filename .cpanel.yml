@@ -1,0 +1,30 @@
+---
+# Despliegue con "Git Version Control" de cPanel.
+# El repositorio se clona directamente en public_html, asi que "Update from
+# Remote" ya deja el codigo en su sitio y aqui solo se preparan las
+# dependencias. Se ejecuta al pulsar "Deploy HEAD Commit" (o con un push
+# directo al repositorio de cPanel), desde la raiz del repositorio.
+#
+# Es autosuficiente: si se borra public_html y se vuelve a clonar, basta con
+# "Deploy HEAD Commit" para regenerar vendor/, tmp/ y logs/. Si falta
+# composer.phar, lo descarga (version fija y verificada por SHA-256).
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/carmenso/public_html
+    # El php por defecto del hosting es 8.1 CGI; se usa el CLI de PHP 8.4.
+    - export PHPBIN=/opt/cpanel/ea-php84/root/usr/bin/php
+    # El hosting no trae Composer. Se guarda fuera de public_html.
+    - export COMPOSERDIR=/home/carmenso/bin
+    - export COMPOSERBIN=$COMPOSERDIR/composer.phar
+    - export COMPOSER_HOME=/home/carmenso/.composer
+    # Para actualizar Composer: cambiar version y hash (los publica
+    # https://getcomposer.org/download/<version>/composer.phar.sha256sum)
+    # y borrar ~/bin/composer.phar en el servidor.
+    - export COMPOSERURL=https://getcomposer.org/download/2.11.3/composer.phar
+    - export COMPOSERSHA=04f8b003da4e3a2459056591fbfebd02b4dc3e5adeb158616b90cf55a65113ec
+    # Descarga con curl porque el hosting tiene allow_url_fopen=0.
+    - mkdir -p $COMPOSERDIR
+    - test -f $COMPOSERBIN || ( /usr/bin/curl -fsSL -o $COMPOSERBIN.tmp $COMPOSERURL && $PHPBIN -r 'exit((int)(hash_file("sha256", $argv[1]) !== $argv[2]));' $COMPOSERBIN.tmp $COMPOSERSHA && mv $COMPOSERBIN.tmp $COMPOSERBIN ) || rm -f $COMPOSERBIN.tmp
+    # Instala las dependencias de produccion. El post-install-cmd crea
+    # tmp/ y logs/ con permisos de escritura.
+    - $PHPBIN $COMPOSERBIN install --working-dir=$DEPLOYPATH --no-dev --optimize-autoloader --no-interaction --no-progress
